@@ -1,0 +1,59 @@
+# kii tech-tree cleanup (2026-12-13): definitions kept for crash isolation / references,
+# but folder+path removed and allow={always=no} so these non-design vanilla techs
+# do not appear in or pollute the research tree. Design techs are the 266 in A_tech.csv.
+# Crashfix5 diagnostic restore (2026-12-12): vanilla definitions missing from this MOD,
+# extracted verbatim from vanilla_ref (common/technologies/special_projects_tech.txt segment 1, 4 definitions). Missing-only, no duplicates.
+# If the game boots with this bundle, remove/reintroduce groups one by one to isolate the cause.
+technologies = {
+advanced_modern_tank_turret_tech = {
+
+		allow = { always = no }
+
+		start_year = 1936
+
+		enable_equipment_modules = {
+			advanced_modern_tank_turret 
+		}
+	}
+
+land_multi_charge_large_caliber_gun_tech = {
+		allow = { always = no }
+
+		start_year = 1936
+		enable_building = {
+			building = mega_gun_emplacement
+			level = 1
+		}
+	}
+
+isotope_separation_centrifugal = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+		# boosts nuclear production		
+		start_year = 1943
+		research_cost = 5
+		categories = {
+			nuclear
+		}
+		sp_nuclear_bomb_speed_factor = 0.05
+		sp_thermo_nuclear_bomb_speed_factor = 0.05
+		nuclear_production_factor = 0.5
+	}
+
+thermonuclear_bombs = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+	
+		start_year = 1950
+		research_cost = 5
+		
+		ai_will_do = {
+			factor = 10
+		}
+		# TODO_ASD: Enable when code implemented
+		#THERMONUCLEAR_BOMB_PRODUCTION_SCALE = 1
+		thermonuclear_production = 1
+
+		categories = {
+			nuclear
+		}
+	}
+}

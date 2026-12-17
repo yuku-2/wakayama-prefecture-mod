@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 22
+	name = "HIGASHIKISHU_EN"
+	provinces = { 1837 1840 1843 1850 1852 1861 1862 1871 1875 1881 1897 1900 1907 1913 1914 1922 1924 1929 1936 1938 1944 1952 1968 1971 1976 1983 1994 2001 2008 2016 2027 2030 2039 2041 }
+	weather = {
+		period = { between = { 0.0 30.2 } temperature = { -2.0 7.0 } }
+		period = { between = { 0.3 29.5 } temperature = { 8.0 20.0 } }
+		period = { between = { 0.6 29.8 } temperature = { 19.0 29.0 } }
+		period = { between = { 0.9 30.11 } temperature = { 6.0 17.0 } }
+	}
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 82
+	name = "STATE_82"
+	manpower = 1543
+	state_category = town
+	resources = {
+		timber = 3
+		coal = 2
+		food = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = TNB
+		add_core_of = TNB
+		add_core_of = KMT
+		add_core_of = OTN # crashfix6: 解放国家コア開始時付与
+		victory_points = { 383 3 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 379 380 381 382 383 2633 2634 2635 2636 2637 2638 2639 2640 2641 2642 2643 2644 }
+	local_supplies = 0.0
+}

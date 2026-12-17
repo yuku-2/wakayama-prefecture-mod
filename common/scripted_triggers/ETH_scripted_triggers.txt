@@ -1,0 +1,51 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept; other vanilla definitions
+# referenced nonexistent country tags and were dropped.
+
+has_military_academy = {
+	IF = {
+		limit = { 
+			original_tag = ETH 
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_military_academy_tt 
+			has_completed_focus = ETH_ecole_militaire_haile_selassie_1er
+		}
+	}
+}
+
+has_naval_academy = {
+	IF = {
+		limit = { 
+			original_tag = ETH 
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_naval_academy_tt 
+			has_completed_focus = ETH_asmera_naval_college
+		}
+	}
+}
+
+has_air_academy = {
+	IF = {
+		limit = { 
+			original_tag = ETH 
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_air_academy_tt 
+			has_completed_focus = ETH_debre_zeyit_air_force_training_center
+		}
+	}
+}
+
+has_air_force_command = {
+	IF = {
+		limit = { 
+			original_tag = ETH 
+		}
+		custom_trigger_tooltip = {
+			tooltip = has_air_force_command_tt 
+			has_completed_focus = ETH_the_ethiopian_air_force
+		}
+	}
+}

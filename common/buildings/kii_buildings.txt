@@ -1,0 +1,94 @@
+# クラッシュ修正4 (2026-12-12): common/buildings 全面置換 (00/01) を退避し、
+# ROLLOUT起動実績形 (バニラ定義 + air_base上書き) へ戻した。
+# 新規/改変建物3件 (精錬所改変・発電所・炭鉱) の定義のみここに残す。spawn定義はバニラに任せる。
+# 起動後に全面置換・上限変更等を1つずつ再導入して原因を特定する。
+buildings = {
+
+	air_base = {
+		show_on_map = 1
+		base_cost = 1250
+		icon_frame = 5
+		air_base = yes
+		value = 1
+		damage_factor = 0.5
+		allied_build = yes
+		infrastructure_construction_effect = yes
+		level_cap = {
+			state_max = 5
+		}
+	}
+
+	synthetic_refinery = {
+		show_on_map = 1
+		base_cost = 14500
+		icon_frame = 10
+		
+		refinery = yes
+		value = 5
+		infrastructure_construction_effect = yes
+		
+		show_modifier = yes
+
+
+
+
+	
+		local_resources_steel = 2
+
+		local_resources_tungsten = 1
+
+		level_cap = {
+			state_max = 3
+			shares_slots = yes
+		}
+
+		show_modifier = yes
+
+	}
+
+	kii_power_plant = {
+		show_on_map = 0
+		base_cost = 9000
+		icon_frame = 27
+		
+		value = 5
+		infrastructure_construction_effect = yes
+		
+		show_modifier = yes
+
+
+
+
+	
+		local_resources_oil = 3
+
+		level_cap = {
+			state_max = 3
+			shares_slots = yes
+		}
+
+	}
+
+	kii_coal_mine = {
+		show_on_map = 0
+		base_cost = 7200
+		icon_frame = 31
+		
+		value = 5
+		infrastructure_construction_effect = yes
+		
+		show_modifier = yes
+
+
+
+
+	
+		local_resources_coal = 2
+
+		level_cap = {
+			state_max = 3
+			shares_slots = yes
+		}
+
+	}
+}

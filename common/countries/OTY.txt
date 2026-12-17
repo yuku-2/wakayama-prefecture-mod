@@ -1,0 +1,5 @@
+# 大塔村（吉野郡） (解放国家)。色は合併先 五條市 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 255 89 12 }
+color_ui = { 255 89 12 }

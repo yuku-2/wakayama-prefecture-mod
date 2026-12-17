@@ -1,0 +1,331 @@
+# Kii Wakayama MOD generic_naval.txt (integration round 1, 2026-12-12)
+# バニラ generic から、現行の装備・モジュール・技術で成立する設計だけを残したもの。
+# 削除済み船体・機体・車体・技術を参照する設計と、不採用の役割
+# (主力艦・空母・巡洋艦・潜水艦・艦載機・戦略爆撃機・重戦闘機) は落とした。
+
+destroyers = {
+	category = naval
+
+	blocked_for = {}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_screen
+	}
+
+	priority = {
+		factor = 2500
+		modifier = {
+			factor = 2
+			is_major = no
+		}
+	}
+
+	destroyer_patrol_basic = {
+			priority = {
+				factor = 10
+				modifier = {
+					has_tech = kii_patrol_flotilla_2
+					factor = 0
+				}
+			}
+
+			role_icon_index = 2
+
+			history = yes
+			target_variant = {
+				match_value = 1000.0
+
+				type = ship_hull_light_1
+				modules = {
+					fixed_ship_battery_slot = ship_light_battery
+					fixed_ship_anti_air_slot = ship_anti_air
+					fixed_ship_fire_control_system_slot = ship_fire_control_system
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_torpedo_slot = ship_torpedo
+				}
+			}
+
+			allowed_modules = {
+				ship_light_battery
+				ship_anti_air
+				ship_torpedo
+				ship_fire_control_system
+				light_ship_engine
+				ship_radar
+			}
+		}
+
+	destroyer_patrol_improved = {
+			priority = {
+				factor = 100
+				modifier = {
+					has_tech = kii_patrol_flotilla_3
+					factor = 0
+				}
+			}
+
+			role_icon_index = 2
+
+			history = yes
+			target_variant = {
+				match_value = 2000.0
+
+				type = ship_hull_light_1
+				modules = {
+					fixed_ship_battery_slot = ship_light_battery
+					fixed_ship_anti_air_slot = ship_anti_air
+					fixed_ship_fire_control_system_slot = ship_fire_control_system
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_torpedo_slot = ship_torpedo
+					rear_1_custom_slot = empty
+				}
+			}
+
+			allowed_modules = {
+				ship_light_battery
+				ship_anti_air
+				ship_torpedo
+				ship_fire_control_system
+				light_ship_engine
+				ship_radar
+			}
+		}
+}
+
+generic_escorts = {
+	category = naval
+
+	blocked_for = {}
+
+	available_for = {
+
+	}
+
+	roles = {
+		naval_escort
+	}
+
+	priority = {
+		factor = 1000
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+	}
+
+	escort_default = {
+
+			priority = {
+				factor = 100
+				modifier = {
+					factor = 20
+					anti_submarine_strategy_required_trigger = yes
+				}
+			}
+
+			role_icon_index = 2
+
+			history = yes
+			target_variant = {
+				match_value = 1000.0
+
+				type = ship_hull_light_1
+				modules = {
+					fixed_ship_battery_slot = ship_light_battery
+					fixed_ship_anti_air_slot = empty
+					fixed_ship_fire_control_system_slot = empty
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_torpedo_slot = empty
+					mid_1_custom_slot = empty
+				}
+			}
+
+			allowed_modules = {
+				ship_anti_air
+				ship_light_battery
+				ship_fire_control_system
+				ship_radar
+			}
+		}
+}
+
+naval_mine_sweeper = {
+	category = naval
+
+	blocked_for = {}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_mine_sweeper
+	}
+
+	priority = {
+		factor = 200
+		modifier = {
+			factor = 5
+			has_war = yes
+		}
+	}
+
+	mine_sweeper_light_early = { 
+
+			priority = {
+				factor = 100
+				modifier = {
+					factor = 10
+					is_major = no
+				}
+			}
+			enable = { has_tech = basic_naval_mines }
+			role_icon_index = 5
+
+			history = yes
+			target_variant = {
+				match_value = 1000.0
+
+				type = ship_hull_light_1
+				modules = {
+					rear_1_custom_slot = ship_mine_sweeper_1
+					fixed_ship_battery_slot = ship_light_battery
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_torpedo_slot = empty
+					fixed_ship_anti_air_slot = ship_anti_air
+				}
+			}
+			requirements = {
+				module = ship_mine_sweeper_1
+			}
+			allowed_modules = {
+				ship_mine_warfare
+				ship_light_battery
+				ship_anti_air
+				ship_fire_control_system
+				light_ship_engine
+				ship_radar
+			}
+		}
+
+	mine_sweeper_light_late = { 
+
+			priority = {
+				factor = 100
+				modifier = {
+					factor = 10
+					is_major = no
+				}
+			}
+
+			enable = {
+				has_tech = basic_dp_light_battery
+				has_tech = improved_naval_mines
+			}
+
+			role_icon_index = 5
+
+			history = yes
+			target_variant = {
+				match_value = 1000.0
+
+				type = ship_hull_light_1
+				modules = {
+					rear_1_custom_slot = ship_mine_sweeper_1
+					mid_1_custom_slot = ship_mine_sweeper_1
+					fixed_ship_battery_slot = {
+						any_of = { dp_light_battery ship_light_battery }
+						upgrade > current
+					}
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_torpedo_slot = empty
+					fixed_ship_anti_air_slot = ship_anti_air
+				}
+			}
+
+			requirements = {
+				module = ship_mine_sweeper_1
+			}
+			allowed_modules = {
+				ship_mine_sweeper_1
+				ship_mine_warfare
+				ship_anti_air
+				ship_light_battery
+				ship_fire_control_system
+				light_ship_engine
+				ship_radar
+			}
+		}
+}
+
+naval_mine_layer = {
+	category = naval
+
+	blocked_for = {}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_mine_layer
+	}
+
+	priority = {
+		factor = 3
+		modifier = {
+			factor = 5
+			has_war = yes
+		}
+		modifier = {
+			is_major = no
+			factor = 5
+		}
+	}
+
+	mine_layer_light = {
+
+			priority = {
+				factor = 10
+				modifier = {
+					factor = 10
+					num_of_naval_factories < 25 
+				}
+			}
+
+			role_icon_index = 4
+
+			history = yes
+			target_variant = {
+				match_value = 1000.0
+
+				type = ship_hull_light_1
+				modules = {
+					rear_1_custom_slot = ship_mine_layer_1
+					fixed_ship_engine_slot = light_ship_engine
+					fixed_ship_battery_slot = ship_light_battery
+					fixed_ship_torpedo_slot = empty
+					fixed_ship_fire_control_system_slot = ship_fire_control_system
+					fixed_ship_radar_slot = {
+						any_of = { ship_radar }
+					}
+					fixed_ship_anti_air_slot = ship_anti_air
+				}
+			}
+
+			requirements = {
+				module = ship_mine_layer_1
+			}
+			allowed_modules = {
+				ship_mine_layer_1
+				ship_anti_air
+				ship_light_battery
+				ship_fire_control_system
+				light_ship_engine
+				ship_torpedo
+				ship_radar
+			}
+		}
+}
+

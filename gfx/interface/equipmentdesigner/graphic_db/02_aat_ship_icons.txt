@@ -1,0 +1,4 @@
+# Intentionally empty for total conversion: vanilla file references
+# country tags / focuses / decisions that do not exist in this MOD and
+# its definitions are not referenced by loaded content (checked
+# 2026-12-16 against MOD + non-replaced vanilla files).

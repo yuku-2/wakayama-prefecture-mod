@@ -1,0 +1,66 @@
+# Mission stubs (2026-12-16): vanilla decisions are replaced in this MOD,
+# but restored idea/trigger files reference these missions in
+# has_active_mission checks. Stubs are never available, so the checks
+# stay false exactly as before.
+kii_generic_category = {
+	TUR_etatism_crisis_1 = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	TUR_etatism_crisis_2 = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	TUR_etatism_crisis_3 = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	TUR_etatism_crisis_4 = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	JAP_government_faction_demands_trade_law_change = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	JAP_army_faction_demands_conscription_law_change = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	JAP_naval_faction_demands_conscription_law_change = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	SOV_ukraine_crackdown_timer = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	SOV_steppe_crackdown_timer = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	SOV_northern_crackdown_timer = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	SOV_siberian_crackdown_timer = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+	SOV_urals_crackdown_timer = {
+		icon = generic_political_actions
+		allowed = { always = no }
+		days_mission_timeout = 60
+	}
+}

@@ -1,0 +1,8 @@
+# Intentionally empty for total conversion.
+
+# 特別計画技術 (sp_armored_*_tech) の完了時効果が呼ぶバニラ scripted_effect の受け皿。
+# バニラ定義は original_tag 別に装甲支援車両バリアントを作る内容で本MODのタグでは
+# 分岐に当たらないため、空効果で無害化する (2026-12-12 裏取り監査)。
+SP_create_variant_based_on_country_armored_engineer = { }
+SP_create_variant_based_on_country_armored_maintenance = { }
+SP_create_variant_based_on_country_armored_signal = { }

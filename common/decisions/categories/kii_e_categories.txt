@@ -1,0 +1,18 @@
+# 担当E のディシジョンカテゴリ2件。
+kii_formable_category = {
+	icon = generic_formable_nations
+	priority = 5
+}
+
+kii_generic_category = {
+	icon = generic_political_actions
+	priority = 4
+}
+
+# Stub (2026-12-16): referenced by vanilla intelligence agency upgrades.
+lar_local_recruitment = {
+	icon = generic_political_actions
+	priority = 1
+	allowed = { always = no }
+	visible = { always = no }
+}

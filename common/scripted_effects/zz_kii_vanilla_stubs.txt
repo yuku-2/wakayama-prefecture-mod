@@ -1,0 +1,96 @@
+# Kii Wakayama MOD: no-op stubs for vanilla scripted effects that are
+# still referenced by remaining vanilla/mod content (ideas laws, restored
+# techs/projects, raids) but whose definitions lived in the replaced
+# common/scripted_effects. They already evaluated as unknown/no-op;
+# defining them empty preserves behaviour and silences error.log.
+
+SIA_increase_civilian_approval = {
+}
+
+SIA_decrease_military_approval = {
+}
+
+SIA_increase_military_approval = {
+}
+
+SIA_decrease_civilian_approval = {
+}
+
+MTG_naval_treaty_sync_ui_membership_effect = {
+}
+
+bathe_in_hellfire_nuclear = {
+}
+
+SIA_refresh_nsb_spirit = {
+}
+
+clear_sabotaged_resources_if_necesary = {
+}
+
+bathe_in_hellfire_thermonuclear = {
+}
+
+indonesia_increase_escalation_1_effect = {
+}
+
+PHI_cobalt_sea_achievement = {
+}
+
+USA_congress_large_opposition = {
+}
+
+ITA_add_improved_light_tank_templates = {
+}
+
+GER_amerika_bomber_focke_wulf_completion_SP_effects = {
+}
+
+GER_amerika_bomber_focke_wulf_completion_MIO_effects = {
+}
+
+SP_create_variant_of_habakkuk_for_production_line = {
+}
+
+SP_create_variant_based_on_country_improved_small_airframe_rocket_engine = {
+}
+
+SIA_raid_destroy_all_indochina_ports = {
+}
+
+ITA_add_improved_medium_tank_templates = {
+}
+
+ITA_add_advanced_medium_tank_templates = {
+}
+
+ITA_add_improved_heavy_tank_templates = {
+}
+
+ITA_add_advanced_heavy_tank_templates = {
+}
+
+FIN_nokia_tires_after_tech_effect = {
+}
+
+ITA_add_il_duce_sh_tank_template_and_production = {
+}
+
+ITA_add_modern_musculus_sh_tank_template_and_production = {
+}
+
+ITA_add_hand_of_god_sh_tank_template_and_production = {
+}
+
+play_warning_to_japan_effect = {
+}
+
+gain_random_agency_upgrade = {
+}
+
+ROM_diplo_start_improving_tier = {
+}
+
+ROM_diplo_stop_improving_tier = {
+}
+

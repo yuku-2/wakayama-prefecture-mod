@@ -1,0 +1,24 @@
+state = {
+	id = 232
+	name = "STATE_232"
+	manpower = 2456
+	state_category = large_city
+	resources = {
+		timber = 1
+		coal = 1
+		food = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = TAI
+		add_core_of = TAI
+		victory_points = { 1205 3 }
+		buildings = {
+			industrial_complex = 6
+			infrastructure = 3
+			1205 = { naval_base = 2 }
+		}
+	}
+	provinces = { 1201 1202 1203 1204 1205 3940 3941 3942 3943 3944 3945 }
+	local_supplies = 0.0
+}

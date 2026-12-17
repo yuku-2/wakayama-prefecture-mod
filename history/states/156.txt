@@ -1,0 +1,25 @@
+state = {
+	id = 156
+	name = "STATE_156"
+	manpower = 2885
+	state_category = city
+	resources = {
+		timber = 1
+		coal = 2
+		oil = 1
+		food = 4
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = HRG
+		add_core_of = HRG
+		victory_points = { 668 4 }
+		buildings = {
+			industrial_complex = 3
+			arms_factory = 2
+			infrastructure = 3
+		}
+	}
+	provinces = { 668 669 670 671 672 673 3168 3169 3170 3171 3172 3173 3175 3176 3177 3178 3179 3180 3181 3182 3183 3184 3185 3186 }
+	local_supplies = 0.0
+}

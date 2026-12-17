@@ -1,0 +1,20 @@
+state = {
+	id = 310
+	name = "STATE_310"
+	manpower = 45
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 1
+	}
+	history = {
+		owner = NSG
+		add_core_of = NSG
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1542 1543 1544 4668 4669 4670 4671 4672 }
+	local_supplies = 0.0
+}

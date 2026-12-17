@@ -1,0 +1,24 @@
+# 下北山村 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# つちのこくん（下北山村 / 村公式なし（村内施設のキャラ））
+	SKY_pr_tsuchinoko_kun = {
+		name = SKY_pr_tsuchinoko_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_SKY_pr_tsuchinoko_kun
+				small = GFX_portrait_SKY_pr_tsuchinoko_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trait_mountaineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

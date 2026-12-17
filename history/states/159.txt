@@ -1,0 +1,24 @@
+state = {
+	id = 159
+	name = "STATE_159"
+	manpower = 1489
+	state_category = town
+	resources = {
+		timber = 4
+		coal = 7
+		food = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = ARK
+		add_core_of = ARK
+		add_core_of = KNY # crashfix6: 解放国家コア開始時付与
+		victory_points = { 694 3 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+		}
+	}
+	provinces = { 693 694 695 696 697 698 699 700 3208 3209 3210 3211 3212 3213 3214 3215 3216 3217 3218 3219 3220 3221 3222 3223 3224 3225 3226 }
+	local_supplies = 0.0
+}

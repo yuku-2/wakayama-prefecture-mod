@@ -1,0 +1,567 @@
+# Kii Wakayama MOD generic AI strategies (担当F実装 2026-12-12)
+# replace_path = "common/ai_strategy" のためバニラ default.txt は読み込まれない。
+# 必須要素（陸軍 role_ratio 等）はここで全て置く。role_ratio が無いと希望師団数がゼロになる
+# （DECISIONS.md §6、AI訓練問題の決着）。
+# 無人機（統合検証第1巡で担当A実装と突き合わせ済み）: アーキタイプ
+# kii_drone_equipment は type = cas のため、偵察・攻撃とも cas の unit_ratio /
+# equipment_production_factor に乗る。scout_plane 比率は偵察機（中型機体）用で
+# 無人機には効かない。軍需工場3未満の国向けに kii_drone_production を別置した。
+
+kii_unit_production = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	# 陸軍の役割比率（合計93: 歩兵約75%・山岳約16%・上陸約5%・装甲約3%）
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 70
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = 15
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 5
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 3
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = paratroopers
+		value = 0
+	}
+
+	# 装備生産の重み
+	# 第2巡検算: 改良型中心の平均師団の装備IC構成は歩兵約79%・砲兵約8%・支援約7%。
+	# 初期備蓄は歩兵装備が必要数の約半分であり、歩兵側へ重みを寄せる
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 60
+	}
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 15
+	}
+	ai_strategy = {
+		type = equipment_variant_production_factor
+		id = support_equipment
+		value = 10
+	}
+
+	# 余剰生産（バニラ default_surplus_management の縮小版）
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = infantry_equipment
+		value = 10
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = artillery_equipment
+		value = 5
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = support_equipment
+		value = 5
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = anti_air_equipment
+		value = 3
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = anti_tank_equipment
+		value = 2
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = convoy
+		value = 5
+	}
+}
+
+# 駐屯役割（希望師団数が一定以上の国だけ。バニラ default_garrison_production 相当）
+kii_garrison_production = {
+	enable = {
+		ai_wants_divisions > 12
+	}
+	abort = {
+		ai_wants_divisions < 13
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = 5
+	}
+}
+
+# 航空: 軍需工場3以上でのみ航空へ回す（平均の軍需工場は約2のため、大半の国は陸軍に集中する。
+# 空を持てない側は無人機が担う前提）
+kii_air_production = {
+	enable = {
+		num_of_military_factories > 2
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = air_factory_balance
+		value = 15
+	}
+	ai_strategy = {
+		type = building_target
+		id = air_base
+		value = 1
+	}
+
+	# 機種比率（重み。戦略爆撃機・重戦闘機・艦載機は0）
+	ai_strategy = {
+		type = unit_ratio
+		id = fighter
+		value = 50
+	}
+	# cas には攻撃・偵察無人機 (kii_drone_equipment, type = cas) も含まれる
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 25
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 15
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = 10
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = scout_plane
+		value = 5
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = strategic_bomber
+		value = 0
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = heavy_fighter
+		value = 0
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = cv_fighter
+		value = 0
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = cv_naval_bomber
+		value = 0
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 20
+	}
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 10
+	}
+}
+
+# 航空の最低ライン: 軍需工場5以上では戦闘機に最低1工場
+kii_air_min_line = {
+	enable = {
+		num_of_military_factories > 4
+		# 第2巡: 基地が無い国で戦闘機だけ備蓄が増えるのを防ぐ (対象6国中5国は基地なし)
+		any_owned_state = {
+			air_base > 0
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = fighter
+		value = 1
+	}
+}
+
+# 無人機: 軍需工場3未満で通常の航空生産に入れない国でも、無人機技術を持てば
+# 最低限の航空生産を回す。無人機は type = cas のため cas 比率で生産される。
+kii_drone_production = {
+	enable = {
+		num_of_military_factories < 3
+		OR = {
+			has_tech = kii_recon_drone_1
+			has_tech = kii_attack_drone_1
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = air_factory_balance
+		value = 10
+	}
+	ai_strategy = {
+		type = building_target
+		id = air_base
+		value = 1
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 100
+	}
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 20
+	}
+}
+
+# 海軍: 沿岸の中核州を持つ国だけ。船種は哨戒船団（支援用）と魚雷艇隊（決戦用）の2種に対応させる
+# 役割の対応（統合検証第1巡で確定）: 哨戒型 = naval_screen、魚雷艇型 = naval_escort、
+# 機雷型 = naval_mine_layer / naval_mine_sweeper。船体は全て ship_hull_light
+# (type = screen_ship) で、役割は common/ai_equipment/generic_naval.txt の
+# 設計グループが割り当てる。
+kii_naval_production = {
+	enable = {
+		any_core_state = {
+			is_coastal = yes
+			is_fully_controlled_by = ROOT
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 60
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 40
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 10
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 10
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = -50
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 40
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 20
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = -90
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = -90
+	}
+	# 第2巡: 沿岸国は造船所1を目標にする (沿岸23国中14国は開始時造船所なし)。
+	# 船団最低1ラインは造船所1の国 (和歌山・御坊・新宮) では唯一の造船所を
+	# 船団に固定し艦艇を一切建造できなくなるため、kii_convoy_min_line へ分離した
+	ai_strategy = {
+		type = building_target
+		id = dockyard
+		value = 1
+	}
+}
+
+# 船団の最低ライン: 造船所3以上の国だけ (1〜2の国は艦艇建造を優先する)
+kii_convoy_min_line = {
+	enable = {
+		num_of_naval_factories > 2
+		any_core_state = {
+			is_coastal = yes
+			is_fully_controlled_by = ROOT
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = convoy
+		value = 1
+	}
+}
+
+# 軍需ゼロ開始16市町村の底上げ: 最初の軍需工場を建設目標にする
+kii_first_arms_factory = {
+	enable = {
+		num_of_military_factories < 1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = building_target
+		id = arms_factory
+		value = 1
+	}
+}
+
+# 特別計画の科学者雇用 (バニラ default_recruit_*_scientist 相当。
+# replace_path で default.txt が読まれないため、施設保有8国のAIが
+# 科学者を雇えず特別計画が回らない状態を防ぐ)
+kii_recruit_land_scientist = {
+	enable = {
+		land_facility > 0
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = recruit_scientist
+		id = specialization_land
+		value = 100
+	}
+}
+
+kii_recruit_air_scientist = {
+	enable = {
+		air_facility > 0
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = recruit_scientist
+		id = specialization_air
+		value = 100
+	}
+}
+
+kii_recruit_naval_scientist = {
+	enable = {
+		naval_facility > 0
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = recruit_scientist
+		id = specialization_naval
+		value = 100
+	}
+}
+
+kii_recruit_nuclear_scientist = {
+	enable = {
+		nuclear_facility > 0
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = recruit_scientist
+		id = specialization_nuclear
+		value = 100
+	}
+}
+
+# 建設: 新規工場の軍需比率（民需357・軍需95の開始比から、軍需側へ寄せる）
+kii_industry_balance = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = 40
+	}
+}
+
+# 師団編成の設計優先度（バニラ DEFAULT_early/midlate_template_design 相当を規模に合わせて調整）
+kii_early_template_design = {
+	enable = {
+		date < 1940.1.1
+	}
+	abort = {
+		date > 1940.1.1
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 60
+	}
+	ai_strategy = {
+		type = template_prio
+		id = mountaineers
+		value = 30
+	}
+	ai_strategy = {
+		type = template_prio
+		id = marine
+		value = 20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = motorized
+		value = 10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = -10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -50
+	}
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+	ai_strategy = {
+		type = template_prio
+		id = paratrooper
+		value = -100
+	}
+}
+
+kii_midlate_template_design = {
+	enable = {
+		date > 1940.1.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = mountaineers
+		value = 30
+	}
+	ai_strategy = {
+		type = template_prio
+		id = marine
+		value = 20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = mechanized
+		value = 10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = motorized
+		value = 10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 10
+	}
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = 20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = modern_armor
+		value = -50
+	}
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+	ai_strategy = {
+		type = template_prio
+		id = paratrooper
+		value = -100
+	}
+}
+
+# 政治力の支出（バニラ default_pp_spend_amount 相当。replace_path で落ちるため補う）
+kii_pp_spend_amount = {
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = pp_spend_amount
+		id = idea
+		value = 100
+	}
+	ai_strategy = {
+		type = pp_spend_amount
+		id = decision
+		value = 100
+	}
+}

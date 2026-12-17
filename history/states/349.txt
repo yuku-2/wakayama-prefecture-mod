@@ -1,0 +1,25 @@
+state = {
+	id = 349
+	name = "STATE_349"
+	manpower = 3459
+	state_category = city
+	resources = {
+		food = 1
+		oil = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = KIH
+		add_core_of = KIH
+		add_core_of = UDN # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1830 5 }
+		buildings = {
+			industrial_complex = 3
+			arms_factory = 1
+			infrastructure = 4
+			1830 = { naval_base = 2 }
+		}
+	}
+	provinces = { 1830 5105 5106 }
+	local_supplies = 0.0
+}

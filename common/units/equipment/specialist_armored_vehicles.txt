@@ -1,0 +1,86 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	armored_support_vehicle = {
+		year = 1936
+
+		can_be_produced = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = BUL_army_restrictions_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = BUL_army_restrictions
+				}
+			}
+		}
+
+		is_archetype = yes
+		is_buildable = no
+		
+		picture = archetype_specialist_armored_vehicles
+		type = armor
+		group_by = archetype
+		
+		interface_category = interface_category_armor
+		
+		upgrades = {
+			tank_reliability_upgrade
+			tank_engine_upgrade
+			tank_armor_upgrade
+			tank_gun_upgrade
+		}
+		
+		
+		maximum_speed = 8
+		reliability = 0.8
+
+		
+		defense = 10
+		breakthrough = 3
+		hardness = 0.65
+		armor_value = 12
+
+		
+		soft_attack = 6
+		hard_attack = 2
+		ap_attack = 5
+		air_attack = 0
+
+		
+		lend_lease_cost = 12
+		
+		build_cost_ic = 720 
+
+		
+		fuel_consumption = 1.8 
+	
+		resources = {
+			steel = 1
+			tungsten = 1
+		}
+
+	}
+
+	armored_support_vehicle_1 = {
+
+		build_cost_ic = 720
+
+		year = 1939
+
+		archetype = armored_support_vehicle
+		priority = 50
+		visual_level = 0
+		
+	
+		resources = {
+			steel = 1
+			tungsten = 1
+		}
+
+	}
+}

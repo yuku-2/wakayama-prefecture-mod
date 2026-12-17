@@ -1,0 +1,24 @@
+# 大淀町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# よどりちゃん（大淀町 / 町公式（二十世紀梨の妖精））
+	OYD_pr_yodori_chan = {
+		name = OYD_pr_yodori_chan
+		portraits = {
+			army = {
+				large = GFX_portrait_OYD_pr_yodori_chan
+				small = GFX_portrait_OYD_pr_yodori_chan_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 0
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

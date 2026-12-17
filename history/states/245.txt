@@ -1,0 +1,24 @@
+state = {
+	id = 245
+	name = "STATE_245"
+	manpower = 407
+	state_category = town
+	resources = {
+		timber = 4
+		coal = 1
+		oil = 10
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = GOJ
+		add_core_of = GOJ
+		add_core_of = NSY # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1308 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 1302 1303 1304 1305 1306 1307 1308 1309 4103 4104 4105 4106 4107 4108 4109 4110 4111 4112 4113 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 235
+	name = "STATE_235"
+	manpower = 92
+	state_category = town
+	resources = {
+		timber = 8
+		coal = 4
+	}
+	history = {
+		owner = KZG
+		add_core_of = KZG
+		victory_points = { 1242 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1234 1235 1236 1237 1238 1239 1240 1241 1242 1243 1244 1245 1246 1247 1248 1249 1250 3978 3979 3980 3981 3982 3983 3984 3985 3986 3987 3988 3989 3990 3991 3992 3993 3994 3995 3996 3997 3998 3999 4000 }
+	local_supplies = 0.0
+}

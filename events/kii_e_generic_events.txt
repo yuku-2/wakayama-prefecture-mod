@@ -1,0 +1,350 @@
+# 汎用イベント14件 + 補助2件 (担当E 2026-12-12)。序章3本と統一達成の本文を含む。
+# .15/.16 は汎用ディシジョン (物資の融通/統合への参加要求) の相手側回答イベント。
+add_namespace = kii_generic
+
+country_event = { # 消失の朝
+	id = kii_generic.1
+	title = kii_generic.1.t
+	desc = kii_generic.1.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.1.a
+		add_stability = 0.02
+		hidden_effect = { set_country_flag = kii_event_1_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.1.b
+		add_war_support = 0.02 add_stability = -0.01
+		hidden_effect = { set_country_flag = kii_event_1_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 帰らぬ人々
+	id = kii_generic.2
+	title = kii_generic.2.t
+	desc = kii_generic.2.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.2.a
+		add_war_support = 0.02 set_country_flag = kii_border_watch_hard
+		hidden_effect = { set_country_flag = kii_event_2_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.2.b
+		add_stability = 0.02 set_country_flag = kii_border_watch_soft
+		hidden_effect = { set_country_flag = kii_event_2_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.2.c
+		add_stability = 0.01 set_country_flag = kii_border_watch_joint
+		hidden_effect = { set_country_flag = kii_event_2_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 現れた者たち
+	id = kii_generic.3
+	title = kii_generic.3.t
+	desc = kii_generic.3.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.3.a
+		add_stability = 0.02 set_country_flag = kii_returned_welcome
+		hidden_effect = { set_country_flag = kii_event_3_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.3.b
+		set_country_flag = kii_returned_distance
+		hidden_effect = { set_country_flag = kii_event_3_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.3.c
+		add_political_power = 25 add_stability = -0.01
+		hidden_effect = { set_country_flag = kii_event_3_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 自立の宣言
+	id = kii_generic.4
+	title = kii_generic.4.t
+	desc = kii_generic.4.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.4.a
+		add_stability = 0.03 set_country_flag = kii_self_reliance_declared
+		hidden_effect = { set_country_flag = kii_event_4_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 県庁からの通達
+	id = kii_generic.5
+	title = kii_generic.5.t
+	desc = {
+		trigger = { OR = { original_tag = WAK original_tag = KAN original_tag = HAS original_tag = ARD original_tag = GOB original_tag = KNK original_tag = IWD original_tag = KMN original_tag = KTG original_tag = KDY original_tag = KOY original_tag = YUA original_tag = HRG original_tag = ARK original_tag = YUR original_tag = HDK original_tag = MIH original_tag = HDG original_tag = INM original_tag = MNB original_tag = TNB original_tag = KMT original_tag = SRH original_tag = SSM original_tag = KSM original_tag = KZG original_tag = NCK original_tag = TAI original_tag = SGU original_tag = KTY } }
+		text = kii_generic.5.d
+	}
+	desc = {
+		trigger = { NOT = { OR = { original_tag = WAK original_tag = KAN original_tag = HAS original_tag = ARD original_tag = GOB original_tag = KNK original_tag = IWD original_tag = KMN original_tag = KTG original_tag = KDY original_tag = KOY original_tag = YUA original_tag = HRG original_tag = ARK original_tag = YUR original_tag = HDK original_tag = MIH original_tag = HDG original_tag = INM original_tag = MNB original_tag = TNB original_tag = KMT original_tag = SRH original_tag = SSM original_tag = KSM original_tag = KZG original_tag = NCK original_tag = TAI original_tag = SGU original_tag = KTY } } }
+		text = kii_generic.5.d2
+	}
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.5.a
+		add_stability = 0.02 set_country_flag = kii_prefecture_respected
+		hidden_effect = { set_country_flag = kii_event_5_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.5.b
+		add_war_support = 0.02 add_stability = -0.01 set_country_flag = kii_prefecture_disregarded
+		hidden_effect = { set_country_flag = kii_event_5_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 境目での小競り合い
+	id = kii_generic.6
+	title = kii_generic.6.t
+	desc = kii_generic.6.d
+	picture = GFX_report_event_generic_battle
+	trigger = {
+		has_country_flag = kii_demonstration_recent
+		has_war = no
+		NOT = { has_country_flag = kii_event_6_cooldown }
+	}
+	mean_time_to_happen = { days = 180 }
+	option = {
+		name = kii_generic.6.a
+		add_war_support = 0.03 add_stability = -0.01
+		hidden_effect = { set_country_flag = kii_event_6_done set_country_flag = { flag = kii_event_6_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.6.b
+		add_stability = 0.02 add_war_support = -0.01
+		hidden_effect = { set_country_flag = kii_event_6_done set_country_flag = { flag = kii_event_6_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 滞留者の列
+	id = kii_generic.7
+	title = kii_generic.7.t
+	desc = kii_generic.7.d
+	picture = GFX_report_event_generic_calm_farmers
+	trigger = {
+		NOT = { has_country_flag = kii_stranded_accepted }
+		NOT = { has_country_flag = kii_event_7_done }
+	}
+	mean_time_to_happen = { days = 270 }
+	option = {
+		name = kii_generic.7.a
+		add_manpower = 100 add_stability = -0.02 set_country_flag = kii_stranded_accepted
+		hidden_effect = { set_country_flag = kii_event_7_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.7.b
+		add_stability = 0.01 add_war_support = 0.01
+		hidden_effect = { set_country_flag = kii_event_7_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 復活者との軋轢
+	id = kii_generic.8
+	title = kii_generic.8.t
+	desc = kii_generic.8.d
+	picture = GFX_report_event_generic_conference
+	trigger = {
+		has_country_flag = kii_returned_investigated
+		NOT = { has_country_flag = kii_event_8_done }
+	}
+	mean_time_to_happen = { days = 365 }
+	option = {
+		name = kii_generic.8.a
+		add_stability = 0.02
+		hidden_effect = { set_country_flag = kii_event_8_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.8.b
+		add_stability = -0.01 add_political_power = 25
+		hidden_effect = { set_country_flag = kii_event_8_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 食料の逼迫
+	id = kii_generic.9
+	title = kii_generic.9.t
+	desc = kii_generic.9.d
+	picture = GFX_report_event_generic_factory
+	trigger = {
+		has_stability < 0.50
+		NOT = { has_country_flag = kii_event_9_cooldown }
+	}
+	mean_time_to_happen = { days = 90 }
+	option = {
+		name = kii_generic.9.a
+		add_stability = 0.03 add_war_support = -0.02
+		hidden_effect = { set_country_flag = kii_event_9_done set_country_flag = { flag = kii_event_9_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.9.b
+		add_stability = 0.02
+		hidden_effect = { set_country_flag = kii_event_9_done set_country_flag = { flag = kii_event_9_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 長い戦争の疲弊
+	id = kii_generic.10
+	title = kii_generic.10.t
+	desc = kii_generic.10.d
+	picture = GFX_report_event_generic_funeral
+	trigger = {
+		has_war = yes
+		date > 1938.1.1
+		NOT = { has_country_flag = kii_event_10_cooldown }
+	}
+	mean_time_to_happen = { days = 180 }
+	option = {
+		name = kii_generic.10.a
+		add_war_support = 0.03 add_stability = -0.02
+		hidden_effect = { set_country_flag = kii_event_10_done set_country_flag = { flag = kii_event_10_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.10.b
+		add_stability = 0.03 add_war_support = -0.03
+		hidden_effect = { set_country_flag = kii_event_10_done set_country_flag = { flag = kii_event_10_cooldown days = 365 } }
+		ai_chance = { factor = 1 }
+	}
+}
+
+news_event = { # 形成の報せ
+	id = kii_generic.11
+	title = kii_generic.11.t
+	desc = kii_generic.11.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.11.a
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 解放国の出現
+	id = kii_generic.12
+	title = kii_generic.12.t
+	desc = kii_generic.12.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.12.a
+		add_stability = 0.02
+		hidden_effect = { set_country_flag = kii_event_12_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.12.b
+		add_war_support = 0.01
+		hidden_effect = { set_country_flag = kii_event_12_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 紀伊半島の統一
+	id = kii_generic.13
+	title = kii_generic.13.t
+	desc = kii_generic.13.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.13.a
+		add_stability = 0.10 add_war_support = -0.05 country_event = { id = kii_generic.14 days = 365 }
+		hidden_effect = { set_country_flag = kii_event_13_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.13.b
+		add_stability = 0.05 add_political_power = 50 country_event = { id = kii_generic.14 days = 365 }
+		hidden_effect = { set_country_flag = kii_event_13_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 統一後の秩序
+	id = kii_generic.14
+	title = kii_generic.14.t
+	desc = kii_generic.14.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.14.a
+		add_stability = 0.05
+		hidden_effect = { set_country_flag = kii_event_14_done }
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = kii_generic.14.b
+		add_stability = 0.03 add_political_power = 25
+		hidden_effect = { set_country_flag = kii_event_14_done }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { # 物資の融通の申し出
+	id = kii_generic.15
+	title = kii_generic.15.t
+	desc = kii_generic.15.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.15.a
+		add_stability = 0.02 add_opinion_modifier = { target = FROM modifier = medium_increase } FROM = { add_stability = 0.02 add_opinion_modifier = { target = ROOT modifier = medium_increase } }
+		hidden_effect = { set_country_flag = kii_event_15_done }
+		ai_chance = { factor = 7 }
+	}
+	option = {
+		name = kii_generic.15.b
+		add_opinion_modifier = { target = FROM modifier = small_decrease } FROM = { add_opinion_modifier = { target = ROOT modifier = small_decrease } }
+		hidden_effect = { set_country_flag = kii_event_15_done }
+		ai_chance = { factor = 3 }
+	}
+}
+
+country_event = { # 統合への参加要求
+	id = kii_generic.16
+	title = kii_generic.16.t
+	desc = kii_generic.16.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = kii_generic.16.a
+		FROM = { annex_country = { target = ROOT transfer_troops = yes } }
+		hidden_effect = { set_country_flag = kii_event_16_done }
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = kii_generic.16.b
+		add_opinion_modifier = { target = FROM modifier = large_decrease } FROM = { add_opinion_modifier = { target = ROOT modifier = large_decrease } create_wargoal = { type = annex_everything target = ROOT } }
+		hidden_effect = { set_country_flag = kii_event_16_done set_country_flag = { flag = kii_integration_refused days = 1095 } }
+		ai_chance = { factor = 8 }
+	}
+}

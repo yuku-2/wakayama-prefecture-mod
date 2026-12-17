@@ -1,0 +1,26 @@
+state = {
+	id = 263
+	name = "STATE_263"
+	manpower = 14722
+	state_category = metropolis
+	resources = {
+		timber = 2
+		coal = 1
+		food = 3
+		oil = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = OYD
+		add_core_of = OYD
+		victory_points = { 1349 8 }
+		buildings = {
+			air_base = 1
+			industrial_complex = 9
+			arms_factory = 1
+			infrastructure = 3
+		}
+	}
+	provinces = { 1344 1345 1346 1347 1348 1349 1350 1351 4231 4232 4233 4234 4235 4236 4237 4238 4239 4240 4241 4242 4243 4244 4245 4246 4247 4248 4249 4250 4251 4252 4253 4254 }
+	local_supplies = 0.0
+}

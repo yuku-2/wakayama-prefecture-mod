@@ -1,0 +1,10 @@
+# Kii Wakayama MOD: vanilla country railway-gun name groups reference tags
+# that do not exist in this total conversion; with unknown for_countries
+# they all degrade into competing common fallback groups
+# ("Multiple name groups found for railway guns" x459 in error.log).
+# Keep exactly one common fallback group.
+RG_COMMON = {
+	type = railway_gun
+
+	fallback_name = "第%d列車砲中隊"
+}

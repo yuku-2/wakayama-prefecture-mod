@@ -1,0 +1,145 @@
+# 機関プール（割当保留）PRキャラクター将軍（担当G実装 2026-12-12）
+# 裁定: PRキャラは全員将軍（corps_commander）で開始。元帥候補・海軍指揮官候補だった分も将軍に統一。
+# 割当先未定のため、どの国にも recruit_character しない（担当C組み込み対象外）。
+characters = {
+	# きいちゃん（機関プール（割当保留） / 和歌山県PRキャラクター）
+	KII_pr_kii_chan = {
+		name = KII_pr_kii_chan
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_kii_chan
+				small = GFX_portrait_KII_pr_kii_chan_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# きしゅう君（機関プール（割当保留） / 和歌山県警マスコット）
+	KII_pr_kishuu_kun = {
+		name = KII_pr_kishuu_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_kishuu_kun
+				small = GFX_portrait_KII_pr_kishuu_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# ミーポくん（機関プール（割当保留） / 三重県警マスコット）
+	KII_pr_miipo_kun = {
+		name = KII_pr_miipo_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_miipo_kun
+				small = GFX_portrait_KII_pr_miipo_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# ナポくん（機関プール（割当保留） / 奈良県警マスコット（例規制定））
+	KII_pr_napo_kun = {
+		name = KII_pr_napo_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_napo_kun
+				small = GFX_portrait_KII_pr_napo_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# うみまる（機関プール（割当保留） / 海上保安庁（二等海上保安正の階級設定））
+	KII_pr_umimaru = {
+		name = KII_pr_umimaru
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_umimaru
+				small = GFX_portrait_KII_pr_umimaru_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# よんたま（機関プール（割当保留） / 和歌山電鐵マネージャー駅長）
+	KII_pr_yontama = {
+		name = KII_pr_yontama
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_yontama
+				small = GFX_portrait_KII_pr_yontama_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 0
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# せんとくん（機関プール（割当保留） / 奈良県公式マスコット）
+	KII_pr_sento_kun = {
+		name = KII_pr_sento_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_KII_pr_sento_kun
+				small = GFX_portrait_KII_pr_sento_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

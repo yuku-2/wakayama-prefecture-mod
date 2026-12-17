@@ -1,0 +1,5 @@
+# 粉河町 (解放国家)。色は合併先 紀の川市 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 255 134 178 }
+color_ui = { 255 134 178 }

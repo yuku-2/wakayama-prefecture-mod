@@ -1,0 +1,5 @@
+# 花園村 (解放国家)。色は合併先 かつらぎ町 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 172 70 8 }
+color_ui = { 172 70 8 }

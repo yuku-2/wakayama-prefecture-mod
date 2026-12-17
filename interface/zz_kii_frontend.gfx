@@ -1,0 +1,15 @@
+spriteTypes = {
+	# 国家選択画面の独自UI（2026-12-13）。カード背景は通常／選択中の2フレーム。
+	spriteType = {
+		name = "GFX_kii_country_card"
+		texturefile = "gfx/interface/kii_country_card.tga"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_kii_country_card_major"
+		texturefile = "gfx/interface/kii_country_card_major.tga"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

@@ -1,0 +1,207 @@
+# Kii Wakayama MOD (担当B 2026-12-12): バニラ実ファイルを土台に変換生成。生成元 staging/impl_B_build.py
+convoy_escort = {
+    track = kii_patrol
+    name = SUBDOCTRINE_SCREEN_CONVOY_ESCORT
+    description = SUBDOCTRINE_SCREEN_CONVOY_ESCORT_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 60
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	convoy_escort_efficiency = 0.10
+	convoy_retreat_speed = 0.10
+
+    rewards = {
+		anti_submarine_sweep_training = {
+			convoy_escort_efficiency = 0.10
+		}
+        escort_reclassification = {
+			destroyer = {
+				max_organisation = 10
+			}
+		}
+		sweeping_duty = {
+			mines_sweeping_by_fleets_factor = 0.15
+		}
+		creeping_attack = {
+			destroyer = {
+				surface_detection = 0.10
+				lg_attack = 0.05
+			}
+		}
+		as_below_so_above = {
+			destroyer = {
+				anti_air_attack = 0.15
+			}
+		}
+    }
+}
+
+patrol_boats = {
+    track = kii_patrol
+    name = SUBDOCTRINE_SCREEN_PATROL_BOATS
+    description = SUBDOCTRINE_SCREEN_PATROL_BOATS_DESC
+    icon = GFX_doctrine_patrol_boats_medium
+    xp_cost = 30
+    xp_type = navy
+
+    available = {
+   		always = yes
+    }
+    visible = {
+    	has_dlc = "No Compromise, No Surrender"
+    }
+
+    naval_retreat_chance_after_initial_combat = 0.25
+    navy_max_range_factor = -0.10
+	destroyer = {
+    	naval_speed = 0.10
+    	fuel_consumption = -0.25
+    	supply_consumption = -0.01
+    }	
+
+    rewards = {
+
+    	hit_and_run = {
+    		naval_retreat_speed = 0.20	
+    	}
+    	small_craft_harassment = {
+    		amphibious_invasion_defence = 0.10
+    		destroyer = {
+    		    torpedo_attack = 0.1
+    		}
+    	}	
+    	lie_in_wait = {		
+			destroyer = {
+				surface_visibility = -0.05
+			}
+		}
+    	fast_sortie_turnaround = {
+    		naval_morale_factor = 0.10
+    		destroyer = {
+    			max_organisation = 10
+    		}
+    	}
+    	home_waters_defense = {
+    		industrial_capacity_dockyard = 0.05
+		}
+	}
+}
+
+torpedo_primacy = {
+    track = kii_torpedo
+    name = SUBDOCTRINE_SCREEN_TORPEDO_PRIMACY
+    description = SUBDOCTRINE_SCREEN_TORPEDO_PRIMACY_DESC
+    icon = GFX_doctrine_submarine_offensive_medium
+
+    xp_cost = 60
+    xp_type = navy
+
+    ai_will_do = { 
+        base = 1
+    }
+    available = {
+   		always = yes
+    }
+    visible = {
+    	has_dlc = "No Compromise, No Surrender"
+    }
+    naval_night_attack = 0.25
+
+    rewards = {
+
+    	modern_broadsides = {
+    		destroyer = {
+    			torpedo_attack = 0.1
+    		}
+    	}
+    	coordinated_fire_patterns = {
+    		destroyer = {
+    			max_organisation = 20
+    		}
+    	}	
+    	dedicated_torpedo_task_forces = {
+    		destroyer = {
+    			torpedo_attack = 0.2
+    		}
+    	}
+    	improved_escort_role = {
+    		destroyer = {
+    			surface_detection = 0.15
+    		}
+    	}
+
+    	task_force_integration = {
+    		destroyer =  {
+    			max_organisation = 20
+    			surface_detection = 0.1
+    		}
+    	}
+    }
+}
+
+jeune_ecole = {
+	track = kii_torpedo
+    name = SUBDOCTRINE_SCREEN_JEUNE_ECOLE
+    description = SUBDOCTRINE_SCREEN_JEUNE_ECOLE_DESC
+    icon = GFX_doctrine_battlefleet_concentration_medium
+    xp_cost = 60
+    xp_type = navy
+
+    available = {
+    	#TODO: special project
+   		always = yes
+    }
+
+    convoy_raiding_efficiency_factor = 0.3
+
+    rewards = {
+
+    	commerce_raiding_priority = {
+    		destroyer = {
+    			convoy_raiding_coordination = 0.05
+    			max_organisation = 20
+    			lg_attack = 0.1
+    		}
+    	}
+    	large_torpedo_boats = {
+    		destroyer = {
+    			torpedo_attack = 0.2
+    			lg_attack = 0.1
+    		}
+    	}
+    	total_economic_warfare = {
+    		destroyer = {
+    			convoy_raiding_coordination = 0.05
+    			max_organisation = 20
+    		}
+
+    	}
+    	sea_scabs = {
+    		convoy_retreat_speed = 0.10
+    		destroyer = {
+    			naval_speed = 0.1
+    			patrol_coordination = 0.1
+    		}
+    	}
+    	autonomous_cruisers = {
+    		destroyer = {
+    			lg_attack = 0.1
+    			naval_range = 0.1
+    			naval_speed = 0.1
+    			convoy_raiding_coordination = 0.1
+
+    		}
+    	}
+    }
+
+}

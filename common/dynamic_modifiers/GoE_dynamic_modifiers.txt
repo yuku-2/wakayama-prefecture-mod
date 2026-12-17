@@ -1,0 +1,48 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept.
+
+AFG_arranged_expansion_modifier = {
+	enable = { always = yes  }
+	icon = GFX_modifiers_generic_fascist_corporatism
+	custom_modifier_tooltip = AFG_arranged_expansion_modifier_tt
+}
+
+idea_RAJ_famine_country = {
+	icon = GFX_idea_RAJ_state_of_famine_country
+	political_power_factor = RAJ_famine_political_power_factor
+	stability_factor = RAJ_famine_stability_factor
+	war_support_factor = RAJ_famine_stability_factor #scale the same as stab
+}
+
+SSB_saadabad_pact = {
+	enable = { always = yes }
+	icon = GFX_idea_PER_saadabad_pact
+	production_speed_infrastructure_factor = SSB_production_speed_infrastructure_factor
+	trade_opinion_factor = SSB_trade_opinion_factor
+	production_speed_arms_factory_factor = SSB_production_speed_arms_factory_factor
+	war_support_factor = SSB_war_support_factor
+	stability_factor = SSB_stability_factor
+	experience_gain_army = SSB_experience_gain_army
+	experience_gain_air = SSB_experience_gain_air
+	experience_gain_navy = SSB_experience_gain_navy
+	country_resource_oil = SSB_country_resource_oil
+	country_resource_chromium = SSB_country_resource_chromium
+	army_defence_against_major_factor = SSB_army_defence_against_major_factor
+	army_defence_against_minor_factor = SSB_army_defence_against_minor_factor
+	conscription_factor = SSB_conscription_factor
+	intelligence_agency_defense = SSB_intelligence_agency_defense
+	production_factory_efficiency_gain_factor = SSB_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = SSB_production_factory_max_efficiency_factor
+
+	acclimatization_hot_climate_gain_factor = SSB_acclimatization_hot_climate_gain_factor
+	heat_attrition_factor = SSB_heat_attrition_factor
+	special_forces_cap = SSB_special_forces_cap
+	local_resources_factor = SSB_local_resources_factor
+
+	justify_war_goal_time = SSB_justify_war_goal_time
+	opinion_gain_monthly = SSB_opinion_gain_monthly
+	annex_cost_factor = SSB_annex_cost_factor
+	political_power_factor = SSB_political_power_factor
+
+	agency_upgrade_time = SSB_agency_upgrade_time
+}

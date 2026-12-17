@@ -1,0 +1,24 @@
+# 紀美野町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# きみちょん（紀美野町 / 町公式イメージキャラ）
+	KMN_pr_kimichon = {
+		name = KMN_pr_kimichon
+		portraits = {
+			army = {
+				large = GFX_portrait_KMN_pr_kimichon
+				small = GFX_portrait_KMN_pr_kimichon_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality hill_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

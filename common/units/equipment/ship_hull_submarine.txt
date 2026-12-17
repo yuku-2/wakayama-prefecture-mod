@@ -1,0 +1,108 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	ship_hull_submarine = {
+		year = 1922
+
+		can_be_produced = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = BUL_army_restrictions_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = BUL_army_restrictions
+				}
+			}
+		}
+
+		is_archetype = yes
+		is_buildable = no
+		type = submarine
+		group_by = archetype
+		priority = 2500
+		
+		upgrades = {
+			ship_reliability_upgrade
+			sub_engine_upgrade
+			sub_stealth_upgrade
+			sub_torpedo_upgrade
+		}
+		
+		interface_category = interface_category_other_ships
+
+		module_slots = {
+			fixed_ship_torpedo_slot = {
+				required = yes
+				allowed_module_categories = { ship_torpedo_sub }
+			}
+			fixed_ship_engine_slot = {
+				required = yes
+				allowed_module_categories = { sub_ship_engine }
+			}
+			rear_1_custom_slot = {
+				required = no
+				allowed_module_categories = {
+					ship_torpedo_sub
+					ship_mine_layer_sub
+				}
+			}
+		}
+		
+module_count_limit = {
+			category = ship_radar
+			count < 2
+		}
+		
+
+		
+		lg_armor_piercing = 0
+		lg_attack = 0
+		
+		hg_armor_piercing = 0
+		hg_attack = 0
+		
+		torpedo_attack = 0
+		sub_attack = 0
+		
+		anti_air_attack = 0
+		
+		armor_value = 0
+
+		
+		surface_detection = 20
+		sub_detection = 0
+		surface_visibility = 1
+		sub_visibility = 22
+		naval_speed = 13
+		reliability = 0.60
+		
+		naval_range = 2000
+		
+		max_strength = 15
+		
+
+		fuel_consumption = 1
+		
+		build_cost_ic = 320
+
+		
+		manpower = 200
+
+		naval_dominance_factor = 9
+		naval_weather_penalty_factor = 1 
+		
+		
+	
+		default_modules = {
+			fixed_ship_torpedo_slot = empty
+			fixed_ship_engine_slot = empty
+			rear_1_custom_slot = empty
+		
+		}
+
+	}
+}

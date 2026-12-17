@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_terrain_wetland"
+		textureFile = "gfx/interface/terrains/terrain_marsh.dds"
+	}
+	spriteType = {
+		name = "GFX_terrain_wetland_winter"
+		textureFile = "gfx/interface/terrains/terrain_marsh_winter.dds"
+	}
+}

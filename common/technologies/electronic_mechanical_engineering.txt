@@ -1,0 +1,1526 @@
+# 担当A実装(2026-12-12): A_tech.csv の技術のみ(266件)。CSVにないバニラ技術は定義ごと除去。
+technologies = {
+	# bugfix担当2: 生成時に落ちた@定数定義をバニラ同名ファイルから復元
+	@computing = 3
+	@decryption_x = 5
+	@encryption_x = 1
+	@firecontrol = 4
+	@radar = -1
+	@radio = -3
+	jet_engines = {
+	
+	
+	
+	
+	
+	
+		start_year = 1944
+		research_cost = 2
+
+	
+	
+	
+	
+
+	
+	
+	
+	
+		
+		desc = "JET_ENGINES_SPECIAL"
+
+		on_research_complete = {
+			custom_effect_tooltip = JET_ENGINES_RESEARCHED
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			rocketry
+			jet_technology
+		}
+	
+		# 特別計画 sp_air_axial_jet_engine の完了で付与(担当B)
+		allow = {
+			always = no
+		}
+
+		enable_equipment_modules = {
+			tank_gas_turbine_engine
+			jet_engine_1x
+			jet_engine_2x
+			jet_engine_3x
+			jet_engine_4x
+			jet_engine_6x
+		}
+
+	}
+
+	electronic_mechanical_engineering = {
+
+		
+		research_speed_factor = 0.03
+		
+
+
+
+
+		
+
+
+
+		
+		research_cost = 1
+		start_year = 1936
+		folder = {
+			name = electronics_folder
+			position = { x = -1 y = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 30
+			
+			
+			modifier = {
+				factor = 3
+				date > "1937.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_radar	
+			}
+		}
+
+		special_project_specialization = { specialization_air specialization_nuclear }
+		
+
+	
+		path = {
+			leads_to_tech = radio
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = mechanical_computing
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_fire_control_system_0
+		}
+
+	}
+
+	radio = {
+		start_year = 1936
+
+
+		
+		land_reinforce_rate = 0.02
+		coordination_bonus = 0.02
+		
+
+		
+		research_cost = 2
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radio y = 2 }
+		}
+		folder = {
+			name = support_folder
+			position = { x = 11 y = 9 } 
+		}
+		
+
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 6
+				has_war = yes
+			}
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 5
+				date > "1939.8.1"
+			}
+		}
+		
+		categories = {
+			electronics
+		}
+
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = improved_radio
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			tank_radio_1
+			radio_navigation_1
+		}
+
+	}
+
+	improved_radio = {
+
+		
+		land_reinforce_rate = 0.02
+		coordination_bonus = 0.02
+		
+
+		
+		research_cost = 2
+		start_year = 1938
+		folder = {
+			name = electronics_folder
+			position = { x = @radio y = 6 }
+		}
+		
+
+
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 6
+				has_war = yes
+			}
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 5
+				date > "1939.8.1"
+			}
+		}
+		
+		categories = {
+			electronics
+		}
+
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = advanced_radio
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			radio_navigation_2
+			tank_radio_2
+		}
+
+	}
+
+	advanced_radio = {
+
+		
+		land_reinforce_rate = 0.01
+		coordination_bonus = 0.02
+		
+		start_year = 1941
+		
+		research_cost = 2
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radio y = 12 }
+		}
+		
+
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 6
+				has_war = yes
+			}
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 5
+				date > "1942.3.1"
+			}
+		}
+		
+		categories = {
+			electronics
+		}
+
+		special_project_specialization = { specialization_air }
+	
+		enable_equipment_modules = {
+			tank_radio_3
+		}
+
+	}
+
+	mechanical_computing = {
+		start_year = 1936
+
+
+		
+		research_speed_factor = 0.04
+		
+
+
+
+
+		
+		research_cost = 2.5
+		
+		folder = {
+			name = electronics_folder
+			position = { x = 3 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		categories = {
+			electronics
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+
+	
+		path = {
+			leads_to_tech = computing_machine
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = basic_fire_control_system
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			bomb_sights_1
+			stabilizer
+		}
+
+	}
+
+	computing_machine = {
+
+		
+		research_speed_factor = 0.05
+		
+
+
+
+
+		research_cost = 2.5
+		start_year = 1938
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @computing y = 6 }
+		}
+		
+		ai_will_do = {
+			factor = 6
+			
+			modifier = {
+				factor = 3
+				date > "1938.1.6"
+			}
+			
+			modifier = {
+				factor = 3
+				date > "1939.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+			decryption_tech
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+	
+		path = {
+			leads_to_tech = improved_computing_machine
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = basic_encryption
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = basic_decryption
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = improved_fire_control_system
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			bomb_sights_2
+		}
+
+	}
+
+	improved_computing_machine = {
+
+		
+		research_speed_factor = 0.08
+
+
+
+
+
+
+		
+		research_cost = 2.5
+		start_year = 1940
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @computing y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 3
+				date > "1940.1.6"
+			}
+			
+			modifier = {
+				factor = 3
+				date > "1941.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+			decryption_tech
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+	
+		path = {
+			leads_to_tech = advanced_computing_machine
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = improved_encryption
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = improved_decryption
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = advanced_fire_control_system
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			stabilizer
+			bomb_sights_2
+		}
+
+	}
+
+	advanced_computing_machine = {
+
+		
+		research_speed_factor = 0.08
+		
+
+
+		
+		research_cost = 2.5
+		start_year = 1942
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @computing y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 3
+				date > "1942.1.6"
+			}
+			
+			modifier = {
+				factor = 3
+				date > "1943.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+			decryption_tech
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+	
+		path = {
+			leads_to_tech = advanced_encryption
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = advanced_decryption
+			research_cost_coeff = 1
+		}
+
+	}
+
+	basic_encryption = {
+
+		
+		encryption = 1
+		
+		research_cost = 1
+		start_year = 1938
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		folder = {
+			name = electronics_folder
+			position = { x = @encryption_x y = 6 }
+		}
+		
+		ai_will_do = {
+			factor = 1.75
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+		}
+	
+	}
+
+	improved_encryption = {
+
+		
+		encryption = 1
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		research_cost = 1
+		start_year = 1940
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @encryption_x y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1.75
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+		}
+	
+	}
+
+	advanced_encryption = {
+
+		
+		encryption = 1
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		research_cost = 1
+		start_year = 1942
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @encryption_x y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 1.75
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+		}
+	
+	}
+
+	basic_decryption = {
+
+		
+		decryption = 1
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		research_cost = 1.5
+		start_year = 1938
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @decryption_x y = 6 }
+		}
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			decryption_tech
+		}
+	
+	}
+
+	improved_decryption = {
+
+		
+		decryption = 1
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		research_cost = 1.5
+		start_year = 1940
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @decryption_x y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			decryption_tech
+		}
+	
+	}
+
+	advanced_decryption = {
+
+		
+		decryption = 1
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+		}
+		research_cost = 1.5
+		start_year = 1942
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @decryption_x y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				num_of_military_factories < 50
+				factor = 1.5 
+			}
+			modifier = {
+				factor = 3
+
+				tag = GER
+			}
+			modifier = {
+				factor = 3
+
+				tag = SOV
+			}
+		}
+		
+		categories = {
+			electronics
+			decryption_tech
+		}
+	
+	}
+
+	basic_fire_control_system = {
+		start_year = 1936
+
+
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+
+
+		
+		research_cost = 1
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @firecontrol y = 4 }
+		}
+		
+		ai_will_do = {
+			factor = 0.75
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 3
+			}
+			modifier = {
+				OR = {
+					can_research = improved_fire_control_system
+					has_tech = improved_fire_control_system
+				}
+				factor = 0
+			}
+		}
+		
+		categories = {
+			electronics
+			computing_tech
+			naval_equipment
+		}
+	
+		enable_equipment_modules = {
+			ship_fire_control_system_1
+		}
+
+	}
+
+	improved_fire_control_system = {
+
+
+		
+		research_cost = 1
+		start_year = 1939
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+		folder = {
+			name = electronics_folder
+			position = { x = @firecontrol y = 8 }
+		}
+		
+		ai_will_do = {
+			factor = 0.75
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 3
+			}
+			modifier = {
+				OR = {
+					can_research = advanced_fire_control_system
+					has_tech = advanced_fire_control_system
+				}
+				factor = 0
+			}
+		}
+		
+		categories = {
+			electronics
+			computing_tech
+			naval_equipment
+		}
+	
+		enable_equipment_modules = {
+			ship_fire_control_system_2
+		}
+
+	}
+
+	advanced_fire_control_system = {
+
+
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+		
+		research_cost = 1
+		start_year = 1941
+		folder = {
+			name = electronics_folder
+			position = { x = @firecontrol y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 0.75
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 3
+			}
+			
+		}
+		
+		categories = {
+			electronics
+			computing_tech
+			naval_equipment
+		}
+	
+		enable_equipment_modules = {
+			ship_fire_control_system_3
+		}
+
+	}
+
+	radio_detection = {
+		start_year = 1936
+
+
+
+
+		coordination_bonus = 0.01
+
+		
+		
+		
+		
+		research_cost = 1.75
+		
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+
+	
+		# 特別計画 sp_air_radar の完了で付与(担当B)
+		allow = {
+			always = no
+		}
+
+		path = {
+			leads_to_tech = cavity_magnatron
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_radar_1
+		}
+
+		enable_building = {
+			building = radar_station
+			level = 1
+		}
+
+	}
+
+	cavity_magnatron = { 
+
+		
+
+
+		is_special_project_tech = yes
+		
+		coordination_bonus = 0.01
+		research_cost = 1.25
+		start_year = 1938
+
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radar y = 6 }
+		}
+
+		special_project_specialization = { specialization_air specialization_nuclear }
+
+
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = ENG
+				}
+				factor = 10
+			}
+			modifier = {
+				OR = {
+					tag = USA
+					date > "1939.6.1"
+				}
+				factor = 10
+			}
+			modifier = {
+				date < "1938.1.1"
+				factor = 0.1
+			}
+			modifier = {
+				date > "1939.6.1"
+				factor = 2
+			}
+			modifier = {
+				date > "1940.6.1"
+				factor = 2
+			}
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+		
+
+	
+		# 特別計画 sp_air_radar の完了で付与(担当B)
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
+		}
+
+		path = {
+			leads_to_tech = centimetric_radar
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_radar_2
+			air_air_radar_1
+			air_ground_radar_1
+		}
+
+		enable_building = {
+			building = radar_station
+			level = 2
+		}
+
+	}
+
+	centimetric_radar = {
+
+
+		
+
+		is_special_project_tech = yes
+		special_project_specialization = { specialization_air specialization_nuclear }
+		coordination_bonus = 0.02
+		static_anti_air_hit_chance_factor = 0.2
+
+
+		
+
+		
+		research_cost = 1.25
+		start_year = 1940
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radar y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 4
+				OR = {
+					tag = ENG
+					tag = USA
+				}
+			}
+			modifier = {
+				factor = 0.1
+				date < "1940.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+	
+		# 特別計画 sp_air_radar の完了で付与(担当B)
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
+		}
+
+		path = {
+			leads_to_tech = phased_array
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			air_air_radar_1
+			air_ground_radar_1
+			ship_radar_3
+		}
+
+		enable_building = {
+			building = radar_station
+			level = 4
+		}
+
+	}
+
+	phased_array = {
+		is_special_project_tech = yes
+		
+
+
+		coordination_bonus = 0.01
+
+
+		special_project_specialization = { specialization_air specialization_nuclear }
+
+		static_anti_air_hit_chance_factor = 0.2
+		
+
+		
+		research_cost = 1.25
+		start_year = 1942
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radar y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+				}
+				factor = 4
+			}
+			modifier = {
+				date < "1941.1.1"
+				factor = 0.5
+			}
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+	
+		# 特別計画 sp_air_radar の完了で付与(担当B)
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
+		}
+
+		path = {
+			leads_to_tech = monopulse_radar
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			air_air_radar_2
+			ship_radar_3
+			ship_radar_4
+			air_ground_radar_2
+		}
+
+		enable_building = {
+			building = radar_station
+			level = 5
+		}
+
+	}
+
+	monopulse_radar = {
+		is_special_project_tech = yes
+		
+
+
+		coordination_bonus = 0.01
+
+		special_project_specialization = { specialization_air specialization_nuclear }
+		
+		static_anti_air_hit_chance_factor = 0.2
+		
+		research_cost = 1.25
+		start_year = 1944
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radar y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+				}
+				factor = 5
+			}
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+	
+		# 特別計画 sp_air_radar の完了で付与(担当B)
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
+		}
+
+		enable_equipment_modules = {
+			ship_radar_4
+			air_ground_radar_2
+		}
+
+		enable_building = {
+			building = radar_station
+			level = 6
+		}
+
+	}
+
+	basic_fortification_tech = {
+			
+
+
+
+		bunker_max_level_terrain_limit = 1
+		coastal_bunker_max_level_terrain_limit = 1
+
+		on_research_complete = {
+			if = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_land_stronghold_network	
+				}
+			}
+		}
+		
+		research_cost = 1.5
+		start_year = 1936
+		folder = {
+			name = electronics_folder
+			position = { x = 1 y = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+
+	
+		path = {
+			leads_to_tech = land_fort_tech_1
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = coastal_fort_tech_1
+			research_cost_coeff = 1
+		}
+
+	}
+
+	land_fort_tech_1 = {
+
+
+			
+
+
+		bunker_max_level_terrain_limit = 1
+		
+		research_cost = 1.5
+		start_year = 1938
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+		
+
+	
+		path = {
+			leads_to_tech = land_fort_tech_2
+			research_cost_coeff = 1
+		}
+
+	}
+
+	land_fort_tech_2 = {
+
+		bunker_max_level_terrain_limit = 1
+		
+		research_cost = 1.5
+		start_year = 1940
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+		
+
+	
+	}
+
+	coastal_fort_tech_1 = {
+
+			
+
+
+		coastal_bunker_max_level_terrain_limit = 1
+		
+		research_cost = 1.5
+		start_year = 1936
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+		
+
+	
+		path = {
+			leads_to_tech = coastal_fort_tech_2
+			research_cost_coeff = 1
+		}
+
+	}
+
+	coastal_fort_tech_2 = {
+
+		coastal_bunker_max_level_terrain_limit = 2
+		
+		research_cost = 1.5
+		start_year = 1940
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+		
+
+	
+	}
+
+	atomic_research = {
+
+		research_speed_factor = 0.04
+		
+		
+		
+		
+		
+		
+		start_year = 1940
+		research_cost = 5
+		
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 1.2
+				date > 1941.1.1
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > 1942.1.1
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > 1943.1.1
+			}
+
+			modifier = {
+				factor = 2
+				is_major = yes
+				date > 1943.1.1
+			}
+
+			modifier = {
+				factor = 4
+				tag = USA
+			}
+
+			modifier = {
+				add = 50
+				PHI_SEA = yes
+				has_completed_focus = PHI_weapons_of_war
+			}
+		}
+		
+		categories = {
+			nuclear
+		}
+
+		special_project_specialization = { specialization_nuclear }
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_nuclear_reactor	
+			}
+
+			hidden_effect = {
+				if = {
+					limit = {
+						has_dlc = "By Blood Alone"
+					}
+					if = {
+						limit = {
+							check_variable = { global.atomic_research_race < 3 }
+						}
+						add_to_variable = { global.atomic_research_race = 1 }
+						if = {
+							limit = {
+								original_tag = ITA
+								NOT = { has_country_flag = ITA_pioneer_in_atomic_research_flag }
+							}
+							set_country_flag = ITA_pioneer_in_atomic_research_flag
+						}
+						else_if = {
+							limit = {
+								check_variable = { global.atomic_research_race = 3 }
+								NOT = {
+									any_country = {
+										original_tag = ITA
+										has_country_flag = ITA_pioneer_in_atomic_research_flag
+									}
+								}
+							}
+							random_country = {
+								limit = {
+									original_tag = ITA
+								}
+								set_country_flag = ITA_late_to_the_atomic_party_flag
+							}
+						}
+					}
+				}
+			}
+		}
+	
+	}
+
+	nuclear_reactor = {
+
+		
+		
+		start_year = 1940
+		research_cost = 5
+		
+		
+		
+		
+		
+
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				tag = USA
+				factor = 2
+			}
+		}
+		
+		categories = {
+			nuclear
+		}
+
+		special_project_specialization = { specialization_nuclear }
+		
+
+	
+		# 特別計画 sp_nuclear_reactor の完了で付与(担当B)
+		allow = {
+			always = no
+		}
+
+		enable_building = {
+			building = nuclear_reactor
+			level = 1
+		}
+
+	}
+}

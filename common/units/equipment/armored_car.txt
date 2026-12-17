@@ -1,0 +1,48 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	armored_car_equipment = {
+		year = 1939
+	
+		is_archetype = yes
+		is_buildable = no
+		is_convertable = yes
+		picture = archetype_armored_car_equipment			
+		type = motorized
+		group_by = archetype
+		
+		interface_category = interface_category_armor
+		
+		upgrades = {
+			tank_reliability_upgrade
+			ac_engine_upgrade
+			tank_armor_upgrade
+			tank_gun_upgrade
+		}
+
+		
+		maximum_speed 	= 12
+		reliability 	= 0.8
+		
+
+		
+		defense 		= 3
+		breakthrough 	= 16
+		hardness 		= 0.65
+		armor_value 	= 10
+
+		
+		soft_attack 	= 13
+		hard_attack 	= 4
+		ap_attack 		= 8
+		air_attack 		= 0
+
+		
+		lend_lease_cost = 10
+		
+		build_cost_ic = 4.5
+
+
+		fuel_consumption 	= 1.8
+	
+	}
+}

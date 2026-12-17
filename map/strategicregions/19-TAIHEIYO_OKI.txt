@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 19
+	name = "TAIHEIYO_OKI"
+	provinces = { 1857 1902 1988 1993 2007 2028 2029 }
+	weather = {
+		period = { between = { 0.0 30.2 } temperature = { -2.0 7.0 } }
+		period = { between = { 0.3 29.5 } temperature = { 8.0 20.0 } }
+		period = { between = { 0.6 29.8 } temperature = { 19.0 29.0 } }
+		period = { between = { 0.9 30.11 } temperature = { 6.0 17.0 } }
+	}
+}

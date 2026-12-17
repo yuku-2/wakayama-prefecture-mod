@@ -1,0 +1,23 @@
+state = {
+	id = 346
+	name = "STATE_346"
+	manpower = 1925
+	state_category = town
+	resources = {
+		timber = 3
+		coal = 3
+		food = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KIH
+		add_core_of = KIH
+		victory_points = { 1804 3 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+	provinces = { 1803 1804 1805 1806 1807 1808 1809 1810 1811 1812 1813 1814 5072 5073 5074 5075 5076 5077 5078 5079 5080 5081 5082 5083 5084 5085 5086 }
+	local_supplies = 0.0
+}

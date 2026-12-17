@@ -1,0 +1,22 @@
+state = {
+	id = 239
+	name = "STATE_239"
+	manpower = 130
+	state_category = town
+	resources = {
+		tungsten = 1
+		timber = 2
+		coal = 1
+	}
+	history = {
+		owner = KTY
+		add_core_of = KTY
+		victory_points = { 1279 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1278 1279 1280 4067 4068 4069 4070 4071 4072 }
+	local_supplies = 0.0
+}

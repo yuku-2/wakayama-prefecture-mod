@@ -1,0 +1,27 @@
+state = {
+	id = 177
+	name = "STATE_177"
+	manpower = 2466
+	state_category = megalopolis
+	resources = {
+		timber = 1
+		coal = 1
+		oil = 2
+		food = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = YUR
+		add_core_of = YUR
+		victory_points = { 773 5 }
+		buildings = {
+			industrial_complex = 4
+			arms_factory = 2
+			dockyard = 5
+			infrastructure = 3
+			773 = { naval_base = 4 }
+		}
+	}
+	provinces = { 771 772 773 774 775 776 777 3344 3345 3346 3347 3348 3349 3350 3351 3352 }
+	local_supplies = 0.0
+}

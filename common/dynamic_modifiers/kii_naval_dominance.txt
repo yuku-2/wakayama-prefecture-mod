@@ -1,0 +1,48 @@
+# 海軍ドミナンス (担当B 2026-12-12): 国全体の段階制 0〜4。
+# 段階判定と付与は common/scripted_effects/kii_naval_dominance.txt の週次処理。
+# 効果1 海上補給補助 = 沿岸州 supply_factor + 国 convoy_escort_efficiency
+# 効果2 沿岸戦闘 = 国 shore_bombardment_bonus (艦艇が沿岸戦闘に参加する時だけ効く)
+
+kii_naval_dominance_country_1 = {
+	icon = GFX_idea_generic_navy_bonus
+	shore_bombardment_bonus = 0.05
+	convoy_escort_efficiency = 0.05
+}
+
+kii_naval_dominance_country_2 = {
+	icon = GFX_idea_generic_navy_bonus
+	shore_bombardment_bonus = 0.10
+	convoy_escort_efficiency = 0.10
+}
+
+kii_naval_dominance_country_3 = {
+	icon = GFX_idea_generic_navy_bonus
+	shore_bombardment_bonus = 0.15
+	convoy_escort_efficiency = 0.15
+}
+
+kii_naval_dominance_country_4 = {
+	icon = GFX_idea_generic_navy_bonus
+	shore_bombardment_bonus = 0.20
+	convoy_escort_efficiency = 0.20
+}
+
+kii_naval_dominance_state_1 = {
+	icon = GFX_modifiers_generic_defense
+	supply_factor = 0.05
+}
+
+kii_naval_dominance_state_2 = {
+	icon = GFX_modifiers_generic_defense
+	supply_factor = 0.10
+}
+
+kii_naval_dominance_state_3 = {
+	icon = GFX_modifiers_generic_defense
+	supply_factor = 0.15
+}
+
+kii_naval_dominance_state_4 = {
+	icon = GFX_modifiers_generic_defense
+	supply_factor = 0.20
+}

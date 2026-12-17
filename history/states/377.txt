@@ -1,0 +1,19 @@
+state = {
+	id = 377
+	name = "STATE_377"
+	manpower = 96
+	state_category = pastoral
+	resources = {
+		coal = 1
+		timber = 6
+	}
+	history = {
+		owner = KZG
+		add_core_of = KZG
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1209 1211 1215 1216 1222 1224 1225 1227 3948 3949 3955 3956 3957 3962 3964 3966 3967 3969 }
+	local_supplies = 0.0
+}

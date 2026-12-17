@@ -1,0 +1,86 @@
+# Kii Wakayama MOD generic taskforce templates (担当4不具合潰し 2026-12-12)
+# バニラ generic_taskforce_templates.txt は軽巡洋艦・主力艦・潜水艦を必須編成とし、
+# 駆逐艦級 (哨戒型・魚雷艇型・機雷型) しか持たない本MODではAIが任務部隊を組めない。
+# 同名ファイルで上書きし、駆逐艦のみ・開始時艦艇数 (最大4隻) で成立する規模にした。
+# role = 4 は機雷敷設艦の役割指定 (バニラ MineLaying_1 と同じ)。
+
+StrikeForce_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 1 }
+	keep_updated = yes
+	mission = { naval_strike }
+	min_composition = {
+		destroyer = { amount = 2 }
+	}
+	optimal_composition = {
+		destroyer = { amount = 4 }
+	}
+}
+
+PatrolReconForce_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 5 }
+	mission = { naval_patrol }
+	min_composition = {
+		destroyer = { amount = 1 }
+	}
+	optimal_composition = {
+		destroyer = { amount = 2 }
+	}
+}
+
+PatrolDominanceForce_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 5 }
+	mission = { naval_patrol }
+	min_composition = {
+		destroyer = { amount = 2 }
+	}
+	optimal_composition = {
+		destroyer = { amount = 4 }
+	}
+}
+
+ConvoyRaiding_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 1 }
+	keep_updated = yes
+	mission = { convoy_raiding }
+	min_composition = {
+		destroyer = { amount = 1 }
+	}
+	optimal_composition = {
+		destroyer = { amount = 2 }
+	}
+}
+
+ConvoyEscort_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 5 }
+	mission = { convoy_escort }
+	min_composition = {
+		destroyer = { amount = 1 }
+	}
+	optimal_composition = {
+		destroyer = { amount = 2 }
+	}
+}
+
+MineLaying_1 = {
+	allowed = { always = yes }
+	ai_will_do = { factor = 1 }
+	mission = { mines_planting }
+	min_composition = {
+		destroyer = {
+			amount = 1
+			role = 4
+		}
+	}
+	optimal_composition = {
+		destroyer = {
+			amount = 2
+			role = 4
+		}
+	}
+}
+

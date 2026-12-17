@@ -1,0 +1,1 @@
+# No ambient objects: the vanilla world frame assumes the vanilla map size.

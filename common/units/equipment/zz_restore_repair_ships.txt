@@ -1,0 +1,43 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/repair_ships.txt, 2 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	repair_ship_1 = {
+			abbreviation = "ZZZ"
+			year = 1936
+			archetype = repair_ship_hull
+			priority = 2000
+			model = repair_ship
+			
+			modifier_stat = {
+				modifier = naval_repair_support 
+				value = 100
+				type = naval_support
+			}
+			
+			module_slots = inherit
+			naval_dominance_factor = 0
+		}
+
+	repair_ship_2 = {
+			abbreviation = "ZZZ"
+			year = 1936
+			parent = repair_ship_1
+			archetype = repair_ship_hull
+			priority = 2000
+			model = repair_ship
+			modifier_stat = {
+				modifier = naval_repair_support 
+				value = 150
+				type = naval_support
+			}
+			
+			module_slots = inherit
+			max_strength = 40
+			naval_range = 5000
+			build_cost_ic = 650
+			manpower = 350
+			naval_dominance_factor = 0
+		}
+}

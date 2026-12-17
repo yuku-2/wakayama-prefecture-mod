@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 12
+	name = "OSAKA_WAN"
+	provinces = { 1833 1839 1846 1851 1863 1869 1870 1878 1879 1892 1895 1898 1903 1909 1915 1917 1926 1928 1930 1933 1942 1945 1950 1951 1954 1964 1978 1985 1989 1991 1997 2003 2006 2009 2017 2019 2020 2031 2032 }
+	weather = {
+		period = { between = { 0.0 30.2 } temperature = { -2.0 7.0 } }
+		period = { between = { 0.3 29.5 } temperature = { 8.0 20.0 } }
+		period = { between = { 0.6 29.8 } temperature = { 19.0 29.0 } }
+		period = { between = { 0.9 30.11 } temperature = { 6.0 17.0 } }
+	}
+}

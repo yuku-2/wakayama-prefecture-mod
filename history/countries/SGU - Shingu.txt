@@ -1,0 +1,50 @@
+capital = 107
+oob = "SGU_1936"
+set_research_slots = 3
+set_stability = 0.60
+set_war_support = 0.30
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 55
+	democratic = 20
+	communism = 8
+	fascism = 17
+}
+# 第2巡: 消失から約6か月・武力衝突が始まりつつある段階の初期法。
+# 未設定だと民需経済 (消費財35%) + 輸出重視 (輸出控除50%) のバニラ既定になる
+add_ideas = {
+	partial_economic_mobilisation
+	limited_exports
+}
+add_ideas = kii_cohesion_sp03_w00
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	support_weapons = 1
+	gw_artillery = 1
+	basic_train = 1
+	infantry_weapons1 = 1
+	interwar_antiair = 1
+	tech_support = 1
+	tech_engineers = 1
+	basic_machine_tools = 1
+	construction1 = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	engines_1 = 1
+}
+recruit_character = SGU_pr_mehari_san
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 24 producer = SGU }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 1 producer = SGU }
+add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = SGU }
+add_equipment_to_stockpile = { type = convoy amount = 6 producer = SGU }
+add_manpower = 475
+
+# B3花井⇔九重の暫定中核 (担当4確認 2026-12-12): 九重村州104 (新宮市所有) へ熊野市の中核、
+# 上川村州326 (熊野市所有) へ新宮市の中核を、字分割州の整備まで州全体へ暫定で付けている。
+# 実体は history/states/104.txt と history/states/326.txt の add_core_of (付け替えは字分割州の整備後)。

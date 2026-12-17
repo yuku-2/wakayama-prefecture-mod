@@ -1,0 +1,34 @@
+# 貴志川町 (解放国家)。政権は保守主義 (neutrality) で開始する。
+# 元首は実在人物を推測で作らず空欄 (汎用指導者)。首長選定はユーザーが決める領域。
+capital = 123 # 中貴志村
+set_research_slots = 2
+set_stability = 0.60
+set_war_support = 0.25
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+# 第2巡: 消失から約6か月・武力衝突が始まりつつある段階の初期法。
+# 未設定だと民需経済 (消費財35%) + 輸出重視 (輸出控除50%) のバニラ既定になる
+add_ideas = {
+	partial_economic_mobilisation
+	limited_exports
+}
+
+# 担当4不具合潰し (2026-12-12): 解放直後から保守主義多数で立ち上がるよう支持率を明示し、
+# 研究枠2の本国の基礎技術5件を付与する (無いと歩兵解禁が無く生産・訓練が成立しない)。
+set_popularities = {
+	neutrality = 55
+	democratic = 20
+	communism = 8
+	fascism = 17
+}
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	support_weapons = 1
+	gw_artillery = 1
+	basic_train = 1
+}

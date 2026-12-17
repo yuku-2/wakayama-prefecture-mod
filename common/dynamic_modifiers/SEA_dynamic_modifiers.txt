@@ -1,0 +1,168 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept.
+
+PRC_anti_japanese_base = {
+	icon = GFX_modifier_generic_sabotage
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+			controller = {
+				NOT = { has_war_with = PRC }
+			}
+			AND = {
+				NOT = {
+					is_core_of = controller
+				}
+				compliance > 60
+			}
+			always = no
+		}
+	}
+	repair_speed_rail_way_factor = -0.10
+	repair_speed_infrastructure_factor = -0.1
+	local_supplies_for_controller =  -0.1
+	army_speed_factor_for_controller = -0.1
+	attrition_for_controller = 0.1
+	local_factory_sabotage = 0.1
+}
+
+PRC_guerilla_cells_active_1 = {
+	icon = GFX_modifier_generic_guerilla_base
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+			controller = {
+				NOT = { 
+					has_war_with = PRC 
+					has_war_with = CHI 
+				}
+			}
+			AND = {
+				NOT = {
+					is_core_of = controller
+				}
+				compliance > 60
+			}
+			is_core_of = controller
+		}
+	}
+	custom_modifier_tooltip = PRC_guerilla_cells_active_1_tt
+
+	resistance_decay = -0.1
+	resistance_growth = 0.01
+	local_manpower = -0.1
+}
+
+PRC_guerilla_cells_active_2 = {
+	icon = GFX_modifier_generic_guerilla_base
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+			controller = {
+				NOT = { 
+					has_war_with = PRC 
+					has_war_with = CHI 
+				}
+			}
+			AND = {
+				NOT = {
+					is_core_of = controller
+				}
+				compliance > 60
+			}
+			is_core_of = controller
+		}
+	}
+	custom_modifier_tooltip = PRC_guerilla_cells_active_2_tt
+
+	resistance_decay = -0.1
+	resistance_growth = 0.02
+	compliance_growth = -0.01
+	local_manpower = -0.2
+}
+
+PRC_infiltrated_state_1 = {
+	icon = GFX_modifiers_PRC_infiltrated_state_1	
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+
+			ROOT = { 
+				controller = {
+					original_tag = PRC
+				}
+			}
+				
+			always = no
+		}
+	}
+
+	out_of_supply_factor = -0.1
+	max_dig_in_factor = 0.1
+
+}
+
+PRC_infiltrated_state_2 = {
+	icon = GFX_modifiers_PRC_infiltrated_state_2	
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+
+			ROOT = { 
+				controller = {
+					original_tag = PRC
+				}
+			}
+				
+			always = no
+		}
+	}
+
+	custom_modifier_tooltip = PRC_infiltrated_state_2_tt
+
+	breakthrough_factor = 0.05
+	army_attack_factor = 0.05
+	out_of_supply_factor = -0.1
+	max_dig_in_factor = 0.1
+}
+
+PRC_infiltrated_state_3 = {
+	icon = GFX_modifiers_PRC_infiltrated_state_3	
+	enable = { always = yes }
+
+	remove_trigger = {
+		OR = {
+
+			ROOT = { 
+				controller = {
+					original_tag = PRC
+				}
+			}
+				
+			always = no
+		}
+	}
+
+	breakthrough_factor = 0.05
+	army_attack_factor = 0.05
+	out_of_supply_factor = -0.1
+	max_dig_in_factor = 0.1
+
+	custom_modifier_tooltip = PRC_infiltrated_state_3_tt #This is hardcoded for PRC right now
+}
+
+PHI_declare_military_emergency = {
+	enable = { always = yes }
+	icon = GFX_idea_bul_zveno
+
+	join_faction_tension = PHI_declare_military_emergency_join_faction_tension
+	justify_war_goal_time = PHI_declare_military_emergency_justify_war_goal_time
+	guarantee_tension = PHI_declare_military_emergency_guarantee_tension
+	send_volunteers_tension = PHI_declare_military_emergency_send_volunteers_tension
+	lend_lease_tension = PHI_declare_military_emergency_lend_lease_tension
+}

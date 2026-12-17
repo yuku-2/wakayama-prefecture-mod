@@ -1,0 +1,12 @@
+﻿l_english:
+ DOCTRINE_TRACK_KII_PATROL:0 "Patrol"
+ DOCTRINE_TRACK_KII_TORPEDO:0 "Torpedo"
+ DOCTRINE_TRACK_KII_COASTAL:0 "Coastal Defence"
+ kii_naval_dominance_country_1:0 "Sea Control (Tier 1)"
+ kii_naval_dominance_state_1:0 "Seaborne Supply Support (Tier 1)"
+ kii_naval_dominance_country_2:0 "Sea Control (Tier 2)"
+ kii_naval_dominance_state_2:0 "Seaborne Supply Support (Tier 2)"
+ kii_naval_dominance_country_3:0 "Sea Control (Tier 3)"
+ kii_naval_dominance_state_3:0 "Seaborne Supply Support (Tier 3)"
+ kii_naval_dominance_country_4:0 "Sea Control (Tier 4)"
+ kii_naval_dominance_state_4:0 "Seaborne Supply Support (Tier 4)"

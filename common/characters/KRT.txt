@@ -1,0 +1,24 @@
+# 黒滝村 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# くろたん（黒滝村 / 村公式（職員デザイン））
+	KRT_pr_kurotan = {
+		name = KRT_pr_kurotan
+		portraits = {
+			army = {
+				large = GFX_portrait_KRT_pr_kurotan
+				small = GFX_portrait_KRT_pr_kurotan_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trait_mountaineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

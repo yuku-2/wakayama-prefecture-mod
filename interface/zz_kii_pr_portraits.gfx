@@ -1,0 +1,426 @@
+# PRキャラクター将軍の肖像（担当G実装 2026-12-12）
+# 絵は新規生成しない裁定のため、バニラ汎用アジア陸軍肖像（gfx/leaders/Asia/Portrait_Asia_Generic_land_1..5.dds）で代替。
+# 公式絵への差し替え時は texturefile を差し替えるだけでよい。不足一覧は impl_report_G.md 参照。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_WAK_pr_yoshimune_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_WAK_pr_yoshimune_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAN_pr_uminyan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAN_pr_uminyan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HAS_pr_hashibou"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HAS_pr_hashibou_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_IWD_pr_souhei_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_IWD_pr_souhei_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KNK_pr_nitama"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KNK_pr_nitama_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KTG_pr_pione_taichou"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KTG_pr_pione_taichou_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KDY_pr_yukimura_sama"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KDY_pr_yukimura_sama_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KOY_pr_kouya_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KOY_pr_kouya_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMN_pr_kimichon"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMN_pr_kimichon_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ARD_pr_arita_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ARD_pr_arita_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GOB_pr_miiya_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GOB_pr_miiya_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YUA_pr_yuua_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YUA_pr_yuua_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HRG_pr_inamuu"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HRG_pr_inamuu_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ARK_pr_aririn"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ARK_pr_aririn_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MIH_pr_matsurin"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MIH_pr_matsurin_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HDK_pr_kue_tarou"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HDK_pr_kue_tarou_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YUR_pr_yuranosuke"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YUR_pr_yuranosuke_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INM_pr_kak_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INM_pr_kak_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MNB_pr_purara"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MNB_pr_purara_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HDG_pr_ayunosuke"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HDG_pr_ayunosuke_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TNB_pr_tanabee"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TNB_pr_tanabee_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_mehari_san"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_mehari_san_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SRH_pr_shirapen"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SRH_pr_shirapen_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMT_pr_hyoutan_senpai"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMT_pr_hyoutan_senpai_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SSM_pr_susamin"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SSM_pr_susamin_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KSM_pr_magutoru"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KSM_pr_magutoru_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NCK_pr_nanki_katsuura_juki"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NCK_pr_nanki_katsuura_juki_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TAI_pr_gonta_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TAI_pr_gonta_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KZG_pr_takinohai_tarou"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KZG_pr_takinohai_tarou_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KTY_pr_jaba_rider"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KTY_pr_jaba_rider_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OWS_pr_yaaya_nyan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OWS_pr_yaaya_nyan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMA_pr_niihime_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KMA_pr_niihime_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KHK_pr_kiihokun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KHK_pr_kiihokun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MHM_pr_aomikan_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_MHM_pr_aomikan_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KIH_pr_kihou_sentai_kameranger"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KIH_pr_kihou_sentai_kameranger_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GOJ_pr_gokaster"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GOJ_pr_gokaster_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YSN_pr_yoshino_pinkuru"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_YSN_pr_yoshino_pinkuru_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OYD_pr_yodori_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OYD_pr_yodori_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SMC_pr_gonta_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SMC_pr_gonta_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KRT_pr_kurotan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KRT_pr_kurotan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SKY_pr_tsuchinoko_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SKY_pr_tsuchinoko_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TNK_pr_dorogawa_ren"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TNK_pr_dorogawa_ren_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TTG_pr_goushi_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TTG_pr_goushi_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NSG_pr_koremori_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NSG_pr_koremori_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HGY_pr_hiyoshi_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HGY_pr_hiyoshi_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_kii_chan"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_kii_chan_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_kishuu_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_kishuu_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_miipo_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_miipo_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_napo_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_napo_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_4.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_umimaru"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_umimaru_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_yontama"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_yontama_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_sento_kun"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KII_pr_sento_kun_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+	# ブックマーク画像（2026-12-13、実地図の所有プロヴィンスから起こした半島サムネイル。バニラ1936年画像の流用を廃止）
+	spriteType = {
+		name = "GFX_kii_bookmark_six_months"
+		texturefile = "gfx/interface/kii_bookmark_six_months.tga"
+	}
+}

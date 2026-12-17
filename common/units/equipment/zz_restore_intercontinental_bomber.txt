@@ -1,0 +1,46 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/intercontinental_bomber.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	strat_bomber_intercontinental_equipment_1 = { 
+			year = 1942
+	
+			archetype = strat_bomber_intercontinental_equipment
+			priority = 100
+	
+			allow_mission_type = {
+				strategic_bomber
+			}
+	
+			air_range = 12000
+			maximum_speed = 450
+			air_agility = 12
+			air_attack = 60
+			air_defence = 55
+			air_bombing = 36
+	
+			upgrades = {
+				plane_bomb_upgrade
+				plane_range_upgrade
+				plane_engine_upgrade
+				plane_reliability_upgrade
+			}
+	
+			lend_lease_cost = 20
+			air_superiority = 0.01
+			reliability = 0.75
+	
+			surface_detection = 1 # For airwing of 100 planes (Destroyer I: 20 surface detection)
+	
+			resources = {
+				#oil = 1
+				aluminium = 8
+				rubber = 4
+			}
+			build_cost_ic = 140 #
+			manpower = 100
+			fuel_consumption = 1.25
+	
+		}
+}

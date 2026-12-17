@@ -1,0 +1,65 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	support_ship_hull = {
+		year = 1936
+
+		can_be_produced = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = BUL_army_restrictions_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = BUL_army_restrictions
+				}
+			}
+		}
+
+		is_archetype = yes
+		is_buildable = no
+		type = support_ship
+		interface_category = interface_category_other_ships
+		
+		priority = 2000
+
+
+		
+		lg_armor_piercing = 0
+		lg_attack = 0
+		
+		hg_armor_piercing = 0
+		hg_attack = 0
+		
+		torpedo_attack = 0
+		sub_attack = 0
+		
+		anti_air_attack = 0
+		
+		armor_value = 0
+
+		
+		surface_detection = 20
+		sub_detection = 0
+		surface_visibility = 10
+		naval_speed = 32
+		reliability = 0.80
+		
+		naval_range = 3500
+		
+		max_strength = 30
+		
+
+		fuel_consumption = 0
+		
+		build_cost_ic = 500
+
+		
+		manpower = 250
+		naval_dominance_factor = 0
+	
+	}
+}

@@ -1,0 +1,24 @@
+# かつらぎ町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# ピオーネ隊長（かつらぎ町 / 観光協会（フルーツ王国の仲間たち））
+	KTG_pr_pione_taichou = {
+		name = KTG_pr_pione_taichou
+		portraits = {
+			army = {
+				large = GFX_portrait_KTG_pr_pione_taichou
+				small = GFX_portrait_KTG_pr_pione_taichou_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

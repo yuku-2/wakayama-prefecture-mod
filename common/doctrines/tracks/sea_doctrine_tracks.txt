@@ -1,0 +1,39 @@
+# Kii Wakayama MOD (担当B 2026-12-12): バニラ実ファイルを土台に変換生成。生成元 staging/impl_B_build.py
+kii_patrol = {
+    name = DOCTRINE_TRACK_KII_PATROL
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 1.0
+        equipment = {
+            screen_ship
+        }
+    }
+}
+
+kii_torpedo = {
+    name = DOCTRINE_TRACK_KII_TORPEDO
+    background = "GFX_trade_interdiction_bg"
+    icon = "GFX_doctrine_milestone_submarine_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 2.0
+        equipment = {
+            screen_ship
+        }
+    }
+}
+
+kii_coastal = {
+    name = DOCTRINE_TRACK_KII_COASTAL
+    background = "GFX_fleet_in_being_bg"
+    icon = "GFX_doctrine_milestone_ships_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 1.5
+        equipment = {
+            screen_ship
+        }
+    }
+}

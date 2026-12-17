@@ -1,0 +1,22 @@
+state = {
+	id = 102
+	name = "STATE_102"
+	manpower = 606
+	state_category = town
+	resources = {
+		timber = 4
+		coal = 10
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = SGU
+		add_core_of = SGU
+		add_core_of = KMG # crashfix6: 解放国家コア開始時付与
+		victory_points = { 450 2 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 447 448 449 450 451 452 453 454 455 2796 2797 2798 2799 2800 2801 2802 2803 2804 2805 2806 2807 2808 2809 2810 }
+	local_supplies = 0.0
+}

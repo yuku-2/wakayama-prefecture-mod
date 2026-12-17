@@ -1,0 +1,24 @@
+# 吉野町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# 吉野ピンクル（吉野町 / 町公式（桜の妖精））
+	YSN_pr_yoshino_pinkuru = {
+		name = YSN_pr_yoshino_pinkuru
+		portraits = {
+			army = {
+				large = GFX_portrait_YSN_pr_yoshino_pinkuru
+				small = GFX_portrait_YSN_pr_yoshino_pinkuru_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality hill_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

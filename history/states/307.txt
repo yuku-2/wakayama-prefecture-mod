@@ -1,0 +1,23 @@
+state = {
+	id = 307
+	name = "STATE_307"
+	manpower = 696
+	state_category = town
+	resources = {
+		timber = 3
+		coal = 1
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = TTG
+		add_core_of = TTG
+		victory_points = { 1529 2 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+		}
+	}
+	provinces = { 1529 1530 1531 1532 1533 4630 4631 4632 4633 4634 4635 4636 4637 4638 4639 4640 4641 4642 4643 4644 4645 4646 }
+	local_supplies = 0.0
+}

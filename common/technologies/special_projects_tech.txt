@@ -1,0 +1,42 @@
+# 担当A実装(2026-12-12): A_tech.csv の技術のみ(266件)。CSVにないバニラ技術は定義ごと除去。
+technologies = {
+	stronghold_network_tech = {
+		research_cost = 0
+
+
+
+		start_year = 1936
+
+	
+		# 特別計画 sp_land_stronghold_network の完了で付与(担当B)
+		allow = {
+			always = no
+		}
+
+		enable_building = {
+			building = stronghold_network
+			level = 1
+		}
+
+	}
+
+	commercial_nuclear_reactor_tech = {
+		research_cost = 0
+
+
+
+		start_year = 1940
+
+	
+		# 特別計画 sp_commercial_nuclear_reactor の完了で付与(担当B)
+		allow = {
+			always = no
+		}
+
+		enable_building = {
+			building = commercial_nuclear_reactor
+			level = 1
+		}
+
+	}
+}

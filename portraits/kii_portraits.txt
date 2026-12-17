@@ -1,0 +1,151 @@
+# 肖像プール（大陸kii = map/continent.txt）。担当5不具合潰し (2026-12-12):
+# 実在しない海軍汎用肖像11/12番を除去（バニラは navy_1..3 のみ。
+# vanilla_ref/interface/_random_portraits.gfx で確認）。女性プール欠落も同絵で補完。
+# 2026-12-13 監査修正: default フォールバックが無く、生成指導者・将軍の
+# 肖像生成が失敗していた (error.log: Failed to generate a portrait 345件)。
+# バニラ portraits/00_portraits.txt と同形で default を置く。
+default = {
+	operative = {
+		male = {
+			"GFX_portrait_operative_unknown"
+		}
+		female = {
+			"GFX_portrait_operative_unknown"
+		}
+	}
+	army = {
+		male = {
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_Portrait_Asia_Generic_navy_1"
+			"GFX_Portrait_Asia_Generic_navy_2"
+			"GFX_Portrait_Asia_Generic_navy_3"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_navy_2"
+			"GFX_Portrait_Asia_Generic_navy_3"
+		}
+	}
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Asia_Generic_1" }
+			female = { "GFX_Portrait_Asia_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Asia_Generic_2" }
+			female = { "GFX_Portrait_Asia_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Asia_Generic_3" }
+			female = { "GFX_Portrait_Asia_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Asia_Generic_3" }
+			female = { "GFX_Portrait_Asia_Generic_3" }
+		}
+	}
+	scientist = {
+		male = {
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+	}
+	male = {
+		"GFX_portrait_unknown"
+	}
+	female = {
+		"GFX_portrait_unknown_female"
+	}
+}
+
+continent = {
+	name = kii
+	army = {
+		male = {
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+	}
+
+	navy = {
+		male = {
+			"GFX_Portrait_Asia_Generic_navy_1"
+			"GFX_Portrait_Asia_Generic_navy_2"
+			"GFX_Portrait_Asia_Generic_navy_3"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_navy_2"
+			"GFX_Portrait_Asia_Generic_navy_3"
+		}
+	}
+
+	political = {
+		communism = {
+			male = {
+				"GFX_Portrait_Asia_Generic_1"
+			}
+			female = {
+				"GFX_Portrait_Asia_Generic_1"
+			}
+		}
+		democratic = {
+			male = {
+				"GFX_Portrait_Asia_Generic_2"
+			}
+			female = {
+				"GFX_Portrait_Asia_Generic_2"
+			}
+		}
+		fascism = {
+			male = {
+				"GFX_Portrait_Asia_Generic_3"
+			}
+			female = {
+				"GFX_Portrait_Asia_Generic_3"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_Portrait_Asia_Generic_3"
+			}
+			female = {
+				"GFX_Portrait_Asia_Generic_3"
+			}
+		}
+	}
+
+	scientist = {
+		male = {
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+		}
+		female = {
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+		}
+	}
+}

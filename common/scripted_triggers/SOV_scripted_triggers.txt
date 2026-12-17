@@ -1,0 +1,58 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept; other vanilla definitions
+# referenced nonexistent country tags and were dropped.
+
+SOV_is_soviet_republic_tag_strict = {
+	OR = {
+		tag = BLR
+		tag = UKR
+		tag = KAZ
+		tag = GEO
+		tag = ARM
+		tag = AZR
+		tag = UZB
+		tag = TMS
+		tag = KYR
+		tag = TAJ
+		tag = TAN
+
+		tag = DON # Don Republic
+		tag = KUB # Kuban Republic
+		tag = BUK # Bukharan Republic
+		tag = ALT # Altay
+		tag = KAL # Kalmykia
+		tag = KAR # Karelia
+		tag = CRI # Crimea
+		tag = TAT # Tatarstan
+		tag = CIN # Chechnya Ingushetia
+		tag = DAG # Dagestan
+		tag = BYA # Buryatia
+		tag = CKK # Chukotka
+		tag = FER # Fareastern Republic
+		tag = YAK # Yakutia
+		tag = VLA # Vladivostok
+		tag = KKP # Karakalpakstan
+		tag = YAM # Yamalia
+		tag = TAY # Taymyria
+		tag = OVO # Ostyak Vogulia
+		tag = NEN # Nenetsia
+		tag = KOM # Komi
+		tag = ABK # Abkhazia
+		tag = KBK # Kabardino Balkaria
+		tag = NOA # North Ossetia
+		tag = VGE # Volga Germany
+		tag = BSK # Bashkortostan
+		tag = KHI # Khiva
+		tag = UDM # Udmurtia
+		tag = CHU # Chuvashia
+		tag = MEL # Mariel
+	}
+}
+
+SOV_is_left_opposition = {
+	always = no
+}
+
+SOV_is_right_opposition = {
+	always = no
+}

@@ -1,0 +1,7 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept; other vanilla definitions
+# referenced nonexistent country tags and were dropped.
+
+SWE_rapid_mob_manpower_law_trigger = {
+	always = no
+}

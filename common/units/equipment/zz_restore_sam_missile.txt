@@ -1,0 +1,20 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/sam_missile.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	sam_missile_equipment_1 = {
+			year = 1944
+	
+			archetype = sam_missile_equipment
+			is_buildable = yes
+			one_use_only = yes
+			sprite = missile_default
+			
+			air_range = 400
+			maximum_speed = 5760
+			air_agility = 10
+			air_bombing = 0
+			air_attack = 0.75 # Use this value to set the SAM AA factor, between 0-1
+		}
+}

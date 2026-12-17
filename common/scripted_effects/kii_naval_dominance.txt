@@ -1,0 +1,144 @@
+# 海軍ドミナンス週次判定と開始時付与 (2026-12-13 監査修正で国単位に組み替え)
+# 段階: 艦艇(screen_ship) 0=段階0 / 1-4=1 / 5-11=2 / 12-24=3 / 25以上=4。
+# 期限8日で毎週付け直す。旧段階の除去は has_dynamic_modifier でガードする
+# (未付与への除去は error.log に「modifier does not exist」を出すため)。
+# 州修飾子は scope = PREV (支配国) に限定し、占領者へ効かない形にする。
+# 呼び出し側: common/on_actions/kii_naval_dominance.txt
+# (on_startup は every_country 経由、on_weekly は国ごとに発火)。
+
+kii_naval_dominance_update = {
+	if = {
+		limit = {
+			OR = {
+				has_navy_size = { type = screen_ship size > 0 }
+				has_dynamic_modifier = { modifier = kii_naval_dominance_country_1 }
+				has_dynamic_modifier = { modifier = kii_naval_dominance_country_2 }
+				has_dynamic_modifier = { modifier = kii_naval_dominance_country_3 }
+				has_dynamic_modifier = { modifier = kii_naval_dominance_country_4 }
+			}
+		}
+		if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_country_1 } } remove_dynamic_modifier = { modifier = kii_naval_dominance_country_1 } }
+		if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_country_2 } } remove_dynamic_modifier = { modifier = kii_naval_dominance_country_2 } }
+		if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_country_3 } } remove_dynamic_modifier = { modifier = kii_naval_dominance_country_3 } }
+		if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_country_4 } } remove_dynamic_modifier = { modifier = kii_naval_dominance_country_4 } }
+		every_state = {
+			limit = { is_coastal = yes is_controlled_by = PREV }
+			if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_state_1 scope = PREV } } remove_dynamic_modifier = { modifier = kii_naval_dominance_state_1 scope = PREV } }
+			if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_state_2 scope = PREV } } remove_dynamic_modifier = { modifier = kii_naval_dominance_state_2 scope = PREV } }
+			if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_state_3 scope = PREV } } remove_dynamic_modifier = { modifier = kii_naval_dominance_state_3 scope = PREV } }
+			if = { limit = { has_dynamic_modifier = { modifier = kii_naval_dominance_state_4 scope = PREV } } remove_dynamic_modifier = { modifier = kii_naval_dominance_state_4 scope = PREV } }
+		}
+		if = {
+			limit = { has_navy_size = { type = screen_ship size > 24 } }
+			add_dynamic_modifier = { modifier = kii_naval_dominance_country_4 days = 8 }
+			every_state = {
+				limit = { is_coastal = yes is_controlled_by = PREV }
+				add_dynamic_modifier = { modifier = kii_naval_dominance_state_4 scope = PREV days = 8 }
+			}
+		}
+		else_if = {
+			limit = { has_navy_size = { type = screen_ship size > 11 } }
+			add_dynamic_modifier = { modifier = kii_naval_dominance_country_3 days = 8 }
+			every_state = {
+				limit = { is_coastal = yes is_controlled_by = PREV }
+				add_dynamic_modifier = { modifier = kii_naval_dominance_state_3 scope = PREV days = 8 }
+			}
+		}
+		else_if = {
+			limit = { has_navy_size = { type = screen_ship size > 4 } }
+			add_dynamic_modifier = { modifier = kii_naval_dominance_country_2 days = 8 }
+			every_state = {
+				limit = { is_coastal = yes is_controlled_by = PREV }
+				add_dynamic_modifier = { modifier = kii_naval_dominance_state_2 scope = PREV days = 8 }
+			}
+		}
+		else_if = {
+			limit = { has_navy_size = { type = screen_ship size > 0 } }
+			add_dynamic_modifier = { modifier = kii_naval_dominance_country_1 days = 8 }
+			every_state = {
+				limit = { is_coastal = yes is_controlled_by = PREV }
+				add_dynamic_modifier = { modifier = kii_naval_dominance_state_1 scope = PREV days = 8 }
+			}
+		}
+	}
+}
+
+# 開始時ドクトリン経験値 (全47国グランド未選択。陸40 / 沿岸国は海60 / 空0)。
+# on_startup で国ごとに一度だけ付与する (フラグで再付与を防ぐ)。
+# 沿岸判定は自国の沿岸州の有無で見る。
+kii_starting_doctrine_xp = {
+	if = {
+		limit = { NOT = { has_country_flag = kii_starting_xp_granted } }
+		set_country_flag = kii_starting_xp_granted
+		army_experience = 40
+		if = {
+			limit = { any_owned_state = { is_coastal = yes } }
+			set_country_flag = kii_starting_navy_xp_granted
+			navy_experience = 60
+		}
+	}
+}
+
+# 特別計画施設の条件付き開始時付与 (全47国一律にはしない。統合検証第1巡で確定)。
+# 条件は民需工場の総数 > 9。開始時データ実測: 民需10以上は8国
+# (和歌山13・田辺11・海南/橋本/御坊/新宮/紀の川/岩出 各10)。
+# 専門の振り分け: 航空施設は御坊・田辺、海軍施設は海南・新宮
+# (沿岸州に置く。naval_facility は only_costal)、残り4国は陸軍施設。
+# 原子力施設は開始時には置かない。
+# 施設は province 型建物のため set_building_level では province=0 になり
+# error.log に Incorrect province: 0 が8件出た (2026-12-13)。
+# バニラ書式の add_building_construction + province 指定で置く。
+kii_starting_special_project_facility = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = kii_starting_facility_granted }
+			num_of_civilian_factories > 9
+		}
+		set_country_flag = kii_starting_facility_granted
+		if = {
+			limit = {
+				OR = {
+					tag = GOB
+					tag = TNB
+				}
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = air_facility
+					level = 1
+					instant_build = yes
+					province = { all_provinces = yes first = yes }
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					tag = KAN
+					tag = SGU
+				}
+			}
+			random_owned_state = {
+				limit = {
+					naval_base > 0
+				}
+				add_building_construction = {
+					type = naval_facility
+					level = 1
+					instant_build = yes
+					province = { all_provinces = yes limit_to_naval_base = yes }
+				}
+			}
+		}
+		else = {
+			capital_scope = {
+				add_building_construction = {
+					type = land_facility
+					level = 1
+					instant_build = yes
+					province = { all_provinces = yes first = yes }
+				}
+			}
+		}
+	}
+}

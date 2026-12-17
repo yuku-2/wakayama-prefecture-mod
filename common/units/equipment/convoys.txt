@@ -1,0 +1,50 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	convoy = {
+		maximum_speed = 12
+
+		year = 1910
+
+		is_archetype = yes
+		type = convoy
+		picture = archetype_convoy		
+		group_by = archetype
+		sprite = convoy
+		
+		interface_category = interface_category_other_ships
+
+		
+		surface_detection = 10
+		sub_detection = 0
+
+		fuel_consumption = 0
+
+		
+		lg_armor_piercing = 1
+		armor_value = 0
+		reliability = 0.8
+		surface_visibility = 14
+
+		torpedo_attack = 0
+		lg_attack = 0.25
+		naval_speed = 12
+		max_strength = 60
+		max_organisation = 30
+		anti_air_attack = 0.1
+
+
+        
+        lend_lease_cost = 0
+		
+		
+		offensive_weapons = no
+		
+		build_cost_ic = 70
+
+	
+		resources = {
+			steel = 1
+		}
+
+	}
+}

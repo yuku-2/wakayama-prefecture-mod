@@ -1,0 +1,19 @@
+state = {
+	id = 373
+	name = "STATE_373"
+	manpower = 34
+	state_category = pastoral
+	resources = {
+		timber = 5
+	}
+	history = {
+		owner = GOJ
+		add_core_of = GOJ
+		add_core_of = OTY # crashfix6: 解放国家コア開始時付与
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1288 1290 1293 1295 1296 1300 1301 4084 4086 4090 4094 4100 4101 }
+	local_supplies = 0.0
+}

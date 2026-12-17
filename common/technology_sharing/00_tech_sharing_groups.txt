@@ -1,0 +1,15 @@
+# 2026-12-13 監査修正: バニラ国専用定義の残存参照を遮断する空シャドー。
+# 本MODではこの仕組みを使わない。
+
+# Restored 2026-12-16: referenced by vanilla continuous_focus/generic.txt
+technology_sharing_group = {
+	id = continuous_tech_share
+	name = continuous_tech_share_group_name
+	desc = continuous_tech_share_group_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.1
+	is_faction_sharing = yes
+	available = {
+		is_in_faction = yes
+	}
+}

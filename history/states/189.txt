@@ -1,0 +1,26 @@
+state = {
+	id = 189
+	name = "STATE_189"
+	manpower = 5415
+	state_category = large_city
+	resources = {
+		food = 9
+		oil = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = MNB
+		add_core_of = MNB
+		add_core_of = NNB # crashfix6: 解放国家コア開始時付与
+		victory_points = { 864 8 }
+		buildings = {
+			industrial_complex = 4
+			arms_factory = 2
+			infrastructure = 4
+			3474 = { naval_base = 3 }
+			866 = { naval_base = 1 }
+		}
+	}
+	provinces = { 864 865 866 867 3472 3473 3474 3475 3476 3477 3478 3479 3480 3481 3482 3483 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,266 @@
+# Crashfix5 diagnostic restore (2026-12-12): vanilla definitions missing from this MOD,
+# extracted verbatim from vanilla_ref (common/doctrines/subdoctrines/air/{air_heavy_aircraft_subdoctrines.txt, air_strike_aircraft_subdoctrines.txt}, 5 definitions). Missing-only, no duplicates.
+# If the game boots with this bundle, remove/reintroduce groups one by one to isolate the cause.
+air_subdoctrine_night_bombing = {
+    track = heavy_aircraft
+    name = SUBDOCTRINE_NIGHT_BOMBING
+    description = SUBDOCTRINE_NIGHT_BOMBING_DESC
+    icon = GFX_doctrine_night_bombing_medium
+
+    xp_cost = 100
+    xp_type = air
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = {
+
+        base = 1
+        modifier = {
+            factor = 25
+            OR = {
+            	original_tag = ENG  
+            	original_tag = AST 
+            	original_tag = CAN 
+            	original_tag = NZL 
+            	original_tag = SAF 
+        	}
+    	}
+    }
+
+    # EFFECTS
+	air_strategic_bomber_night_penalty = -0.25
+
+
+    rewards = {
+		night_raids = {
+			air_night_penalty = -0.15
+		}
+        stealth_approach = {
+			strategic_bomb_visibility = -0.15
+		}
+		shared_principles = {
+			air_untrained_pilots_penalty_factor = -0.1
+		}
+		bombing_discipline = {
+			air_strategic_bomber_bombing_factor = 0.15
+		}
+		durable_airframes = {
+			air_strategic_bomber_defence_factor = 0.15			
+		}
+    }
+}
+
+air_subdoctrine_carpet_bombing = {
+    track = heavy_aircraft
+    name = SUBDOCTRINE_CARPET_BOMBING
+    description = SUBDOCTRINE_CARPET_BOMBING_DESC
+    icon = GFX_doctrine_mass_destruction_medium
+
+    xp_cost = 100
+    xp_type = air
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = {
+
+        base = 1
+        modifier = {
+            factor = 25
+            OR = {
+            	original_tag = JAP 
+            	original_tag = FRA 
+            }
+        }
+        modifier = {
+            factor = 0.5
+            is_major = no 
+        }
+    }
+
+    # EFFECTS
+	category_strat_bomber = {
+		air_bombing = 0.2
+	}
+
+    rewards = {
+		veteran_bomber_crews = {
+			ace_effectiveness_factor = 0.1
+			air_mission_xp_gain_factor = 0.05
+		}
+        breaking_the_spirit = {
+			army_bonus_air_superiority_factor = 0.05
+		}
+		destruction_campaigns = {
+			air_strategic_bomber_bombing_factor = 0.1
+		}
+		coordinated_air_operations = {
+			air_mission_efficiency = 0.05
+		}
+		defensive_formation = {
+			air_strategic_bomber_defence_factor = 0.1
+			category_strat_bomber = {
+				air_attack = 0.05
+			}
+		}
+    }
+}
+
+air_subdoctrine_deep_air_raids = {
+    track = heavy_aircraft
+    name = SUBDOCTRINE_DEEP_AIR_RAIDS
+    description = SUBDOCTRINE_DEEP_AIR_RAIDS_DESC
+    icon = GFX_doctrine_offensive_formations_medium
+
+    xp_cost = 100
+    xp_type = air
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = {
+
+        base = 1
+        modifier = {
+            factor = 25
+            OR = {
+            	original_tag = SOV 
+            	original_tag = GER 
+            }
+        }
+        modifier = {
+            factor = 0.5
+            is_major = no 
+        }
+    }
+
+    # EFFECTS
+	category_strat_bomber = {
+		air_range = 0.1
+	}
+
+    rewards = {
+		bad_weather_operations = {
+			air_weather_penalty = -0.15
+		}
+        effective_targetting = {
+			air_strategic_bomber_bombing_factor = 0.2
+		}
+		improved_mission_control = {
+			air_mission_xp_gain_factor = 0.1
+		}
+		escort_cooperation = {
+			air_escort_efficiency = 0.1
+			air_superiority_detect_factor = 0.1
+		}
+		long_range_missions = {
+			air_range_factor = 0.05
+		}
+    }
+}
+
+air_subdoctrine_flying_fortresses = {
+    track = heavy_aircraft
+    name = SUBDOCTRINE_FLYING_FORTRESSES
+    description = SUBDOCTRINE_FLYING_FORTRESSES_DESC
+    icon = GFX_doctrine_flying_fortress_medium
+
+    xp_cost = 100
+    xp_type = air
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = {
+
+        base = 1
+        modifier = {
+            factor = 25
+            original_tag = USA  
+        }
+        modifier = {
+            factor = 0.5
+            is_major = no 
+        }
+    }
+
+    # EFFECTS
+	category_strat_bomber = {
+		air_defence = 0.1
+	}
+
+    rewards = {
+		high_level_bombing = {
+			air_strategic_bomber_defence_factor = 0.2
+		}
+        experienced_gunners = {
+			category_strat_bomber = {
+				air_attack = 0.1
+			}
+		}
+		pilot_rescue_missions = {
+			air_wing_xp_loss_when_killed_factor = -0.1
+		}
+		extensive_training = {
+			air_training_xp_gain_factor = 0.1
+			air_ace_generation_chance_factor = 0.05
+		}
+		safety_landing_procedures = {
+			air_accidents_factor = -0.1
+		}
+    }
+}
+
+air_subdoctrine_carrier_strikes = {
+    track = strike_aircraft
+    name = SUBDOCTRINE_CARRIER_STRIKES
+    description = SUBDOCTRINE_CARRIER_STRIKES_DESC
+    icon = GFX_doctrine_carrier_operations_medium
+
+    xp_cost = 100
+    xp_type = air
+
+    available = {
+        always = yes
+    }
+
+     ai_will_do = { base = 0 }
+
+    # EFFECTS
+    category_carrier_cas = {
+        air_range = 0.1
+    }
+    category_carrier_nav_bomber = {
+        air_range = 0.1
+    }
+
+    rewards = {
+        deck_coordination = {
+            air_nav_efficiency = 0.1
+        }
+        specialized_torpedoes = {
+            naval_strike_targetting_factor = 0.1
+            category_carrier_nav_bomber = {
+                naval_strike_attack = 0.08
+            }
+        }
+        strike_wave_tactics = { 
+            air_cas_efficiency = 0.05
+            category_carrier_cas = {
+                air_ground_attack = 0.08
+            }
+        }
+        deck_cycle_training = {
+            sortie_efficiency = 0.1
+        }
+        optimized_deck_space_usage = {
+            carrier_capacity_penalty_reduction = -0.1
+            air_accidents_factor = -0.05
+        }
+    }
+}

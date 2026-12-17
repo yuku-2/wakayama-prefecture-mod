@@ -1,0 +1,23 @@
+state = {
+	id = 290
+	name = "STATE_290"
+	manpower = 369
+	state_category = large_town
+	resources = {
+		timber = 2
+		coal = 1
+		oil = 43
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = SKY
+		add_core_of = SKY
+		victory_points = { 1431 1 }
+		buildings = {
+			industrial_complex = 3
+			infrastructure = 2
+		}
+	}
+	provinces = { 1431 1432 4421 4422 4423 4424 4425 4426 4427 4428 4429 }
+	local_supplies = 0.0
+}

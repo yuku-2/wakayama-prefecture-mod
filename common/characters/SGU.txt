@@ -1,0 +1,24 @@
+# 新宮市 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# めはりさん（新宮市 / 市のキャラ（めはり寿司モチーフ））
+	SGU_pr_mehari_san = {
+		name = SGU_pr_mehari_san
+		portraits = {
+			army = {
+				large = GFX_portrait_SGU_pr_mehari_san
+				small = GFX_portrait_SGU_pr_mehari_san_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

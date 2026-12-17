@@ -1,0 +1,21 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/railway_gun.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	railway_gun_equipment_1 = {
+			year = 1934
+	
+			archetype = railway_gun_equipment
+			priority = 50
+			visual_level = 0
+			active = no
+	
+			build_cost_ic = 800.0
+			resources = {
+				steel = 4
+				tungsten = 2
+				chromium = 2
+			}		
+		}
+}

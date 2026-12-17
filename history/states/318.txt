@@ -1,0 +1,23 @@
+state = {
+	id = 318
+	name = "STATE_318"
+	manpower = 871
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = OWS
+		add_core_of = OWS
+		victory_points = { 1595 2 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+			1595 = { naval_base = 1 }
+		}
+	}
+	provinces = { 1590 1591 1592 1593 1594 1595 1596 1597 4747 4748 4749 4750 4751 4752 4753 4754 4755 4756 4757 4758 4759 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,5 @@
+# 川辺町 (解放国家)。色は町旗の青地を調整（2026-12-16、重複解消）。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 60 90 220 }
+color_ui = { 60 90 220 }

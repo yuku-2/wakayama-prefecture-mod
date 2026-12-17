@@ -1,0 +1,18 @@
+state = {
+	id = 214
+	name = "STATE_214"
+	manpower = 36
+	state_category = town
+	resources = {
+		timber = 1
+	}
+	history = {
+		owner = SSM
+		add_core_of = SSM
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1075 1076 1077 3780 3781 3782 }
+	local_supplies = 0.0
+}

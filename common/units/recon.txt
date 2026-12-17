@@ -1,0 +1,1021 @@
+# 担当A実装(2026-12-12): 必要数はA文書§3.3(大隊10人スケール)。
+sub_units = {
+	recon = { 
+		abbreviation = "CREC"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+		}
+
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.02
+		recon = 1
+		can_be_parachuted = yes
+
+		
+		defense = -0.5
+		breakthrough = -0.5
+		soft_attack = -0.9
+		hard_attack = -0.9
+
+		maximum_speed = 0.6 
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+		}
+
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+		
+		battalion_mult = {
+			category = category_artillery
+			soft_attack = 0.10
+		}
+		
+		forest = {
+			movement = 0.05
+		}
+		hills = {
+			movement = 0.10
+		}
+		mountain = {
+			movement = 0.10
+		}
+		jungle = {
+			movement = 0.10
+		}
+		marsh = {
+			movement = 0.10
+		}
+		plains = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		river = {
+			movement = 0.1
+		}
+		
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+
+	mot_recon = { 
+		abbreviation = "MREC"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+		}
+		
+		battalion_mult = {
+			category = category_artillery
+			soft_attack = 0.10
+		}
+
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength 		= 2
+		max_organisation 	= 20
+		default_morale 		= 0.3
+		manpower 			= 500
+		training_time 		= 120
+
+		
+		weight 				= 0.1
+		supply_consumption 	= 0.02
+		recon 				= 1.5
+		can_be_parachuted 	= yes
+
+		
+		defense = -0.09
+		breakthrough = -0.5
+		soft_attack = -0.9
+		hard_attack = -0.9
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+			motorized_equipment
+		}
+
+		transport = motorized_equipment
+
+
+		forest = {
+			movement = 0.05
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.1
+		}
+		jungle = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		plains = {
+			movement = 0.15
+		}
+		desert = {
+			movement = 0.20
+		}
+		river = {
+			movement = 0.1
+		}
+		
+		same_support_type = recon 
+	
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+			motorized_equipment = 2
+		}
+
+	}
+
+	armored_car_recon = { 
+		abbreviation = "AREC"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+		}
+
+
+		battalion_mult = {
+			category = category_artillery
+			soft_attack = 0.10
+		}
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.02
+		recon = 2
+		can_be_parachuted = yes
+
+		
+		breakthrough 	= -0.2
+		defense 		= -0.5		
+		soft_attack 	= -0.5
+		hard_attack 	= -0.5
+		
+		essential = {
+			armored_car_equipment
+		}
+
+		need = {
+			armored_car_equipment = 1
+		}
+
+		forest = {
+			movement = 0.05
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.05
+		}
+		jungle = {
+			movement = 0.05
+		}
+		
+		
+		
+		plains = {
+			movement = 0.15
+		}
+		desert = {
+			movement = 0.15
+		}
+		river = {
+			movement = 0.1
+		}
+		
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+
+	light_tank_recon = { 
+		abbreviation = "TREC"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		battalion_mult = {
+			category = category_all_armor
+			hard_attack = 0.10
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_all_armor
+			category_recon
+		}
+
+	
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.02
+		recon = 1
+		can_be_parachuted = no
+
+		
+		defense = -0.6
+		breakthrough = -0.6
+		soft_attack = -0.6
+		hard_attack = -0.6
+		armor_value = -0.6
+
+		essential = {
+			light_tank_chassis
+		}
+
+		need = {
+			light_tank_chassis = 1
+		}
+
+		forest = {
+			movement = 0.1
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.1
+		}
+		jungle = {
+			movement = 0.1
+		}
+		marsh = {
+			movement = 0.1
+		}
+		plains = {
+			movement = 0.1
+		}
+		desert = {
+			movement = 0.1
+		}
+		river = {
+			movement = 0.1
+		}
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+
+	airborne_light_armor = { 
+		abbreviation = "LTA"
+		sprite = light_armor
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_all_armor
+			category_paratroopers
+		}
+
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.02
+		recon = 1
+		can_be_parachuted = yes
+
+		
+		defense = -0.5
+		breakthrough = -0.25
+		soft_attack = -0.25
+		hard_attack = -0.25
+		armor_value = -0.5
+		can_be_parachuted = yes
+		
+		essential = {
+			light_tank_chassis
+		}
+
+		need = {
+			light_tank_chassis = 1
+		}
+
+		forest = {
+			movement = 0.1
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.1
+		}
+		jungle = {
+			movement = 0.1
+		}
+		marsh = {
+			movement = 0.1
+		}
+		plains = {
+			movement = 0.1
+		}
+		desert = {
+			movement = 0.1
+		}
+		river = {
+			movement = 0.1
+		}
+
+		same_support_type = recon
+	
+	
+	
+	
+	
+	}
+
+	rangers_support = { 
+		abbreviation = "RAN"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+			category_mountaineers
+			category_rangers
+		}
+
+
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 30
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.06
+		recon = 1
+		can_be_parachuted = yes
+
+		
+
+		maximum_speed = 0.6 
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+		}
+
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+		
+		forest = {
+			movement = 0.15
+			attack = 0.05
+		}
+		hills = {
+			movement = 0.15
+			attack = 0.05
+		}
+		mountain = {
+			movement = 0.10
+			defence = 0.05
+		}
+		jungle = {
+			movement = 0.10
+		}
+		plains = {
+			movement = 0.1
+			attack = 0.05
+		}
+		
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+
+	northern_territory_recon_support = { 
+		abbreviation = "NTR"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+			category_mountaineers
+			category_rangers
+		}
+
+
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 30
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.04
+		recon = 1
+		can_be_parachuted = yes
+
+		
+
+		maximum_speed = 0.6 
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+		}
+
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+		
+		forest = {
+			movement = 0.20
+			attack = 0.075
+		}
+		hills = {
+			movement = 0.20
+			attack = 0.075
+		}
+		mountain = {
+			movement = 0.10
+			defence = 0.05
+		}
+		jungle = {
+			movement = 0.10
+		}
+		plains = {
+			movement = 0.1
+			attack = 0.05
+		}
+		
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+
+	winter_logistics_support = { 
+		abbreviation = "WIN"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 2
+		max_organisation = 45
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+		acclimatization_cold_climate_gain_factor = 3
+
+		
+		weight = 0.1
+		supply_consumption = 0.05
+		
+		can_be_parachuted = yes
+
+		
+		
+		
+		breakthrough = -0.5
+		soft_attack = -0.5
+		hard_attack = -0.5
+		armor_value = -0.5
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+		}
+
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+		
+		snow = { 
+			attack = 0.25
+			defence = 0.25
+			movement = 0.3
+		}
+	
+	
+	
+	
+	
+	}
+
+	long_range_patrol_support = { 
+		abbreviation = "LRP"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+		}
+
+		regimental = no
+		combat_width = 0
+
+		battalion_mult = {
+			category = category_light_infantry
+			initiative = 0.02
+			add = yes
+		}
+	
+		
+		soft_attack = 0.1 
+		breakthrough = 0.3 
+			
+		
+		max_strength = 10 
+		max_organisation = 60 
+		default_morale = 0.3 
+		manpower = 5
+		training_time = 120
+		equipment_capture_factor = 0.05
+
+		
+		weight = 0.3 
+		supply_consumption = 0.04 
+		recon = 2 
+		can_be_parachuted = yes
+
+		maximum_speed = 0.6 
+		
+		essential = {
+			infantry_equipment
+			support_equipment
+		}
+
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+		
+		forest = {
+			movement = 0.15
+			attack = 0.05
+		}
+		hills = {
+			movement = 0.15
+			attack = 0.05
+		}
+		marsh = {
+			movement = 0.10
+			attack = 0.05
+		}
+		plains = {
+			movement = 0.1
+			attack = 0.05
+		}
+
+		mountain = {
+			movement = 0.15
+		}
+		jungle = {
+			movement = 0.10
+		}
+		desert = {
+			movement = 0.1
+		}
+		river = {
+			movement = 0.1
+		}
+		
+		same_support_type = recon 
+
+		snow = { 
+			attack = 0.1
+			defence = 0.1
+		}
+	
+	
+	
+	
+	
+	}
+
+	helicopter_recon = {
+		abbreviation = "HELR"
+		sprite = helicopter_brigade
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+			category_helicopter_support_companies
+		}
+
+	
+
+		
+		battalion_mult = {
+			category = category_artillery
+			soft_attack = 0.1 
+		}
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength 		= 2
+		max_organisation 	= 20
+		default_morale 		= 0.3
+		manpower 			= 500
+		training_time 		= 120
+
+		
+		weight 				= 0.1
+		supply_consumption 	= 0.070
+		recon 				= 2 
+		can_be_parachuted 	= no
+
+		essential = {
+			infantry_equipment
+			support_equipment
+			helicopter_equipment
+		}
+
+		transport = motorized_equipment 
+
+
+		forest = {
+			movement = 0.15
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.1
+		}
+		jungle = {
+			movement = 0.15
+		}
+		marsh = {
+			movement = 0.15
+		}
+		plains = {
+			movement = 0.15
+		}
+		desert = {
+			movement = 0.15
+		}
+		river = {
+			movement = 0.15
+		}
+		
+		same_support_type = recon 
+		same_support_type = helicopter_recon
+	
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+			helicopter_equipment = 2
+		}
+
+	}
+
+	elephantry = {
+		abbreviation = "ELE"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_front_line
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+			category_recon
+		}
+
+		
+		regimental = no
+		combat_width = 0
+
+		
+		max_strength = 2
+		max_organisation = 20
+		default_morale = 0.2
+		manpower = 7
+
+		
+		maximum_speed = 0.5
+		weight = 0.3
+		supply_consumption = 0.06
+
+		
+		defense = -0.6
+		breakthrough = -0.5
+		soft_attack = -0.9
+		hard_attack = -0.9
+		
+		battalion_mult = {
+			category = category_artillery
+			soft_attack = 0.15
+			supply_consumption = -0.3
+		}
+		need = {
+			infantry_equipment = 1
+			support_equipment = 1
+		}
+
+		forest = {
+			attack = 0.05
+			movement = 0.05
+		}
+
+		hills = {
+			movement = 0.1
+			attack = 0.1
+		}
+
+		mountain = {
+			attack = 0.1
+			movement = 0.1
+		}
+
+		jungle = {
+			attack = 0.1 
+			movement = 0.15 
+		}
+
+		marsh = {
+			movement = -0.2
+			attack = -0.2
+		}
+
+		urban = {
+			attack = -0.2
+			movement = -0.25
+		}
+
+		amphibious = {
+			attack = -0.2
+		}
+
+		same_support_type = recon 
+	
+	
+	
+	
+	
+	}
+}

@@ -1,0 +1,828 @@
+division_template = {
+	name = "警察師団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察師団10"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察師団8"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊8"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "消防隊5"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+}
+division_template = {
+	name = "消防隊3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "消防隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "消防団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "警備隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "和歌山東警察署"
+		location = 84
+		division_template = "警察師団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山西警察署"
+		location = 84
+		division_template = "警察師団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山北警察署"
+		location = 84
+		division_template = "警察師団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山駅前交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "大橋交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "大新交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "中之島交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "宮交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "高積交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "四箇郷交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "宮前交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "岡崎交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "有功交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀伊交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "築地交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市駅前交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "小松原交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "高松交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌浦交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "秋葉交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀三井寺交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "舟津町交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "大浦交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "雄松交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "岡山丁交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "御膳松交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "北島交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "延時交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "楠見交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "木ノ本交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "西庄交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "藤戸交番"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "加太駐在所"
+		location = 84
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第1隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第2隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第3隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第4隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第5隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第6隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第7隊"
+		location = 84
+		division_template = "警察師団10"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山県警本部第8隊"
+		location = 84
+		division_template = "警察師団8"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防局"
+		location = 84
+		division_template = "消防隊8"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "中消防署"
+		location = 84
+		division_template = "消防隊5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "中消防署南分署"
+		location = 84
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "中消防署南分署宮前出張所"
+		location = 84
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "東消防署"
+		location = 84
+		division_template = "消防隊5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "東消防署四箇郷出張所"
+		location = 84
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "東消防署河南出張所"
+		location = 84
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "東消防署岡崎分署"
+		location = 84
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "北消防署"
+		location = 84
+		division_template = "消防隊5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "北消防署加太出張所"
+		location = 84
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "北消防署紀伊分署"
+		location = 84
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "北消防署紀伊分署鳴滝出張所"
+		location = 84
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第1分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第2分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第3分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第4分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第5分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第6分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第7分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第8分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第9分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第10分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第11分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第12分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第13分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第14分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第15分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第16分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第17分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第18分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第19分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第20分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第21分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第22分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第23分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第24分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第25分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第26分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第27分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第28分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第29分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第30分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第31分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第32分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第33分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第34分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第35分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第36分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第37分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第38分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第39分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第40分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第41分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山市消防団第42分団"
+		location = 84
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和歌山海上保安部"
+		location = 84
+		division_template = "警備隊"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	fleet = {
+		name = "和歌山哨戒船団"
+		naval_base = 2167
+		task_force = {
+			name = "和歌山哨戒隊"
+			location = 2167
+			ship = {
+				name = "和歌山哨戒1号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = WAK version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "和歌山哨戒2号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = WAK version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "和歌山哨戒3号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = WAK version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "和歌山機雷1号"
+				definition = destroyer
+				equipment = {
+					hull1_mine = {
+						amount = 1
+						owner = WAK
+						version_name = "機雷型・基本型"
+					}
+				}
+			}
+		}
+	}
+}

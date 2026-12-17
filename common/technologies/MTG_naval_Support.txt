@@ -1,0 +1,2020 @@
+# 担当A実装(2026-12-12): A_tech.csv の技術のみ(266件)。CSVにないバニラ技術は定義ごと除去。
+technologies = {
+	basic_battery = {
+
+		research_cost = 1
+
+		start_year = 1922
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+			custom_effect_tooltip = medium_battery_advice_tt
+			custom_effect_tooltip = heavy_battery_advice_tt
+			custom_effect_tooltip = secondary_battery_advice_tt
+		}
+
+		
+		
+		
+		
+
+
+
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -2 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					has_tech = kii_patrol_flotilla_1
+				}
+				factor = 500
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			cat_ship_medium_battery
+			cat_ship_heavy_battery
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = basic_light_battery_hull1
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = basic_light_battery_hull2
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = basic_light_battery_hull3
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_light_battery_1
+			ship_secondaries_1
+		}
+
+	}
+
+	basic_light_battery_hull1 = {
+
+		research_cost = 1
+
+		start_year = 1936
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -3 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_2
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_light_battery_hull1
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_light_battery_2
+			ship_secondaries_2
+			ship_light_battery_2_hull1
+			ship_secondaries_2_hull1
+		}
+
+	}
+
+	improved_light_battery_hull1 = {
+
+		research_cost = 1
+
+		start_year = 1939
+
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -3 y = 11 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_3
+				factor = 20
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1940.1.1
+			}
+			
+			modifier = {
+				factor = 3
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = ITA
+					tag = JAP
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_light_battery_3
+			ship_light_battery_3_hull1
+		}
+
+	}
+
+	basic_light_battery_hull2 = {
+
+		research_cost = 1
+
+		start_year = 1936
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -2 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_2
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_light_battery_hull2
+			research_cost_coeff = 1
+		}
+
+
+		enable_equipment_modules = {
+			ship_light_battery_2
+			ship_secondaries_2
+			ship_light_battery_2_hull2
+			ship_secondaries_2_hull2
+		}
+
+	}
+
+	improved_light_battery_hull2 = {
+
+		research_cost = 1
+
+		start_year = 1939
+
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -2 y = 11 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_3
+				factor = 20
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1940.1.1
+			}
+			
+			modifier = {
+				factor = 3
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = ITA
+					tag = JAP
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_light_battery_3
+			ship_light_battery_3_hull2
+		}
+
+	}
+
+	basic_light_battery_hull3 = {
+
+		research_cost = 1
+
+		start_year = 1936
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -1 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_2
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_light_battery_hull3
+			research_cost_coeff = 1
+		}
+
+
+		enable_equipment_modules = {
+			ship_light_battery_2
+			ship_secondaries_2
+			ship_light_battery_2_hull3
+			ship_secondaries_2_hull3
+		}
+
+	}
+
+	improved_light_battery_hull3 = {
+
+		research_cost = 1
+
+		start_year = 1939
+
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = -1 y = 11 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = kii_patrol_flotilla_3
+				factor = 20
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1940.1.1
+			}
+			
+			modifier = {
+				factor = 3
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = ITA
+					tag = JAP
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_light_battery_3
+			ship_light_battery_3_hull3
+		}
+
+	}
+
+	basic_torpedo = {
+
+		research_cost = 2
+
+		start_year = 1922
+
+
+
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = JAP
+					tag = USA
+					tag = GER
+				}
+				factor = 5
+			}
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules 
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_ship_torpedo_launcher_hull1
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = improved_ship_torpedo_launcher_hull2
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = improved_ship_torpedo_launcher_hull3
+			research_cost_coeff = 1
+		}
+
+
+		enable_equipment_modules = {
+			ship_torpedo_1
+		}
+
+	}
+
+	improved_ship_torpedo_launcher_hull1 = {
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1937.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1938.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = advanced_ship_torpedo_launcher_hull1
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_2
+			ship_torpedo_2_hull1
+		}
+
+	}
+
+	advanced_ship_torpedo_launcher_hull1 = {
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			modifier = {
+				factor = 1.5
+				date > 1941.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1942.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = modern_ship_torpedo_launcher_hull1
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_3
+			ship_torpedo_3_hull1
+		}
+
+	}
+
+	modern_ship_torpedo_launcher_hull1 = {
+
+		research_cost = 1.5
+
+		start_year = 1944
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 19 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_torpedo_4
+			ship_torpedo_4_hull1
+		}
+
+	}
+
+	improved_ship_torpedo_launcher_hull2 = {
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 1 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1937.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1938.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = advanced_ship_torpedo_launcher_hull2
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_2
+			ship_torpedo_2_hull2
+		}
+
+	}
+
+	advanced_ship_torpedo_launcher_hull2 = {
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 1 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			modifier = {
+				factor = 1.5
+				date > 1941.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1942.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = modern_ship_torpedo_launcher_hull2
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_3
+			ship_torpedo_3_hull2
+		}
+
+	}
+
+	modern_ship_torpedo_launcher_hull2 = {
+
+		research_cost = 1.5
+
+		start_year = 1944
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 1 y = 19 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_torpedo_4
+			ship_torpedo_4_hull2
+		}
+
+	}
+
+	improved_ship_torpedo_launcher_hull3 = {
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 2 y = 5 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1937.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1938.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = advanced_ship_torpedo_launcher_hull3
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_2
+			ship_torpedo_2_hull3
+		}
+
+	}
+
+	advanced_ship_torpedo_launcher_hull3 = {
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 2 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			modifier = {
+				factor = 1.5
+				date > 1941.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1942.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = modern_ship_torpedo_launcher_hull3
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_3
+			ship_torpedo_3_hull3
+		}
+
+	}
+
+	modern_ship_torpedo_launcher_hull3 = {
+
+		research_cost = 1.5
+
+		start_year = 1944
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 2 y = 19 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			ship_torpedo_4
+			ship_torpedo_4_hull3
+		}
+
+	}
+
+	basic_naval_mines = {
+
+		research_cost = 2
+
+		start_year = 1922
+
+
+
+
+
+
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+					tag = SOV
+				}
+				factor = 6
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				is_major = no
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_naval_mines
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			ship_mine_layer_1
+			ship_mine_sweeper_1
+		}
+
+	}
+
+	improved_naval_mines = {
+
+		research_cost = 2
+
+		start_year = 1936
+
+
+
+
+
+
+
+		naval_mines_damage_factor = 0.3 
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+					tag = SOV
+				}
+				factor = 4
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				is_major = no
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = advanced_naval_mines
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = degaussing
+			research_cost_coeff = 1
+		}
+
+	}
+
+	advanced_naval_mines = {
+
+		research_cost = 2
+
+		start_year = 1940
+
+		
+		
+		
+		
+
+
+
+
+
+
+		naval_mines_damage_factor = 0.3 
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = USA
+					tag = ENG
+				}
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = airsweep_mines_bba
+			research_cost_coeff = 1
+		}
+
+	}
+
+	degaussing = {
+
+		research_cost = 1
+
+		start_year = 1938
+
+		naval_mines_effect_reduction = 0.5
+
+
+		destroyer = {
+			sub_detection = 0.1
+			}
+		light_cruiser = {
+			sub_detection = 0.1
+			}
+		heavy_cruiser = {
+			sub_detection = 0.1
+			}
+			
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 1 y = 10 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+					tag = SOV
+				}
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minesweeping
+			naval_equipment
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_submarine_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+	}
+
+	airsweep_mines_bba = {
+		allow_branch = {
+			has_dlc = "By Blood Alone"
+		}
+
+		research_cost = 1
+
+		start_year = 1942
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 16 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			naval_mines
+			naval_minesweeping
+			naval_equipment
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			demining_coil
+		}
+
+	}
+
+	basic_dp_light_battery = {
+
+		research_cost = 1
+
+		start_year = 1936
+
+
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = secondary_battery_advice_tt
+		}
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 11 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = improved_dp_light_battery
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			dp_light_battery_2
+			dp_ship_secondaries_2
+			dp_light_battery_1
+			dp_ship_secondaries_1
+		}
+
+	}
+
+	improved_dp_light_battery = {
+
+		research_cost = 1
+
+		start_year = 1940
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = secondary_battery_advice_tt
+		}
+
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = advanced_dp_light_battery
+			research_cost_coeff = 1
+		}
+
+		enable_equipment_modules = {
+			dp_light_battery_3
+			dp_ship_secondaries_3
+		}
+
+	}
+
+	advanced_dp_light_battery = {
+
+		research_cost = 1
+
+		start_year = 1944
+
+
+
+		on_research_complete = {
+			custom_effect_tooltip = secondary_battery_advice_tt
+		}
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 19 }
+		}
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = ENG
+					tag = USA
+					tag = JAP
+				}
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		enable_equipment_modules = {
+			dp_light_battery_4
+			dp_ship_secondaries_4
+		}
+
+	}
+
+	fire_control_methods_1 = {
+		start_year = 1936
+
+
+		research_cost = 1.5
+
+		battleship = {
+			lg_attack = 0.05
+			hg_attack = 0.05
+		}
+		battle_cruiser = {
+			lg_attack = 0.05
+			hg_attack = 0.05
+		}
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_navy_size = { size < 10 }
+				factor = 0.1
+			}
+			
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			
+			modifier = {				
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = JAP
+					tag = ITA
+				}
+				factor = 5
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = GER
+				NOT = { has_completed_focus = GER_plan_z }
+			}
+			
+			modifier = {
+				factor = 0
+				original_tag = SOV
+				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+			}
+
+			modifier = {
+				factor = 2
+				date > 1938.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules 
+			mio_cat_tech_all_cruiser_and_modules 
+			mio_cat_tech_all_destroyer_and_modules 
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = fire_control_methods_2
+			research_cost_coeff = 1
+		}
+
+	}
+
+	fire_control_methods_2 = {
+		start_year = 1939
+
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		research_cost = 1.5
+
+		battleship = {
+			lg_attack = 0.1
+			hg_attack = 0.1
+		}
+		battle_cruiser = {
+			lg_attack = 0.1
+			hg_attack = 0.1
+		}
+		heavy_cruiser = {
+			lg_attack = 0.05
+			hg_attack = 0.05
+		}
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			
+			modifier = {				
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = JAP
+					tag = ITA
+				}
+				date > 1939.1.1
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 2
+				date > 1940.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1941.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules 
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules 
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = fire_control_methods_3
+			research_cost_coeff = 1
+		}
+
+	}
+
+	fire_control_methods_3 = {
+		start_year = 1942
+
+
+		research_cost = 1.5
+		battleship = {
+			lg_attack = 0.15
+			hg_attack = 0.15
+		}
+		battle_cruiser = {
+			lg_attack = 0.15
+			hg_attack = 0.15
+		}
+		heavy_cruiser = {
+			lg_attack = 0.1
+			hg_attack = 0.1
+		}
+		light_cruiser = {
+			lg_attack = 0.1
+			hg_attack = 0.1
+		}
+		destroyer = {
+			lg_attack = 0.05
+			hg_attack = 0.05
+		}
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {				
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = JAP
+					tag = ITA
+				}
+				date > 1941.1.1
+				factor = 5
+			}
+			modifier = {
+				factor = 0.1
+				original_tag = GER				
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+	}
+
+	damage_control_1 = {
+		start_year = 1936
+
+
+		research_cost = 1.5
+
+		critical_receive_chance = -0.1
+		naval_critical_effect_factor = -0.1
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				date < 1937.1.1
+			}
+			modifier = {
+				has_navy_size = { size < 10 }
+				factor = 0.1
+			}
+			modifier = {
+				is_historical_focus_on = yes
+				tag = JAP
+				factor = 0.25
+			}
+			modifier = {
+				tag = USA
+				factor = 3
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_submarine_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = damage_control_2
+			research_cost_coeff = 1
+		}
+
+	}
+
+	damage_control_2 = {
+		start_year = 1939
+
+
+		research_cost = 1.5
+
+		critical_receive_chance = -0.1
+		naval_critical_effect_factor = -0.1
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				date < 1939.1.1
+			}
+			modifier = {
+				is_historical_focus_on = yes
+				tag = JAP
+				factor = 0.25
+			}
+			modifier = {
+				tag = USA
+				factor = 3
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_submarine_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = damage_control_3
+			research_cost_coeff = 1
+		}
+
+	}
+
+	damage_control_3 = {
+		start_year = 1942
+
+
+		research_cost = 1.5
+		critical_receive_chance = -0.1
+		naval_critical_effect_factor = -0.1
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 0
+				date < 1941.1.1
+			}
+			modifier = {
+				is_historical_focus_on = yes
+				tag = JAP
+				factor = 0.25
+			}
+			modifier = {
+				tag = USA
+				factor = 3
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_capital_ship_and_modules
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_submarine_and_modules
+			mio_cat_tech_all_carrier_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	
+	}
+
+	mtg_transport = { 
+
+		transport_capacity = -0.33
+		naval_invasion_prep_days = -10
+		naval_invasion_division_cap = 2 
+		naval_invasion_plan_cap = 1
+
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_naval_support_ships	
+			}
+		}
+
+	
+
+	
+
+		research_cost = 1.5
+		start_year = 1922
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 1 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0.5
+				has_war = no
+			}
+
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+			modifier = {
+				has_war_with = JAP
+				factor = 2
+			}
+
+			modifier = {
+				factor = 3
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 2
+				tag = ENG
+			}
+		}
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = mtg_landing_craft
+			research_cost_coeff = 1
+		}
+
+	}
+
+	mtg_landing_craft = {
+
+		
+		amphibious_invasion_defence = 0.15
+		naval_invasion_prep_days = -10
+		naval_invasion_division_cap = 4 
+		naval_invasion_plan_cap = 3	
+		
+
+
+
+
+
+
+		force_use_small_tech_layout = yes
+		show_equipment_icon = yes
+
+		research_cost = 2
+		start_year = 1940
+
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 13 }
+		}
+
+		ai_will_do = {
+			factor = 5
+
+			modifier = {
+				factor = 0.1
+				has_war = no
+			}
+
+			modifier = {
+				factor = 15
+				tag = USA				
+				date > 1942.1.1
+			}
+			modifier = {
+				factor = 15
+				tag = ENG				
+				date > 1941.6.1
+			}
+			modifier = {
+				factor = 15
+				tag = JAP
+			}
+		}
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	
+		path = {
+			leads_to_tech = mtg_tank_landing_craft
+			research_cost_coeff = 1
+		}
+
+		enable_equipments = {
+			floating_harbor_equipment_1
+		}
+
+	}
+
+	mtg_tank_landing_craft = {
+
+		amphibious_invasion = 0.25
+		amphibious_invasion_defence = 0.5
+		naval_invasion_prep_days = -10
+		naval_invasion_division_cap = 5 
+		naval_invasion_plan_cap = 4			
+		
+
+		research_cost = 2
+		start_year = 1944
+		folder = {
+			name = mtgnavalsupportfolder
+			position = { x = 0 y = 19 }
+		}
+
+		ai_will_do = {
+			factor = 2
+
+			modifier = {
+				factor = 0.5
+				has_war = no
+			}
+
+			modifier = {
+				factor = 20
+				tag = USA
+			}
+			modifier = {
+				factor = 2
+				has_war_with = JAP
+			}
+			modifier = {
+				factor = 3
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 2
+				tag = ENG
+			}
+		}
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	
+	}
+}

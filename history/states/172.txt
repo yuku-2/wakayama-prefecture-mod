@@ -1,0 +1,18 @@
+state = {
+	id = 172
+	name = "STATE_172"
+	manpower = 2721
+	state_category = large_town
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = MIH
+		add_core_of = MIH
+		victory_points = { 748 4 }
+		buildings = {
+			industrial_complex = 3
+			infrastructure = 4
+		}
+	}
+	provinces = { 748 3317 3318 }
+	local_supplies = 0.0
+}

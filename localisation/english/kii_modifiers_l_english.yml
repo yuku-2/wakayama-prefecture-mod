@@ -1,0 +1,8 @@
+﻿l_english:
+ kii_supply_floor_03:0 "Local Supply Network (Small)"
+ kii_supply_floor_07:0 "Local Supply Network (Medium)"
+ kii_supply_floor_12:0 "Local Supply Network (Large)"
+ kii_supply_floor_20:0 "Local Supply Network (Very Large)"
+ kii_food_state_1:0 "Bounty of Food (Stage 1)"
+ kii_food_state_2:0 "Bounty of Food (Stage 2)"
+ kii_food_state_3:0 "Bounty of Food (Stage 3)"

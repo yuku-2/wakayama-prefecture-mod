@@ -1,0 +1,21 @@
+state = {
+	id = 294
+	name = "STATE_294"
+	manpower = 82
+	state_category = town
+	resources = {
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = SKY
+		add_core_of = SKY
+		victory_points = { 1439 3 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+	provinces = { 1439 4443 }
+	local_supplies = 0.0
+}

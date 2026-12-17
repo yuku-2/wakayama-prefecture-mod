@@ -1,0 +1,85 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	train_equipment = {
+		year = 1910
+
+		is_archetype = yes
+		is_buildable = no
+		active = no
+		type = train
+		picture = archetype_train
+		group_by = archetype
+		sprite = train
+
+		interface_category = interface_category_land
+
+		armor_value = 0 
+
+		lend_lease_cost = 20
+
+		build_cost_ic = 70
+
+	
+	}
+
+	train_equipment_1 = {
+
+		air_attack = 0
+
+		year = 1910
+
+		archetype = train_equipment
+		priority = 10
+
+		armor_value = 0 
+
+		build_cost_ic = 70
+
+	
+		resources = {
+			steel = 1
+		}
+
+	}
+
+	train_equipment_2 = {
+
+		air_attack = 0
+
+		armor_value = 0
+
+		year = 1940
+
+		archetype = train_equipment
+		parent = train_equipment_1
+		priority = 20
+
+		build_cost_ic = 50
+
+	
+		resources = {
+			steel = 1
+		}
+
+	}
+
+	train_equipment_3 = {
+
+		year = 1936
+
+		archetype = train_equipment
+		parent = train_equipment_1
+		priority = 30
+
+		armor_value = 250 
+		air_attack = 18
+
+		build_cost_ic = 105
+
+	
+		resources = {
+			steel = 2
+		}
+
+	}
+}

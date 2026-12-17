@@ -1,0 +1,264 @@
+division_template = {
+	name = "警察師団2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊4"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "消防隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "消防隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防団1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警備隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "尾鷲警察署"
+		location = 1582
+		division_template = "警察師団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲駅前交番"
+		location = 1582
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "三木里駐在所"
+		location = 1582
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "賀田駐在所"
+		location = 1582
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "三重紀北消防組合消防本部"
+		location = 1582
+		division_template = "消防隊4"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲消防署"
+		location = 1582
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "輪内出張所"
+		location = 1582
+		division_template = "消防隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第1分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第2分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第3分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第4分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第5分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第6分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第7分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第8分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第9分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第10分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第11分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第12分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第13分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第14分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第15分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第16分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第17分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲市消防団第18分団"
+		location = 1582
+		division_template = "消防団1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "尾鷲海上保安部"
+		location = 1582
+		division_template = "警備隊"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	fleet = {
+		name = "尾鷲哨戒船団"
+		naval_base = 1582
+		task_force = {
+			name = "尾鷲哨戒隊"
+			location = 1582
+			ship = {
+				name = "尾鷲哨戒1号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = OWS version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "尾鷲哨戒2号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = OWS version_name = "哨戒船団・基本型" }
+				}
+			}
+		}
+	}
+}

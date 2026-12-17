@@ -1,0 +1,136 @@
+# 担当5不具合潰し (2026-12-12): 参照先spriteが実在しなかった技術/装備/ディシジョン分類アイコンを
+# バニラ既存テクスチャへ代替接続。新規絵は生成していない。公式アイコン差し替え時はtexturefileを変更する。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_advanced_ship_torpedo_launcher_hull1_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_advanced_ship_torpedo_launcher_hull2_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_advanced_ship_torpedo_launcher_hull3_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_archetype_amphibious_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/generic_amphibious_tank_1.dds"
+	}
+	spriteType = {
+		name = "GFX_archetype_specialist_armored_vehicles_medium"
+		texturefile = "gfx/interface/archetypes/archetype_armored_car_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_basic_light_battery_hull1_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_basic_light_battery_hull2_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_basic_light_battery_hull3_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_commercial_nuclear_reactor_tech_medium"
+		texturefile = "gfx/interface/technologies/nuclear_reactor.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_generic_formable_nations"
+		texturefile = "gfx/interface/decisions/decision_generic_decision.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_generic_political_actions"
+		texturefile = "gfx/interface/decisions/decision_generic_political_discourse.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_light_battery_hull1_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_light_battery_hull2_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_light_battery_hull3_medium"
+		texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/light_battery_icn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_ship_torpedo_launcher_hull1_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_ship_torpedo_launcher_hull2_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_improved_ship_torpedo_launcher_hull3_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_attack_drone_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_attack_drone_2_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_civilian_vehicle_conversion_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_engineer_vehicle_medium"
+		texturefile = "gfx/interface/technologies/engineers.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_forest_vehicle_adaptation_medium"
+		# 2026-12-16: dedicated 64x64 DDS (truck + pines). The vanilla truck
+		# texture overflowed the 72px small-item frame (icon at x=3) and
+		# spriteType has no scale field (Unexpected token), so the picture
+		# itself is sized to fit inside the frame.
+		texturefile = "gfx/interface/technologies/kii_forest_vehicle_adaptation.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_mountain_vehicle_adaptation_medium"
+		texturefile = "gfx/interface/technologies/mountain.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_recon_drone_1_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_recon_drone_2_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_modern_ship_torpedo_launcher_hull1_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_modern_ship_torpedo_launcher_hull2_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_modern_ship_torpedo_launcher_hull3_medium"
+		texturefile = "gfx/interface/technologies/homing_torpedo.dds"
+	}
+	spriteType = {
+		name = "GFX_mountain_gun_medium"
+		texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_land_large_caliber_kinetic_energy_sabot_gd_tech_medium"
+		texturefile = "gfx/interface/technologies/artillery2.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_land_large_caliber_kinetic_energy_sabot_no_gd_tech_medium"
+		texturefile = "gfx/interface/technologies/artillery2.dds"
+	}
+	spriteType = {
+		name = "GFX_stronghold_network_tech_medium"
+		texturefile = "gfx/interface/technologies/fort.dds"
+	}
+}

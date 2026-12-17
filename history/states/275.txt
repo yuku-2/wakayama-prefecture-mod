@@ -1,0 +1,19 @@
+state = {
+	id = 275
+	name = "STATE_275"
+	manpower = 0
+	state_category = town
+	resources = {
+		timber = 5
+		coal = 1
+	}
+	history = {
+		owner = KWK
+		add_core_of = KWK
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1400 1401 1402 1403 4365 4366 4367 4368 4369 4370 4371 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,24 @@
+# 日高川町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# あゆの助（日高川町 / 町公式（2025年8月公式認定））
+	HDG_pr_ayunosuke = {
+		name = HDG_pr_ayunosuke
+		portraits = {
+			army = {
+				large = GFX_portrait_HDG_pr_ayunosuke
+				small = GFX_portrait_HDG_pr_ayunosuke_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality hill_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

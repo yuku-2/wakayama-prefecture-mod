@@ -1,0 +1,24 @@
+state = {
+	id = 334
+	name = "STATE_334"
+	manpower = 1455
+	state_category = town
+	resources = {
+		coal = 1
+		food = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = KHK
+		add_core_of = KHK
+		add_core_of = MYA # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1712 4 }
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 3
+		}
+	}
+	provinces = { 1690 1693 1694 1696 1700 1703 1704 1706 1709 1712 1715 1720 1721 4930 4932 4933 4934 4937 4941 4949 4956 4957 4958 }
+	local_supplies = 0.0
+}

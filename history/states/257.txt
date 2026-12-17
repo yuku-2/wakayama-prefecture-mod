@@ -1,0 +1,23 @@
+state = {
+	id = 257
+	name = "STATE_257"
+	manpower = 992
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 1
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = YSN
+		add_core_of = YSN
+		victory_points = { 1331 2 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1329 1330 1331 1332 4195 4196 4197 4198 4199 4200 4201 4202 4203 }
+	local_supplies = 0.0
+}

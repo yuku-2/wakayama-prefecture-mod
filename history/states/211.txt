@@ -1,0 +1,25 @@
+state = {
+	id = 211
+	name = "STATE_211"
+	manpower = 2398
+	state_category = city
+	resources = {
+		timber = 6
+		coal = 2
+		food = 1
+		oil = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = SSM
+		add_core_of = SSM
+		victory_points = { 1054 5 }
+		buildings = {
+			industrial_complex = 5
+			infrastructure = 3
+			1054 = { naval_base = 2 }
+		}
+	}
+	provinces = { 1051 1052 1053 1054 1055 1056 1057 1058 1059 1060 1061 1062 3728 3729 3730 3731 3732 3734 3735 3736 3737 3738 3739 3740 3741 3742 3743 3744 3745 3746 3747 3748 3749 3750 3751 3752 3753 3754 3755 }
+	local_supplies = 0.0
+}

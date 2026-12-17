@@ -1,0 +1,22 @@
+state = {
+	id = 380
+	name = "STATE_380"
+	manpower = 882
+	state_category = rural
+	resources = {
+		coal = 2
+		timber = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KOY
+		add_core_of = KOY
+		victory_points = { 637 1 }
+		buildings = {
+			industrial_complex = 2
+			infrastructure = 2
+		}
+	}
+	provinces = { 632 634 637 638 3112 3113 3115 3116 3117 3124 3125 3126 3132 }
+	local_supplies = 0.0
+}

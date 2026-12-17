@@ -1,0 +1,8 @@
+﻿l_japanese:
+ kii_supply_floor_03:0 "地元の補給網（小）"
+ kii_supply_floor_07:0 "地元の補給網（中）"
+ kii_supply_floor_12:0 "地元の補給網（大）"
+ kii_supply_floor_20:0 "地元の補給網（特大）"
+ kii_food_state_1:0 "食料の恵み（段階1）"
+ kii_food_state_2:0 "食料の恵み（段階2）"
+ kii_food_state_3:0 "食料の恵み（段階3）"

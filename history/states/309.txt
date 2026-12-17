@@ -1,0 +1,21 @@
+state = {
+	id = 309
+	name = "STATE_309"
+	manpower = 89
+	state_category = town
+	resources = {
+		timber = 3
+		coal = 1
+	}
+	history = {
+		owner = NSG
+		add_core_of = NSG
+		victory_points = { 1539 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1539 1540 1541 4659 4660 4661 4662 4663 4664 4665 4666 4667 }
+	local_supplies = 0.0
+}

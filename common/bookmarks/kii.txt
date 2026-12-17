@@ -1,0 +1,438 @@
+# ブックマーク「消失から六か月」（2026-12-13 国家選択画面の独自UI化）
+# 原因対策: minor=yes が無い国は全て「列強」として大肖像カード（横150px・1行）に並ぶため、
+# 47件全て列強扱いだと 47*150=7050px になって画面（1225px）から飛び出す（バニラは列強7件）。
+# 対策: 列強は地域代表8件（既存資料の6列強＋紀の川市・五條市。表示上の選定で首長・イデオロギーとは無関係）、
+# 残り39件は minor=yes で名前付きカードのグリッド（8列×5行）へ。解放31件はブックマークに入れない
+# （開始時に存在せず、講和会議・解放で登場する。--- の説明文でその旨を明示する）。
+# フィルタは地域ラベル5件（紀北・紀中・紀南・東紀州・吉野）。大陸・新コンテンツのフィルタは全件同条件のため使わない。
+# 2026-12-16ユーザー指示で単一グリッドから元の形へ戻した: 上段は全地域の主要国8件を常時表示、
+# 下段は地域フィルタでその地域の全市町村（列強含む）を表示。小国カードに国名がないのはバニラ通常。
+# 2026-12-16実機で確定した原因: minor国は、自国のフォーカスツリーに属する focuses を
+# ブックマークに持たないと下段リストに出ない（汎用ツリーのfocusesでは不可、海南市で検証）。
+# そのためminor39件に仮ツリー（common/national_focus/kii_minor_placeholder.txt）を用意した。
+# NF実装時に各市町村の固有ツリーへ置き換えること。scrollable_country_list は原因ではなかった。
+bookmarks = {
+	bookmark = {
+		name = "KII_BOOKMARK_SIX_MONTHS"
+		desc = "KII_BOOKMARK_SIX_MONTHS_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_kii_bookmark_six_months"
+		default_country = "WAK"
+		default = yes
+
+		filters = { label }
+		label_order = { kii_region_kihoku kii_region_kichu kii_region_kinan kii_region_higashikishu kii_region_yoshino }
+		sort_unplayed_first = no # 地域順の並びを固定する（未プレイ優先で並び替えない）
+		include_majors_in_minor_list = yes # 下段は選択地域の全市町村（列強含む）を表示する
+		apply_filter_to_majors = no # 上段の大カードはフィルタ時も全地域の主要国8件を常時表示する
+		apply_filter_to_other_country = yes # フィルタ時は --- を隠す
+		scrollable_country_list = no # 下段グリッド12列x4行に地域最大12件が収まる
+
+		"WAK" = { history = "WAK_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kihoku } ideas = { kii_cohesion_sp05_wp02 } }
+		"KNK" = { history = "KNK_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kihoku } ideas = { kii_cohesion_sp05_wm03 } }
+		"HAS" = { history = "HAS_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kihoku } ideas = { kii_cohesion_sp05_wm03 } }
+		"GOJ" = { history = "GOJ_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_yoshino } ideas = { kii_cohesion_sp03_w00 } }
+		"GOB" = { history = "GOB_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kichu } ideas = { kii_cohesion_sp03_w00 } }
+		"TNB" = { history = "TNB_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kinan } ideas = { kii_cohesion_sp05_wp02 } }
+		"SGU" = { history = "SGU_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_kinan } ideas = { kii_cohesion_sp03_w00 } }
+		"OWS" = { history = "OWS_KII_BOOKMARK_DESC" ideology = neutrality version = base_game label = { kii_region_higashikishu } ideas = { kii_cohesion_sp03_wp05 } }
+		"KAN" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KAN_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kan_political_effort kan_army_effort kan_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_sp03_wp05 }
+		}
+		"IWD" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "IWD_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { iwd_political_effort iwd_army_effort iwd_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_sp05_wm03 }
+		}
+		"KMN" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KMN_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kmn_political_effort kmn_army_effort kmn_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"KTG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KTG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ktg_political_effort ktg_army_effort ktg_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"KDY" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KDY_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kdy_political_effort kdy_army_effort kdy_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"KOY" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KOY_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { koy_political_effort koy_army_effort koy_industrial_effort }
+			label = { kii_region_kihoku }
+			ideas = { kii_cohesion_s00_wp03 }
+		}
+		"ARD" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "ARD_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ard_political_effort ard_army_effort ard_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"ARK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "ARK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ark_political_effort ark_army_effort ark_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"YUA" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "YUA_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { yua_political_effort yua_army_effort yua_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"HRG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "HRG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hrg_political_effort hrg_army_effort hrg_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"MIH" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "MIH_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { mih_political_effort mih_army_effort mih_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_wp05 }
+		}
+		"HDK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "HDK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hdk_political_effort hdk_army_effort hdk_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"YUR" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "YUR_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { yur_political_effort yur_army_effort yur_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_wp05 }
+		}
+		"INM" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "INM_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { inm_political_effort inm_army_effort inm_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"HDG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "HDG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hdg_political_effort hdg_army_effort hdg_industrial_effort }
+			label = { kii_region_kichu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"MNB" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "MNB_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { mnb_political_effort mnb_army_effort mnb_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"KMT" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KMT_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kmt_political_effort kmt_army_effort kmt_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"SRH" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "SRH_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { srh_political_effort srh_army_effort srh_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sp03_wp05 }
+		}
+		"SSM" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "SSM_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ssm_political_effort ssm_army_effort ssm_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"KSM" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KSM_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ksm_political_effort ksm_army_effort ksm_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sp03_wp05 }
+		}
+		"KZG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KZG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kzg_political_effort kzg_army_effort kzg_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_s00_wp03 }
+		}
+		"NCK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "NCK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { nck_political_effort nck_army_effort nck_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"TAI" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "TAI_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { tai_political_effort tai_army_effort tai_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_sm03_w00 }
+		}
+		"KTY" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KTY_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kty_political_effort kty_army_effort kty_industrial_effort }
+			label = { kii_region_kinan }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+		"KMA" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KMA_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kma_political_effort kma_army_effort kma_industrial_effort }
+			label = { kii_region_higashikishu }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"MHM" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "MHM_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { mhm_political_effort mhm_army_effort mhm_industrial_effort }
+			label = { kii_region_higashikishu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"KIH" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KIH_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kih_political_effort kih_army_effort kih_industrial_effort }
+			label = { kii_region_higashikishu }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"KHK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KHK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { khk_political_effort khk_army_effort khk_industrial_effort }
+			label = { kii_region_higashikishu }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"YSN" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "YSN_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ysn_political_effort ysn_army_effort ysn_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"OYD" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "OYD_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { oyd_political_effort oyd_army_effort oyd_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_sp03_w00 }
+		}
+		"SMC" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "SMC_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { smc_political_effort smc_army_effort smc_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_w00 }
+		}
+		"HGY" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "HGY_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { hgy_political_effort hgy_army_effort hgy_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp03 }
+		}
+		"KWK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KWK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kwk_political_effort kwk_army_effort kwk_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+		"KRT" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KRT_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { krt_political_effort krt_army_effort krt_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+		"TNK" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "TNK_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { tnk_political_effort tnk_army_effort tnk_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp03 }
+		}
+		"NSG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "NSG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { nsg_political_effort nsg_army_effort nsg_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+		"TTG" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "TTG_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { ttg_political_effort ttg_army_effort ttg_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp03 }
+		}
+		"KKM" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "KKM_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { kkm_political_effort kkm_army_effort kkm_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+		"SKY" = {
+			minor = yes
+			assume_not_played_if_missing_data = yes
+			history = "SKY_KII_BOOKMARK_DESC"
+			ideology = neutrality
+			version = base_game
+			focuses = { sky_political_effort sky_army_effort sky_industrial_effort }
+			label = { kii_region_yoshino }
+			ideas = { kii_cohesion_s00_wp01 }
+		}
+
+		"---" = {
+			history = "OTHER_KII_BOOKMARK_DESC"
+		}
+
+		effect = {
+			randomize_weather = 12345 # バニラのブックマークに必須（the_gathering_storm.txt の注記）
+		}
+	}
+}

@@ -1,0 +1,90 @@
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防団5"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+}
+division_template = {
+	name = "基地警備隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+units = {
+	division = {
+		name = "由良駐在所"
+		location = 773
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "由良町消防団第1分団"
+		location = 773
+		division_template = "消防団5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "由良町消防団第2分団"
+		location = 773
+		division_template = "消防団5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "由良町消防団第3分団"
+		location = 773
+		division_template = "消防団5"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "由良基地分遣隊"
+		location = 773
+		division_template = "基地警備隊"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+	fleet = {
+		name = "由良哨戒船団"
+		naval_base = 773
+		task_force = {
+			name = "由良哨戒隊"
+			location = 773
+			ship = {
+				name = "由良哨戒1号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = YUR version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "由良機雷1号"
+				definition = destroyer
+				equipment = {
+					hull1_mine = {
+						amount = 1
+						owner = YUR
+						version_name = "機雷型・基本型"
+					}
+				}
+			}
+		}
+	}
+}

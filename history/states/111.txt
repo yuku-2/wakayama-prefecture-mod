@@ -1,0 +1,23 @@
+state = {
+	id = 111
+	name = "STATE_111"
+	manpower = 495
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 5
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KNK
+		add_core_of = KNK
+		add_core_of = MYM # crashfix6: 解放国家コア開始時付与
+		victory_points = { 505 2 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 502 503 504 505 506 507 2872 2873 2874 2875 2876 2877 2878 }
+	local_supplies = 0.0
+}

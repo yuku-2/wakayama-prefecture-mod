@@ -1,0 +1,70 @@
+# 艦名プール (2026-12-13 監査修正)
+# common/units/names_ships は replace_path 対象で空だったため、新規建造艦の
+# 名前供給源が無かった。全78タグ共通で、市町村名を艦名候補に使う。
+# 書式はバニラ common/units/names_ships/ARG_ship_names.txt と同形。
+
+KII_DD_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	fallback_name = "哨戒艇 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}
+
+KII_CL_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CL
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser }
+	fallback_name = "巡視船 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}
+
+KII_CA_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CA
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_cruiser heavy_cruiser }
+	fallback_name = "警備艦 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}
+
+KII_BB_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_BB
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_heavy battleship battle_cruiser }
+	fallback_name = "大型警備艦 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}
+
+KII_SS_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_SS
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	fallback_name = "潜水艇 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}
+
+KII_CV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CV
+	for_countries = { WAK KAN HAS ARD GOB KNK IWD KMN KTG KDY KOY YUA HRG ARK YUR HDK MIH HDG INM MNB TNB KMT SRH SSM KSM KZG NCK TAI SGU KTY KMA MHM KIH OWS KHK GOJ YSN OYD SMC KKM KWK KRT SKY TNK TTG NSG HGY SHM NGM MST UTD KKW NKA MYM KGW KNG HZN KIB KNY SMZ KWB NKT MIY RYJ NNB NNK NKH OTN HKW KZA KMG HNG KNS MYA KIW UDN NSY OTY }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	fallback_name = "航空母艦 %d"
+	unique = {
+		"和歌山市" "海南市" "橋本市" "有田市" "御坊市" "紀の川市" "岩出市" "紀美野町" "かつらぎ町" "九度山町" "高野町" "湯浅町" "広川町" "有田川町" "由良町" "日高町" "美浜町" "日高川町" "印南町" "みなべ町" "田辺市" "上富田町" "白浜町" "すさみ町" "串本町" "古座川町" "那智勝浦町" "太地町" "新宮市" "北山村" "熊野市" "御浜町" "紀宝町" "尾鷲市" "紀北町" "五條市" "吉野町" "大淀町" "下市町" "上北山村" "川上村" "黒滝村" "下北山村" "天川村" "十津川村" "野迫川村" "東吉野村" "下津町" "野上町" "美里町" "打田町" "粉河町" "那賀町" "桃山町" "貴志川町" "高野口町" "花園村" "吉備町" "金屋町" "清水町" "川辺町" "中津村" "美山村" "龍神村" "南部町" "南部川村" "中辺路町" "大塔村（西牟婁郡）" "日置川町" "古座町" "熊野川町" "本宮町" "紀伊長島町" "海山町" "紀和町" "鵜殿村" "西吉野村" "大塔村（吉野郡）"
+	}
+}

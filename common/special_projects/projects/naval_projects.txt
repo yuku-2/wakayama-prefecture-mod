@@ -1,0 +1,119 @@
+# Kii Wakayama MOD (担当B 2026-12-12): バニラ実ファイルを土台に変換生成。生成元 staging/impl_B_build.py
+sp_naval_proximity_fuze = {
+	specialization = specialization_naval
+
+
+	project_tags = sp_tag_surface_ship
+
+	ai_will_do = {
+		base = 1
+	}
+
+	allowed = {
+		has_dlc = "Gotterdammerung"
+	}
+
+	available = {
+		FROM = {
+			has_tech = improved_radio
+		}	
+	}
+	
+	resource_cost = {
+		resources = {
+			steel = 4
+			tungsten = 4
+		}
+	}
+
+	complexity = sp_complexity.large 
+	prototype_time = sp_time.prototype.long 
+	
+	breakthrough_cost = {
+		specialization_naval = 2
+	}
+
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = tech_effect|sp_shock_hardening_techniques
+			hidden_effect = {
+				set_technology = {
+					sp_shock_hardening_techniques = 1
+					popup = no
+				}
+			}
+
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_TECH
+				TECH = sp_shock_hardening_techniques
+			}
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_naval_generic_reward_scientist_xp_1
+		sp_naval_generic_reward_scientist_xp_2
+		sp_naval_generic_reward_scientist_xp_3
+		sp_naval_generic_reward_navy_xp_1
+		sp_naval_generic_reward_navy_xp_2
+		sp_naval_generic_reward_navy_xp_3
+		sp_naval_generic_reward_major_progress_1
+		sp_naval_generic_reward_major_progress_2
+		sp_naval_generic_reward_major_progress_3
+		sp_naval_generic_reward_test_failure_1
+		sp_naval_generic_reward_test_failure_2
+		sp_naval_generic_reward_test_failure_3			
+	}
+
+	unique_prototype_rewards = {
+		sp_naval_proximity_fuzes_unique_reward_a = {
+			fire_only_once = yes
+
+			threshold = { 
+				min = 40
+				max = 90
+			}
+
+			weight = {
+				base = 100
+			}
+
+			option = {
+				token = sp_naval_proximity_fuzes_preference_a
+				
+				iteration_output = {
+					country_effects = {
+
+					}
+
+					equipment_bonus = {
+						anti_air_equipment = {
+							build_cost_ic = -0.05
+							instant = yes
+						}
+
+					}
+
+				}
+			}
+
+			option = {
+				token = sp_naval_proximity_fuzes_preference_b
+				
+				iteration_output = {
+					country_effects = { 
+						
+					}
+					equipment_bonus = {			
+						anti_air_equipment = {
+							air_attack = 0.15
+							build_cost_ic = 0.05
+							instant = yes
+						}
+					}					 
+
+				}
+			}
+		}	
+	}	
+}

@@ -1,0 +1,22 @@
+state = {
+	id = 40
+	name = "STATE_40"
+	manpower = 563
+	state_category = town
+	resources = {
+		timber = 1
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KAN
+		add_core_of = KAN
+		add_core_of = SHM # crashfix6: 解放国家コア開始時付与
+		victory_points = { 153 2 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 153 154 155 2299 2300 }
+	local_supplies = 0.0
+}

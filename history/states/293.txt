@@ -1,0 +1,19 @@
+state = {
+	id = 293
+	name = "STATE_293"
+	manpower = 76
+	state_category = town
+	resources = {
+		timber = 1
+	}
+	history = {
+		owner = SKY
+		add_core_of = SKY
+		victory_points = { 1438 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1437 1438 4440 4441 4442 }
+	local_supplies = 0.0
+}

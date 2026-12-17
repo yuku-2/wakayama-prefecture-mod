@@ -1,0 +1,21 @@
+state = {
+	id = 270
+	name = "STATE_270"
+	manpower = 109
+	state_category = town
+	resources = {
+		timber = 4
+		coal = 2
+	}
+	history = {
+		owner = KKM
+		add_core_of = KKM
+		victory_points = { 1381 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1377 1378 1379 1380 1381 4311 4312 4313 4314 4315 4316 4317 4318 4319 4320 4321 4322 4323 }
+	local_supplies = 0.0
+}

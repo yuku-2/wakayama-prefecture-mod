@@ -1,0 +1,12 @@
+﻿l_japanese:
+ kii_region_all:0 "全地域"
+ kii_region_kihoku:0 "紀北"
+ kii_region_kichu:0 "紀中"
+ kii_region_kinan:0 "紀南"
+ kii_region_higashikishu:0 "東紀州"
+ kii_region_yoshino:0 "吉野"
+ OTHER_KII_BOOKMARK_DESC:0 "開始時に選べるのは47の市町村だけです。平成の大合併で消えた旧市町村（解放国家31件）は開始時には存在せず、講和会議での解放や外交画面からの解放で登場します。国家形成で生まれる国も、条件を満たしてから現れます。まずは47市町村のどれかで紀伊半島の統一を目指してください。"
+ FE_SELECT_COUNTRY:0 "市町村を選択"
+ FE_INTERESTING_COUNTRIES:0 "47市町村一覧"
+ FE_NO_COUNTRY_SELECTED:0 "市町村が選択されていない"
+ FE_COUNTRY_HISTORY_TITLE:0 "市町村の概要"

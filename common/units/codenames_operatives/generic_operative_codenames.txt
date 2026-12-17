@@ -1,0 +1,30 @@
+# Kii Wakayama MOD: vanilla operative codename groups reference tags that
+# do not exist in this total conversion. Keep one generic group with no
+# for_countries restriction (unique names copied from vanilla generic).
+GENERIC_OPERATIVE_CODENAME = {
+	name = NAME_THEME_HISTORICAL_OPERATIVES
+
+	type = codename
+
+	fallback_name = "Agent %d"
+
+	unique = {
+		"Wolf"
+		"Sparrow"
+		"Hawk"
+		"Eagle"
+		"Snake"
+		"Bear"
+		"Tiger"
+		"Condor"
+		"Magpie"
+		"Turtle"
+		"Shark"
+		"Mouse"
+		"Hornet"
+		"Dragon"
+		"Butterfly"
+		"Stallion"
+		"Tomcat"
+	}
+}

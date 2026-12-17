@@ -1,0 +1,21 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/emplacement_gun_ammo.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	explosive_ammo_equipment_1 = {
+			year = 1943
+	
+			archetype = explosive_ammo_equipment
+			is_buildable = no
+			one_use_only = no
+			sprite = missile_default
+			
+			air_range = 600
+			maximum_speed = 9999
+			air_agility = 10
+			air_bombing = 1000
+			
+			active = yes
+		}
+}

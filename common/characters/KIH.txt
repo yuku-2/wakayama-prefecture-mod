@@ -1,0 +1,24 @@
+# 紀宝町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# 紀宝戦隊カメレンジャー（紀宝町 / 町公式キャラクター（5人戦隊））
+	KIH_pr_kihou_sentai_kameranger = {
+		name = KIH_pr_kihou_sentai_kameranger
+		portraits = {
+			army = {
+				large = GFX_portrait_KIH_pr_kihou_sentai_kameranger
+				small = GFX_portrait_KIH_pr_kihou_sentai_kameranger_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

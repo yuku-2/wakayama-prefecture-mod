@@ -1,0 +1,21 @@
+state = {
+	id = 160
+	name = "STATE_160"
+	manpower = 279
+	state_category = town
+	resources = {
+		timber = 5
+		coal = 8
+	}
+	history = {
+		owner = ARK
+		add_core_of = ARK
+		add_core_of = SMZ # crashfix6: 解放国家コア開始時付与
+		victory_points = { 701 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 701 702 703 704 705 706 707 3227 3228 3229 3230 3231 3232 3233 }
+	local_supplies = 0.0
+}

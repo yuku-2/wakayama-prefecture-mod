@@ -1,0 +1,296 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept.
+
+DEN_war_preparations_dynamic_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_stockpile_preparation
+
+	production_lack_of_resource_penalty_factor = DEN_war_preparations_lack_of_resource_penalty #0
+	defensive_war_stability_factor = DEN_war_preparations_defensive_war_stability
+	fuel_gain_factor = DEN_war_preparations_fuel_gain #0
+	max_fuel_factor = DEN_war_preparations_max_fuel #0
+	civilian_intel_to_others = DEN_war_preparations_civilian_intel_to_others
+	army_intel_to_others = DEN_war_preparations_army_intel_to_others
+	navy_intel_to_others = DEN_war_preparations_navy_intel_to_others
+	weekly_casualties_war_support = DEN_war_preparations_weekly_casualties_war_support
+	weekly_convoys_war_support = DEN_war_preparations_weekly_convoys_war_support
+	weekly_bombing_war_support = DEN_war_preparations_weekly_bombing_war_support
+	production_speed_fuel_silo_factor = DEN_war_preparations_fuel_silo_speed #0
+	offensive_war_stability_factor = DEN_war_preparations_offensive_war_stability
+}
+
+DEN_political_edicts_dynamic_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_constitutional_guarantees
+
+	remove_trigger = {
+		check_variable = { DEN_political_edicts_drift_defence_factor = 0 }
+		check_variable = { DEN_political_edicts_conscription_factor = 0 }
+		check_variable = { DEN_political_edicts_operative_slot = 0 }
+	}
+	
+	drift_defence_factor = DEN_political_edicts_drift_defence_factor #0
+	conscription_factor = DEN_political_edicts_conscription_factor #0
+	operative_slot = DEN_political_edicts_operative_slot #0
+}
+
+DEN_haeren_dynamic_modifier = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_haeren_1
+
+	army_attack_against_minor_factor = DEN_haeren_army_attack_against_minor
+	army_speed_factor = DEN_haeren_army_speed
+	army_org_factor = DEN_haeren_army_org
+	org_loss_when_moving = DEN_haeren_org_loss_when_moving
+	army_attack_factor = DEN_haeren_army_attack
+	army_defence_factor = DEN_haeren_army_defence
+	army_core_attack_factor = DEN_haeren_army_core_attack
+	army_core_defence_factor = DEN_haeren_army_core_defence
+	army_armor_attack_factor = DEN_haeren_army_armor_attack
+	army_armor_defence_factor = DEN_haeren_army_armor_defence
+	army_artillery_defence_factor = DEN_haeren_army_artillery_defence
+	army_artillery_attack_factor = DEN_haeren_army_artillery_attack
+	army_attack_against_major_factor = DEN_haeren_army_attack_against_major
+	army_defence_against_major_factor = DEN_haeren_army_defence_against_major
+}
+
+DEN_haeren_dynamic_modifier_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_haeren_2
+
+	army_attack_against_minor_factor = DEN_haeren_army_attack_against_minor
+	army_speed_factor = DEN_haeren_army_speed
+	army_org_factor = DEN_haeren_army_org
+	org_loss_when_moving = DEN_haeren_org_loss_when_moving
+	army_attack_factor = DEN_haeren_army_attack
+	army_defence_factor = DEN_haeren_army_defence
+	army_core_attack_factor = DEN_haeren_army_core_attack
+	army_core_defence_factor = DEN_haeren_army_core_defence
+	army_armor_attack_factor = DEN_haeren_army_armor_attack
+	army_armor_defence_factor = DEN_haeren_army_armor_defence
+	army_artillery_defence_factor  = DEN_haeren_army_artillery_defence
+	army_artillery_attack_factor = DEN_haeren_army_artillery_attack
+	army_attack_against_major_factor = DEN_haeren_army_attack_against_major
+	army_defence_against_major_factor = DEN_haeren_army_defence_against_major
+}
+
+DEN_haeren_dynamic_modifier_max_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_haeren_3
+
+	army_attack_against_minor_factor = DEN_haeren_army_attack_against_minor
+	army_speed_factor = DEN_haeren_army_speed
+	army_org_factor = DEN_haeren_army_org
+	org_loss_when_moving = DEN_haeren_org_loss_when_moving
+	army_attack_factor = DEN_haeren_army_attack
+	army_defence_factor = DEN_haeren_army_defence
+	army_core_attack_factor = DEN_haeren_army_core_attack
+	army_core_defence_factor = DEN_haeren_army_core_defence
+	army_armor_attack_factor = DEN_haeren_army_armor_attack
+	army_armor_defence_factor = DEN_haeren_army_armor_defence
+	army_artillery_defence_factor  = DEN_haeren_army_artillery_defence
+	army_artillery_attack_factor = DEN_haeren_army_artillery_attack
+	army_attack_against_major_factor = DEN_haeren_army_attack_against_major
+	army_defence_against_major_factor = DEN_haeren_army_defence_against_major
+}
+
+DEN_sovaernet_dynamic_modifier = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_sovaernet_1
+
+	naval_coordination = DEN_sovaernet_naval_coordination
+	naval_detection = DEN_sovaernet_naval_detection
+	navy_org_factor = DEN_sovaernet_navy_org
+	naval_morale_factor = DEN_sovaernet_naval_morale
+	navy_anti_air_attack_factor = DEN_sovaernet_navy_anti_air
+	navy_capital_ship_defence_factor = DEN_sovaernet_capital_ship_defence
+	navy_screen_attack_factor = DEN_sovaernet_navy_screen_attack
+	navy_screen_defence_factor = DEN_sovaernet_navy_screen_defence
+	naval_accidents_chance = DEN_sovaernet_naval_accidents
+	screening_efficiency = DEN_sovaernet_screening_efficiency
+	positioning =  DEN_sovaernet_positioning
+	naval_critical_score_chance_factor = DEN_sovaernet_naval_critical_score_chance
+}
+
+DEN_sovaernet_dynamic_modifier_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_sovaernet_2
+
+	naval_coordination = DEN_sovaernet_naval_coordination
+	naval_detection = DEN_sovaernet_naval_detection
+	navy_org_factor = DEN_sovaernet_navy_org
+	naval_morale_factor = DEN_sovaernet_naval_morale
+	navy_anti_air_attack_factor = DEN_sovaernet_navy_anti_air
+	navy_capital_ship_defence_factor = DEN_sovaernet_capital_ship_defence
+	navy_screen_attack_factor = DEN_sovaernet_navy_screen_attack
+	navy_screen_defence_factor = DEN_sovaernet_navy_screen_defence
+	naval_accidents_chance = DEN_sovaernet_naval_accidents
+	screening_efficiency = DEN_sovaernet_screening_efficiency
+	positioning =  DEN_sovaernet_positioning
+	naval_critical_score_chance_factor = DEN_sovaernet_naval_critical_score_chance
+}
+
+DEN_sovaernet_dynamic_modifier_max_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_sovaernet_3
+
+	naval_coordination = DEN_sovaernet_naval_coordination
+	naval_detection = DEN_sovaernet_naval_detection
+	navy_org_factor = DEN_sovaernet_navy_org
+	naval_morale_factor = DEN_sovaernet_naval_morale
+	navy_anti_air_attack_factor = DEN_sovaernet_navy_anti_air
+	navy_capital_ship_defence_factor = DEN_sovaernet_capital_ship_defence
+	navy_screen_attack_factor = DEN_sovaernet_navy_screen_attack
+	navy_screen_defence_factor = DEN_sovaernet_navy_screen_defence
+	naval_accidents_chance = DEN_sovaernet_naval_accidents
+	screening_efficiency = DEN_sovaernet_screening_efficiency
+	positioning =  DEN_sovaernet_positioning
+	naval_critical_score_chance_factor = DEN_sovaernet_naval_critical_score_chance
+}
+
+DEN_flyvevabnet_dynamic_modifier = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_flyvevabnet_1
+
+	air_bombing_targetting = DEN_flyvevabnet_air_bombing_targetting #bombers
+	air_ace_generation_chance_factor = DEN_flyvevabnet_ace_generation_chance #skolen
+	air_strategic_bomber_bombing_factor = DEN_flyvevabnet_strategic_bomber #bombers
+	air_escort_efficiency = DEN_flyvevabnet_escort_efficiency #fighter
+	air_intercept_efficiency = DEN_flyvevabnet_intercept_efficiency #fighter
+	air_cas_efficiency = DEN_flyvevabnet_cas_efficiency #cas
+	air_mission_efficiency = DEN_flyvevabnet_mission_efficiency #skolen
+	naval_strike_targetting_factor = DEN_flyvevabnet_naval_strike_targetting #naval
+	air_accidents_factor = DEN_flyvevabnet_air_accidents #kommando
+	air_agility_factor = DEN_flyvevabnet_air_agility #skolen
+	ground_attack_factor = DEN_flyvevabnet_ground_attack #cas
+	air_night_penalty = DEN_flyvevabnet_air_night_penalty #kommando
+	air_weather_penalty = DEN_flyvevabnet_air_weather_penalty #kommando
+}
+
+DEN_flyvevabnet_dynamic_modifier_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_flyvevabnet_2
+
+	air_bombing_targetting = DEN_flyvevabnet_air_bombing_targetting #bombers
+	air_ace_generation_chance_factor = DEN_flyvevabnet_ace_generation_chance #skolen
+	air_strategic_bomber_bombing_factor = DEN_flyvevabnet_strategic_bomber #bombers
+	air_escort_efficiency = DEN_flyvevabnet_escort_efficiency #fighter
+	air_intercept_efficiency = DEN_flyvevabnet_intercept_efficiency #fighter
+	air_cas_efficiency = DEN_flyvevabnet_cas_efficiency #cas
+	air_mission_efficiency = DEN_flyvevabnet_mission_efficiency #skolen
+	naval_strike_targetting_factor = DEN_flyvevabnet_naval_strike_targetting #naval
+	air_accidents_factor = DEN_flyvevabnet_air_accidents #kommando
+	air_agility_factor = DEN_flyvevabnet_air_agility #skolen
+	ground_attack_factor = DEN_flyvevabnet_ground_attack #cas
+	air_night_penalty = DEN_flyvevabnet_air_night_penalty #kommando
+	air_weather_penalty = DEN_flyvevabnet_air_weather_penalty #kommando
+}
+
+DEN_flyvevabnet_dynamic_modifier_max_improved = { #Make sure to change all effects for all 3 versions
+	enable = { always = yes }
+	icon = GFX_idea_DEN_flyvevabnet_3
+
+	air_bombing_targetting = DEN_flyvevabnet_air_bombing_targetting #bombers
+	air_ace_generation_chance_factor = DEN_flyvevabnet_ace_generation_chance #skolen
+	air_strategic_bomber_bombing_factor = DEN_flyvevabnet_strategic_bomber #bombers
+	air_escort_efficiency = DEN_flyvevabnet_escort_efficiency #fighter
+	air_intercept_efficiency = DEN_flyvevabnet_intercept_efficiency #fighter
+	air_cas_efficiency = DEN_flyvevabnet_cas_efficiency #cas
+	air_mission_efficiency = DEN_flyvevabnet_mission_efficiency #skolen
+	naval_strike_targetting_factor = DEN_flyvevabnet_naval_strike_targetting #naval
+	air_accidents_factor = DEN_flyvevabnet_air_accidents #kommando
+	air_agility_factor = DEN_flyvevabnet_air_agility #skolen
+	ground_attack_factor = DEN_flyvevabnet_ground_attack #cas
+	air_night_penalty = DEN_flyvevabnet_air_night_penalty #kommando
+	air_weather_penalty = DEN_flyvevabnet_air_weather_penalty #kommando
+}
+
+NORDIC_democratic_alliance_leader_dmod = {
+	enable = { always = yes }
+	 icon = GFX_idea_NORDIC_nordic_council
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	democratic_drift = 0.025
+	production_speed_buildings_factor = 0.15
+	consumer_goods_factor = 0.2
+	research_speed_factor = NORDIC_democratic_alliance_leader_dmod_research # 0.075 
+	training_time_factor = NORDIC_democratic_alliance_leader_dmod_training_time # 0.12
+	production_factory_start_efficiency_factor = NORDIC_democratic_alliance_leader_dmod_prod_eff_start # 0.2
+	war_support_factor = NORDIC_democratic_alliance_leader_dmod_war_support # -0.15
+}
+
+NORDIC_democratic_alliance_member_dmod = {
+	enable = { always = yes }
+	 icon = GFX_idea_NORDIC_nordic_council
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	democratic_drift = 0.015
+	production_speed_buildings_factor = 0.10
+	consumer_goods_factor = 0.12
+	research_speed_factor = NORDIC_democratic_alliance_member_dmod_research # 0.05 
+	training_time_factor = NORDIC_democratic_alliance_member_dmod_training_time # 0.08
+	production_factory_start_efficiency_factor = NORDIC_democratic_alliance_member_dmod_prod_eff_start # 0.15	
+	war_support_factor = NORDIC_democratic_alliance_member_dmod_war_support # -0.1
+}
+
+NORDIC_communist_alliance_leader_dmod = {
+	enable = { always = yes }
+	icon = GFX_idea_NORDIC_northern_union 
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	communism_drift = 0.025
+	weekly_manpower = 350
+	dig_in_speed_factor = -0.15
+	production_factory_max_efficiency_factor = NORDIC_communist_alliance_leader_dmod_max_eff # 0.15
+	max_planning_factor = NORDIC_communist_alliance_leader_dmod_max_planning # -0.1
+	research_speed_factor = NORDIC_communist_alliance_leader_dmod_research # 0.075
+	production_lack_of_resource_penalty_factor = NORDIC_communist_alliance_leader_dmod_resource_penalty # 0.1
+}
+
+NORDIC_communist_alliance_member_dmod = {
+	enable = { always = yes }
+	 icon = GFX_idea_NORDIC_northern_union
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	communism_drift = 0.015
+	weekly_manpower = 200
+	dig_in_speed_factor = -0.10
+	production_factory_max_efficiency_factor = NORDIC_democratic_alliance_member_dmod_max_eff # 0.1
+	max_planning_factor = NORDIC_communist_alliance_member_dmod_max_planning # -0.08
+	research_speed_factor = NORDIC_communist_alliance_member_dmod_research # 0.05
+	production_lack_of_resource_penalty_factor = NORDIC_communist_alliance_member_dmod_resource_penalty # 0.06
+}
+
+NORDIC_monarchist_alliance_leader_dmod = {	
+	enable = { always = yes }
+	icon = GFX_idea_NORDIC_kalmar_league
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	neutrality_drift = 0.015
+	political_power_gain = 0.7
+	research_speed_factor = -0.03
+	production_factory_efficiency_gain_factor = NORDIC_monarchist_alliance_leader_dmod_prod_eff_gain # 0.25
+	production_speed_buildings_factor = NORDIC_monarchist_alliance_leader_dmod_construction # -0.1
+	army_org_factor = NORDIC_monarchist_alliance_leader_dmod_max_org # 0.2
+	fascism_drift = NORDIC_monarchist_alliance_leader_dmod_drift_defense # -0.15 
+}
+
+NORDIC_monarchist_alliance_member_dmod = {	
+	enable = { always = yes }
+	icon = GFX_idea_NORDIC_kalmar_league 
+
+	remove_trigger = { NORDIC_basic_joint_trigger = no }
+
+	neutrality_drift = 0.015
+	political_power_gain = 0.4
+	research_speed_factor = -0.02
+	production_factory_efficiency_gain_factor = NORDIC_monarchist_alliance_member_dmod_prod_eff_gain # 0.17
+	production_speed_buildings_factor = NORDIC_monarchist_alliance_member_dmod_construction # -0.7
+	army_org_factor = NORDIC_monarchist_alliance_member_dmod_max_org # 0.12
+	fascism_drift = NORDIC_monarchist_alliance_member_dmod_drift_defense # -0.1  
+}

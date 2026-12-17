@@ -1,0 +1,5 @@
+# 龍神村 (解放国家)。色は村旗の暗緑地を明るく調整（2026-12-16、重複解消）。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 20 95 55 }
+color_ui = { 20 95 55 }

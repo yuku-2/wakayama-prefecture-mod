@@ -1,0 +1,20 @@
+state = {
+	id = 282
+	name = "STATE_282"
+	manpower = 205
+	state_category = town
+	resources = {
+		timber = 1
+	}
+	history = {
+		owner = KWK
+		add_core_of = KWK
+		victory_points = { 1416 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1416 4399 4400 4401 4402 }
+	local_supplies = 0.0
+}

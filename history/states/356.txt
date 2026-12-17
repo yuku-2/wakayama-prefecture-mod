@@ -1,0 +1,16 @@
+state = {
+	id = 356
+	name = "STATE_356"
+	manpower = 0
+	state_category = town
+	history = {
+		owner = YUR
+		add_core_of = YUR
+		buildings = {
+			779 = { naval_base = 1 }
+			infrastructure = 1
+		}
+	}
+	provinces = { 779 }
+	local_supplies = 0.0
+}

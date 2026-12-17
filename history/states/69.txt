@@ -1,0 +1,20 @@
+state = {
+	id = 69
+	name = "STATE_69"
+	manpower = 5940
+	state_category = city
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = GOB
+		add_core_of = GOB
+		victory_points = { 239 8 }
+		buildings = {
+			air_base = 1
+			industrial_complex = 3
+			arms_factory = 1
+			infrastructure = 5
+		}
+	}
+	provinces = { 239 240 2423 2424 2425 }
+	local_supplies = 0.0
+}

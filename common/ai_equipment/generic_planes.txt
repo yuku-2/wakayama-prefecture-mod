@@ -1,0 +1,460 @@
+# Kii Wakayama MOD generic_planes.txt (integration round 1, 2026-12-12)
+# バニラ generic から、現行の装備・モジュール・技術で成立する設計だけを残したもの。
+# 削除済み船体・機体・車体・技術を参照する設計と、不採用の役割
+# (主力艦・空母・巡洋艦・潜水艦・艦載機・戦略爆撃機・重戦闘機) は落とした。
+
+generic_fighter = {
+	category = air
+
+	blocked_for = {}
+
+	available_for = {}
+
+	roles = {
+		air_fighter
+	}
+
+	priority = {
+		factor = 1000
+	}
+
+	great_war_fighter_default = {
+			priority = {
+				factor = 1
+				modifier = { 
+					has_tech = basic_small_airframe
+					factor = 0 
+				}
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 1000
+				type = small_plane_airframe_0
+				modules = {
+					fixed_main_weapon_slot = light_mg_4x
+					fixed_auxiliary_weapon_slot_1 = empty
+					engine_type_slot = engine_1_1x
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty	
+				}
+			}
+
+			allowed_modules = {
+				engine_1_1x
+				light_mg_4x
+			}
+		}
+
+	basic_fighter_default = {
+			priority = {
+				factor = 100
+				modifier = { 
+					has_tech = improved_small_airframe
+					factor = 0 
+				}
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 2000
+				type = small_plane_airframe_1
+				modules = {
+					fixed_main_weapon_slot = light_mg_4x
+					fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+					engine_type_slot = engine_2_1x
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty	
+				}
+			}
+
+			allowed_modules = {
+				light_mg_4x
+				aircraft_cannon_1_1x
+				engine_2_1x
+				armor_plate_small
+			}
+		}
+
+	improved_fighter_default = {
+			priority = {
+				factor = 10
+				modifier = { 
+					has_tech = advanced_small_airframe 
+					factor = 0 
+				}
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 3000
+				type = small_plane_airframe_2
+				modules = {
+					fixed_main_weapon_slot = light_mg_4x
+					fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+					engine_type_slot = engine_3_1x
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty	
+				}
+			}
+
+			allowed_modules = {
+				light_mg_4x
+				aircraft_cannon_1_2x
+				engine_3_1x
+			}
+		}
+
+	advanced_fighter_default = {
+			priority = {
+				factor = 10
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 4000
+				type = small_plane_airframe_3
+				modules = {
+					fixed_main_weapon_slot = aircraft_cannon_1_2x
+					fixed_auxiliary_weapon_slot_1 = heavy_mg_4x
+					engine_type_slot = engine_4_1x
+					special_type_slot_1 = armor_plate_small
+					special_type_slot_2 = empty	
+				}
+			}
+
+			allowed_modules = { 
+				aircraft_cannon_2_2x
+				heavy_mg_4x
+				engine_4_1x
+				armor_plate_small
+			}
+		}
+
+	jet_fighter_default = {
+			priority = {
+				factor = 10
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 4000
+				type = small_plane_airframe_4
+				modules = {
+					fixed_main_weapon_slot = aircraft_cannon_2_2x
+					fixed_auxiliary_weapon_slot_1 = aircraft_cannon_2_2x
+					engine_type_slot = jet_engine_2x
+					special_type_slot_1 = armor_plate_small
+					special_type_slot_2 = empty	
+				}
+			}
+
+			allowed_modules = { 
+				aircraft_cannon_2_2x
+				aircraft_cannon_2_2x
+				jet_engine_2x
+				armor_plate_small
+			}
+		}
+}
+
+generic_tactical_bomber = {
+	category = air
+
+	blocked_for = {}
+
+	available_for = {}
+
+	roles = {
+		air_tactical_bomber
+	}
+
+	priority = {
+		factor = 2000
+		modifier = {
+			num_of_factories < 100
+			factor = 0.5
+		}
+		modifier = {
+			num_of_factories < 12
+			factor = 0
+		}
+	}
+
+	gw_tac_bomber_default = {
+			priority = {
+				factor = 100
+				modifier = { 
+					has_tech = basic_medium_airframe
+					factor = 0 
+				}
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 2000
+				type = medium_plane_airframe_0
+				modules = {
+					fixed_main_weapon_slot = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_1 = empty
+					engine_type_slot = engine_1_2x
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty	
+				}
+			
+			}
+
+			allowed_modules = {
+				medium_bomb_bay
+				engine_1_2x
+			
+			}
+		}
+
+	tac_bomber_1_default = {
+			priority = {
+				factor = 100
+	
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 3000
+				type = medium_plane_airframe_1
+				modules = {
+					fixed_main_weapon_slot = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_1 = medium_bomb_bay
+					engine_type_slot = engine_2_2x
+					special_type_slot_1 = empty
+					special_type_slot_2 = empty	
+				}
+			
+			}
+
+			allowed_modules = {
+				medium_bomb_bay
+				engine_2_2x
+			}
+		}
+
+	tac_bomber_2_default = {
+			priority = {
+				factor = 100
+	
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 3000
+				type = medium_plane_airframe_2
+				modules = {
+					fixed_main_weapon_slot = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_1 = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_2 = bomb_locks
+					engine_type_slot = engine_3_2x
+					special_type_slot_1 = lmg_defense_turret_2x
+					special_type_slot_2 = empty	
+				}
+			
+			}
+
+			allowed_modules = {
+				medium_bomb_bay
+				bomb_locks
+				engine_3_2x
+				lmg_defense_turret_2x
+			}
+		}
+
+	tac_bomber_3_default = {
+			priority = {
+				factor = 100
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 4000
+				type = medium_plane_airframe_3
+				modules = {
+					fixed_main_weapon_slot = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_1 = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_2 = bomb_locks
+					fixed_auxiliary_weapon_slot_3 = torpedo_mounting
+					engine_type_slot = engine_4_2x
+					special_type_slot_1 = lmg_defense_turret_2x
+					special_type_slot_2 = empty	
+				}
+			
+			}
+
+			allowed_modules = {
+				medium_bomb_bay
+				bomb_locks
+				torpedo_mounting
+				engine_4_2x
+				lmg_defense_turret_2x
+			}
+		}
+
+	jet_tac_bomber_default = {
+			priority = {
+				factor = 100
+			}
+
+			history = yes
+			target_variant = {
+				match_value = 4000
+				type = medium_plane_airframe_4
+				modules = {
+					fixed_main_weapon_slot = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_1 = medium_bomb_bay
+					fixed_auxiliary_weapon_slot_2 = bomb_locks
+					engine_type_slot = jet_engine_2x
+					special_type_slot_1 = fuel_tanks_medium
+					special_type_slot_2 = empty	
+				}
+			
+			}
+
+			allowed_modules = {
+				medium_bomb_bay
+				bomb_locks
+				fuel_tanks_medium
+				jet_engine_2x
+			}
+		}
+}
+
+# 無人機: アーキタイプ kii_drone_equipment (type = cas)。cas 役割の設計として
+# AI が無人機変種を選べるようにする。通常の CAS 設計より優先度は低く置く。
+kii_drone = {
+	category = air
+	blocked_for = {}
+	available_for = {}
+	roles = {
+		air_cas
+	}
+	priority = {
+		factor = 100
+	}
+	kii_drone_default = {
+		priority = {
+			factor = 10
+		}
+		enable = {
+			has_tech = kii_attack_drone_1
+		}
+		history = yes
+		target_variant = {
+			match_value = 500
+			type = kii_drone_equipment
+		}
+		allowed_modules = {
+		}
+	}
+}
+
+kii_cas = {
+	category = air
+	blocked_for = {}
+	available_for = {}
+	roles = {
+		air_cas
+	}
+	priority = {
+		factor = 500
+	}
+	kii_cas_default = {
+		priority = {
+			factor = 10
+		}
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = small_plane_cas_airframe_1
+			modules = {
+				fixed_main_weapon_slot = bomb_locks
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_1x
+				special_type_slot_1 = armor_plate_small
+				special_type_slot_2 = fuel_tanks_small
+			}
+		}
+		allowed_modules = {
+			bomb_locks
+			engine_2_1x
+			armor_plate_small
+			fuel_tanks_small
+		}
+	}
+}
+
+kii_naval_bomber = {
+	category = air
+	blocked_for = {}
+	available_for = {}
+	roles = {
+		air_naval_bomber
+	}
+	priority = {
+		factor = 500
+	}
+	kii_naval_bomber_default = {
+		priority = {
+			factor = 10
+		}
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = small_plane_naval_bomber_airframe_1
+			modules = {
+				fixed_main_weapon_slot = torpedo_mounting
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_1x
+				special_type_slot_1 = empty
+				special_type_slot_2 = empty
+			}
+		}
+		allowed_modules = {
+			torpedo_mounting
+			engine_2_1x
+		}
+	}
+}
+
+kii_scout_plane = {
+	category = air
+	blocked_for = {}
+	available_for = {}
+	roles = {
+		air_scout_plane
+	}
+	priority = {
+		factor = 500
+	}
+	kii_scout_plane_default = {
+		priority = {
+			factor = 10
+		}
+		history = yes
+		target_variant = {
+			match_value = 1000
+			type = medium_plane_scout_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = recon_camera
+				fixed_auxiliary_weapon_slot_1 = empty
+				fixed_auxiliary_weapon_slot_2 = empty
+				engine_type_slot = engine_1_2x
+				special_type_slot_1 = fuel_tanks_medium
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+			}
+		}
+		allowed_modules = {
+			recon_camera
+			engine_1_2x
+			fuel_tanks_medium
+		}
+	}
+}
+

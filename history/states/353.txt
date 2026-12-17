@@ -1,0 +1,15 @@
+state = {
+	id = 353
+	name = "STATE_353"
+	manpower = 0
+	state_category = town
+	history = {
+		owner = WAK
+		add_core_of = WAK
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 2 3 5 }
+	local_supplies = 0.0
+}

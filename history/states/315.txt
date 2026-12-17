@@ -1,0 +1,22 @@
+state = {
+	id = 315
+	name = "STATE_315"
+	manpower = 190
+	state_category = town
+	resources = {
+		steel = 1
+		timber = 6
+		coal = 2
+	}
+	history = {
+		owner = HGY
+		add_core_of = HGY
+		victory_points = { 1557 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1555 1556 1557 1558 4692 4693 4694 4695 4696 4697 4698 4699 4700 }
+	local_supplies = 0.0
+}

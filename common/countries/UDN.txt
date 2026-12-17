@@ -1,0 +1,5 @@
+# 鵜殿村 (解放国家)。色は合併先 紀宝町 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 255 228 19 }
+color_ui = { 255 228 19 }

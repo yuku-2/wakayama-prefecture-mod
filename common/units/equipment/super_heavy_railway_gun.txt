@@ -1,0 +1,33 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	super_heavy_railway_gun_equipment = {
+		build_cost_ic = 1
+
+		year = 1936
+
+		is_archetype = yes
+		picture = archetype_artillery_equipment		
+		type = railway_gun
+		group_by = archetype
+		
+		interface_category = interface_category_land
+		
+		active = yes
+
+		
+		reliability = 0.7
+		maximum_speed = 3
+
+		
+		railway_gun_attack = 40
+		
+		railway_gun_attack_range_index_in_define = 2
+		railway_gun_annex_ratio = 0.5
+		railway_gun_hours_between_redistribution = 24
+		
+		manpower = 1500
+
+		lend_lease_cost = 70
+	
+	}
+}

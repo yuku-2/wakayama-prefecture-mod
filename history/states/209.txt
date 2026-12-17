@@ -1,0 +1,17 @@
+state = {
+	id = 209
+	name = "STATE_209"
+	manpower = 281
+	state_category = town
+	history = {
+		owner = KMT
+		add_core_of = KMT
+		add_core_of = TNB
+		victory_points = { 1036 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 1036 }
+	local_supplies = 0.0
+}

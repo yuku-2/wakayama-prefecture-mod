@@ -1,0 +1,456 @@
+division_template = {
+	name = "警察師団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊4"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "消防隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "消防団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "警備隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "田辺警察署"
+		location = 2744
+		division_template = "警察師団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺駅前交番"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "明洋交番"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "新万交番"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "本宮幹部交番"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "上秋津駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "新庄駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "鮎川駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "富里駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "栗栖川駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "近露駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "福井駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "西駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "湯本駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "伏拝駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "湯峯駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "請川駐在所"
+		location = 2744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防本部"
+		location = 2744
+		division_template = "消防隊4"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署扇ヶ浜分署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署大塔分署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署中辺路分署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署龍神分署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺消防署本宮分署"
+		location = 2744
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第1分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第2分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第3分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第4分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第5分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第6分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第7分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第8分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第9分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第10分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第11分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第12分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第13分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第14分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第15分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第16分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第17分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第18分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第19分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第20分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第21分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第22分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第23分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第24分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第25分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第26分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第27分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第28分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺市消防団第29分団"
+		location = 2744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田辺海上保安部"
+		location = 2744
+		division_template = "警備隊"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	fleet = {
+		name = "田辺哨戒船団"
+		naval_base = 2744
+		task_force = {
+			name = "田辺哨戒隊"
+			location = 2744
+			ship = {
+				name = "田辺哨戒1号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = TNB version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "田辺哨戒2号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = TNB version_name = "哨戒船団・基本型" }
+				}
+			}
+		}
+	}
+}

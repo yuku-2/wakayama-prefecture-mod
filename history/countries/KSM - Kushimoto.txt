@@ -1,0 +1,88 @@
+capital = 217
+oob = "KSM_1936"
+set_research_slots = 3
+set_stability = 0.60
+set_war_support = 0.30
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 55
+	democratic = 20
+	communism = 8
+	fascism = 17
+}
+# 第2巡: 消失から約6か月・武力衝突が始まりつつある段階の初期法。
+# 未設定だと民需経済 (消費財35%) + 輸出重視 (輸出控除50%) のバニラ既定になる
+add_ideas = {
+	partial_economic_mobilisation
+	limited_exports
+}
+add_ideas = kii_cohesion_sp03_wp05
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	support_weapons = 1
+	gw_artillery = 1
+	basic_train = 1
+	infantry_weapons1 = 1
+	interwar_antiair = 1
+	tech_support = 1
+	tech_engineers = 1
+	basic_machine_tools = 1
+	construction1 = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	kii_patrol_flotilla_1 = 1
+	basic_battery = 1
+	mtg_transport = 1
+}
+recruit_character = KSM_pr_magutoru
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 26 producer = KSM }
+add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = KSM }
+add_equipment_to_stockpile = { type = convoy amount = 8 producer = KSM }
+add_manpower = 510
+
+# 2026-12-13 監査修正: 艦隊が参照するバリアントが未定義で
+# 「does not have any equipment variant」になっていたため定義する。
+create_equipment_variant = {
+	name = "哨戒船団・基本型"
+	type = hull1_patrol
+	name_group = KII_DD_HISTORICAL
+	parent_version = 0
+	obsolete = yes
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = empty
+		fixed_ship_radar_slot = empty
+		fixed_ship_torpedo_slot = empty
+		fixed_ship_engine_slot = light_ship_engine_1
+		mid_1_custom_slot = empty
+		rear_1_custom_slot = empty
+	}
+}
+
+# 2026-12-16: variant kept only so the starting fleet can reference
+# it by version_name; obsolete = yes hides it from production, where
+# the base hull1_mine design (identical modules) is the single entry.
+create_equipment_variant = {
+	name = "機雷型・基本型"
+	type = hull1_mine
+	name_group = KII_DD_HISTORICAL
+	parent_version = 0
+	obsolete = yes
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = empty
+		fixed_ship_radar_slot = empty
+		fixed_ship_torpedo_slot = empty
+		fixed_ship_engine_slot = light_ship_engine_1
+		mid_1_custom_slot = empty
+		rear_1_custom_slot = ship_mine_layer_1
+	}
+}

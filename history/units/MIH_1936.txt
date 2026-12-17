@@ -1,0 +1,74 @@
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "施設科部隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		military_police = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "三尾駐在所"
+		location = 744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和田駐在所"
+		location = 744
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "美浜町消防団第1分団"
+		location = 744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "美浜町消防団第2分団"
+		location = 744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "美浜町消防団第3分団"
+		location = 744
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "第304水際障害中隊"
+		location = 744
+		division_template = "施設科部隊"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+}

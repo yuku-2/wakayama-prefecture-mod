@@ -1,0 +1,5 @@
+# 那賀町 (解放国家)。色は親 紀の川市 の桃色を深めた濃いローズ（2026-12-16、重複解消）。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 145 35 95 }
+color_ui = { 145 35 95 }

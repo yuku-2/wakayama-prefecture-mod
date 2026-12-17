@@ -1,0 +1,1 @@
+# Kii Wakayama MOD: no strait adjacency rules (vanilla rules reference provinces outside this map)

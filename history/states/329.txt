@@ -1,0 +1,22 @@
+state = {
+	id = 329
+	name = "STATE_329"
+	manpower = 140
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 2
+		oil = 8
+	}
+	history = {
+		owner = KMA
+		add_core_of = KMA
+		add_core_of = KIW # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1675 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1675 1676 1677 1678 1679 4898 4899 4900 4901 4902 4903 4904 4905 4906 }
+	local_supplies = 0.0
+}

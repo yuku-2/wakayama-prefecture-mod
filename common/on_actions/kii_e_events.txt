@@ -1,0 +1,74 @@
+# 担当E の接続 (2026-12-12)。common/on_actions は replace_path 対象のため新規ファイルで追加する。
+# 1) 解放国家31件の中核州は crashfix6 (2026-12-13) で history/states へ開始時付与に変更した
+#    (on_startup 付与では CreateMapModes 時点でコアが無かったため)。
+#    中核が開始時から存在することで、講和会議の解放/傀儡化と外交画面の標準解放の2経路が使える。
+# 2) 序章イベントの発火。 3) 解放時の保守主義 (neutrality) 開始と出現イベント。
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				# 予約済みフラグと日付で二重予約を防ぐ (on_startup がロード時にも
+				# 走る場合の序章再発火対策、2026-12-12 裏取り監査)
+				limit = { exists = yes NOT = { has_country_flag = kii_prologue_scheduled } date < 1936.3.1 }
+				set_country_flag = kii_prologue_scheduled
+				country_event = { id = kii_generic.1 days = 1 }
+				country_event = { id = kii_generic.2 days = 8 }
+				country_event = { id = kii_generic.3 days = 15 }
+				country_event = { id = kii_generic.4 days = 30 }
+				country_event = { id = kii_generic.5 days = 60 }
+			}
+		}
+	}
+	on_liberate = { # ROOT = 解放/傀儡化された国
+		effect = {
+			if = {
+				limit = { OR = { original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN original_tag = NSY original_tag = OTY } NOT = { has_country_flag = kii_e_release_processed } }
+				set_country_flag = kii_e_release_processed
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				country_event = { id = kii_generic.12 days = 1 }
+			}
+		}
+	}
+	on_release_as_free = { # ROOT = 解放/傀儡化された国
+		effect = {
+			if = {
+				limit = { OR = { original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN original_tag = NSY original_tag = OTY } NOT = { has_country_flag = kii_e_release_processed } }
+				set_country_flag = kii_e_release_processed
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				country_event = { id = kii_generic.12 days = 1 }
+			}
+		}
+	}
+	on_release_as_puppet = { # ROOT = 解放/傀儡化された国
+		effect = {
+			if = {
+				limit = { OR = { original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN original_tag = NSY original_tag = OTY } NOT = { has_country_flag = kii_e_release_processed } }
+				set_country_flag = kii_e_release_processed
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				country_event = { id = kii_generic.12 days = 1 }
+			}
+		}
+	}
+	on_puppet = { # ROOT = 解放/傀儡化された国
+		effect = {
+			if = {
+				limit = { OR = { original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN original_tag = NSY original_tag = OTY } NOT = { has_country_flag = kii_e_release_processed } }
+				set_country_flag = kii_e_release_processed
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				country_event = { id = kii_generic.12 days = 1 }
+			}
+		}
+	}
+}

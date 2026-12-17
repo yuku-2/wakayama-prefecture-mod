@@ -1,0 +1,87 @@
+# 担当C実装(2026-12-12): 開始時の安定度・戦争支持度の国別差（C_stability-war-support.csv）。
+# 土台は安定度0.60・戦争支持度0.30で、ここでは修正値のみを持つ。
+ideas = {
+	country = {
+		kii_cohesion_sm03_w00 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = -0.03
+				war_support_factor = 0.00
+			}
+		}
+		kii_cohesion_s00_w00 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.00
+				war_support_factor = 0.00
+			}
+		}
+		kii_cohesion_s00_wp01 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.00
+				war_support_factor = 0.01
+			}
+		}
+		kii_cohesion_s00_wp03 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.00
+				war_support_factor = 0.03
+			}
+		}
+		kii_cohesion_s00_wp05 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.00
+				war_support_factor = 0.05
+			}
+		}
+		kii_cohesion_sp03_w00 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.00
+			}
+		}
+		kii_cohesion_sp03_wp05 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.05
+			}
+		}
+		kii_cohesion_sp05_wm03 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		kii_cohesion_sp05_wp02 = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.02
+			}
+		}
+	}
+}

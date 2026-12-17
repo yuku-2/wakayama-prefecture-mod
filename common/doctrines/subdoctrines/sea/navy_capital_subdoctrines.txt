@@ -1,0 +1,109 @@
+# Kii Wakayama MOD (担当B 2026-12-12): バニラ実ファイルを土台に変換生成。生成元 staging/impl_B_build.py
+coastal_defence_fleet = {
+    track = kii_coastal
+    name = SUBDOCTRINE_COASTAL_DEFENCE
+    description = SUBDOCTRINE_COASTAL_DEFENCE_DESC
+    icon = GFX_doctrine_floating_fortress_medium
+
+    xp_cost = 60
+    xp_type = navy
+
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+
+    ai_will_do = { }
+	# EFFECTS (沿岸防備艦技術の解禁は不採用決定により削除)
+	naval_supply_consumption_factor = -0.15
+	navy_max_range_factor = -0.10
+
+
+    rewards = {
+        aging_navy={
+            modifier = { refit_speed = 0.15 }
+        }
+        casemate_upgrades = {
+            destroyer = {
+                anti_air_attack = 0.15
+                lg_attack = 0.05
+            }
+        }
+        escort_duties= {
+            destroyer= {
+                surface_detection = 0.15
+            }
+        }
+        hail_of_fire = {
+            modifier = {
+				naval_light_gun_hit_chance_factor = 0.05
+			}
+        }
+        spare_part_logistics={
+            modifier = {
+				refit_ic_cost = -0.15
+			}
+        }
+    }
+}
+
+naval_gunfire_support = {
+    track = kii_coastal
+    name = SUBDOCTRINE_NAVAL_GUNFIRE_SUPPORT
+    description = SUBDOCTRINE_NAVAL_GUNFIRE_SUPPORT_DESC
+    icon = GFX_doctrine_naval_gunfire_support_medium 
+
+    xp_cost = 60
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+
+    ai_will_do = { }
+
+	shore_bombardment_bonus = 0.25
+	navy_fuel_consumption_factor = -0.10
+
+    rewards = {
+        landing_lane_clearance = {
+            modifier = { 
+            naval_mine_hit_chance = -0.10
+            mines_sweeping_by_fleets_factor = 0.10
+            }
+        }
+
+        inshore_aa_screen = {
+			destroyer = {
+				anti_air_attack = 0.15
+			}
+        }
+
+        joint_operations= {
+        	naval_invasion_planning_bonus_speed = 0.20
+        	naval_repair_support_value_factor = 0.10
+    		naval_general_support_value_factor = 0.10
+
+        }
+
+        floating_base={
+            modifier = {
+        		navy_casualty_on_hit = -0.20
+        		navy_casualty_on_sink = -0.10
+    			floating_harbor_supply = 0.25
+    			
+        	}
+        }
+
+        green_water_operations={
+   		destroyer = {
+   			surface_visibility = -0.10
+   		}
+			naval_coordination = 0.1
+			refit_speed = 0.2
+   	}
+    }
+}

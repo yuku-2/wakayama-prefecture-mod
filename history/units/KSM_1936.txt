@@ -1,0 +1,235 @@
+division_template = {
+	name = "警察隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "消防隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "消防団3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "警戒隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "警備隊"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "新宮警察署串本分庁舎"
+		location = 1109
+		division_template = "警察隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "古座交番"
+		location = 1109
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "大島駐在所"
+		location = 1109
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "潮岬駐在所"
+		location = 1109
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "田並駐在所"
+		location = 1109
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "和深駐在所"
+		location = 1109
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防本部"
+		location = 1109
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本消防署"
+		location = 1109
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "古座消防署"
+		location = 1109
+		division_template = "消防隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第1分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第2分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第3分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第4分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第5分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第6分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第7分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第8分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第9分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第10分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本町消防団第11分団"
+		location = 1109
+		division_template = "消防団3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "第5警戒隊"
+		location = 1109
+		division_template = "警戒隊"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "串本海上保安署"
+		location = 1109
+		division_template = "警備隊"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	fleet = {
+		name = "串本哨戒船団"
+		naval_base = 1139
+		task_force = {
+			name = "串本哨戒隊"
+			location = 1139
+			ship = {
+				name = "串本哨戒1号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = KSM version_name = "哨戒船団・基本型" }
+				}
+			}
+			ship = {
+				name = "串本哨戒2号"
+				definition = destroyer
+				equipment = {
+					hull1_patrol = { amount = 1 owner = KSM version_name = "哨戒船団・基本型" }
+				}
+			}
+		}
+	}
+}

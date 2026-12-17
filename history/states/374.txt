@@ -1,0 +1,23 @@
+state = {
+	id = 374
+	name = "STATE_374"
+	manpower = 4277
+	state_category = rural
+	resources = {
+		coal = 2
+		food = 3
+		timber = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_07 }
+		owner = OWS
+		add_core_of = OWS
+		victory_points = { 1571 2 }
+		buildings = {
+			industrial_complex = 2
+			infrastructure = 2
+		}
+	}
+	provinces = { 1563 1570 1571 1577 1579 1583 1585 4712 4716 4717 4718 4726 4727 4728 4729 4730 4731 4741 4742 4743 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,45 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	floating_harbor_equipment = {
+		year = 1910
+
+		is_archetype = yes
+		is_buildable = no
+		type = floating_harbor
+		picture = archetype_floating_harbor
+		group_by = archetype
+		sprite = floating_harbor
+
+		interface_category = interface_category_other_ships
+
+		build_cost_ic = 400
+
+
+		can_be_lend_leased = {
+			always = no
+		}
+
+		can_be_produced = {
+			has_dlc = "No Step Back"
+		}
+		naval_dominance_factor = 0
+	
+	}
+
+	floating_harbor_equipment_1 = {
+		year = 1910
+
+		archetype = floating_harbor_equipment
+
+		priority = 11
+
+		build_cost_ic = 400
+
+		naval_dominance_factor = 0
+	
+		resources = {
+			steel = 1
+		}
+
+	}
+}

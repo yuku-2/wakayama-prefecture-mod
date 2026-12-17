@@ -1,0 +1,88 @@
+# 国家形成時の国名・国旗の選択 (2026-12-16ユーザー指示)。
+# 中核州化は形成ディシジョン側で済んでおり、どちらを選んでも行われる。
+# AIは新しい国名と国旗を選ぶ (ai_chance)。元のままを選んだ場合、後から
+# 「形成した国名と国旗に戻す」は出ない (choiceフラグが付かないため)。
+add_namespace = kii_formable
+
+country_event = { # 新しい名乗り
+	id = kii_formable.1
+	title = kii_formable.1.t
+	desc = kii_formable.1.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { # 新しい国名と国旗にする
+		name = kii_formable.1.a
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_kai_saga }
+			set_cosmetic_tag = KAI_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_kai_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_naga_saga }
+			set_cosmetic_tag = NAGA_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_naga_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_ito_saga }
+			set_cosmetic_tag = ITO_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_ito_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_arida_saga }
+			set_cosmetic_tag = ARIDA_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_arida_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_hidaka_saga }
+			set_cosmetic_tag = HIDAKA_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_hidaka_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_nishimuro }
+			set_cosmetic_tag = NISHIMURO
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_nishimuro set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_higashimuro }
+			set_cosmetic_tag = HIGASHIMURO
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_higashimuro set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_kitamuro }
+			set_cosmetic_tag = KITAMURO
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_kitamuro set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_minamimuro }
+			set_cosmetic_tag = MINAMIMURO
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_minamimuro set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_yoshino_saga }
+			set_cosmetic_tag = YOSHINO_SAGA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_yoshino_saga set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_wakayama_pref }
+			set_cosmetic_tag = WAKAYAMA_PREF
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_higashikishu clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_wakayama_pref set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_higashikishu }
+			set_cosmetic_tag = HIGASHIKISHU
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_choice_higashikishu set_country_flag = kii_cosmetic_active }
+		}
+		if = {
+			limit = { has_country_flag = kii_cosmetic_pending_kii_peninsula }
+			set_cosmetic_tag = KII_PENINSULA
+			hidden_effect = { clr_country_flag = kii_cosmetic_choice_kai_saga clr_country_flag = kii_cosmetic_choice_naga_saga clr_country_flag = kii_cosmetic_choice_ito_saga clr_country_flag = kii_cosmetic_choice_arida_saga clr_country_flag = kii_cosmetic_choice_hidaka_saga clr_country_flag = kii_cosmetic_choice_nishimuro clr_country_flag = kii_cosmetic_choice_higashimuro clr_country_flag = kii_cosmetic_choice_kitamuro clr_country_flag = kii_cosmetic_choice_minamimuro clr_country_flag = kii_cosmetic_choice_yoshino_saga clr_country_flag = kii_cosmetic_choice_wakayama_pref clr_country_flag = kii_cosmetic_choice_higashikishu set_country_flag = kii_cosmetic_choice_kii_peninsula set_country_flag = kii_cosmetic_active }
+		}
+		hidden_effect = { clr_country_flag = kii_cosmetic_pending_kai_saga clr_country_flag = kii_cosmetic_pending_naga_saga clr_country_flag = kii_cosmetic_pending_ito_saga clr_country_flag = kii_cosmetic_pending_arida_saga clr_country_flag = kii_cosmetic_pending_hidaka_saga clr_country_flag = kii_cosmetic_pending_nishimuro clr_country_flag = kii_cosmetic_pending_higashimuro clr_country_flag = kii_cosmetic_pending_kitamuro clr_country_flag = kii_cosmetic_pending_minamimuro clr_country_flag = kii_cosmetic_pending_yoshino_saga clr_country_flag = kii_cosmetic_pending_wakayama_pref clr_country_flag = kii_cosmetic_pending_higashikishu clr_country_flag = kii_cosmetic_pending_kii_peninsula }
+		ai_chance = { factor = 100 }
+	}
+	option = { # 元の国名と国旗のままにする
+		name = kii_formable.1.b
+		hidden_effect = { clr_country_flag = kii_cosmetic_pending_kai_saga clr_country_flag = kii_cosmetic_pending_naga_saga clr_country_flag = kii_cosmetic_pending_ito_saga clr_country_flag = kii_cosmetic_pending_arida_saga clr_country_flag = kii_cosmetic_pending_hidaka_saga clr_country_flag = kii_cosmetic_pending_nishimuro clr_country_flag = kii_cosmetic_pending_higashimuro clr_country_flag = kii_cosmetic_pending_kitamuro clr_country_flag = kii_cosmetic_pending_minamimuro clr_country_flag = kii_cosmetic_pending_yoshino_saga clr_country_flag = kii_cosmetic_pending_wakayama_pref clr_country_flag = kii_cosmetic_pending_higashikishu clr_country_flag = kii_cosmetic_pending_kii_peninsula }
+		ai_chance = { factor = 0 }
+	}
+}

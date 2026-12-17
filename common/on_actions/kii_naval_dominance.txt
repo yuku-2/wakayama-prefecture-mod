@@ -1,0 +1,28 @@
+# 海軍ドミナンスと開始時付与 (2026-12-13 監査修正)
+# 修正点: on_startup の effect はスコープ無しのため、scripted_effect を
+# 直接呼ぶと Invalid Scope で一切実行されなかった (error.log 実測)。
+# every_country で国スコープを与えてから呼ぶ。scripted_effect 側も
+# 国単位の処理に組み替えた (common/scripted_effects/kii_naval_dominance.txt)。
+# on_weekly は国ごとに発火するので、その国の分だけ更新する。
+
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = { exists = yes }
+				kii_starting_doctrine_xp = yes
+				kii_starting_special_project_facility = yes
+				kii_naval_dominance_update = yes
+			}
+		}
+	}
+
+	on_weekly = {
+		effect = {
+			if = {
+				limit = { exists = yes }
+				kii_naval_dominance_update = yes
+			}
+		}
+	}
+}

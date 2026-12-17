@@ -1,0 +1,21 @@
+state = {
+	id = 381
+	name = "STATE_381"
+	manpower = 575
+	state_category = pastoral
+	resources = {
+		coal = 2
+		timber = 8
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KOY
+		add_core_of = KOY
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 633 635 639 640 3108 3114 3118 3119 3120 3121 3128 3129 3130 }
+	local_supplies = 0.0
+}

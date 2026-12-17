@@ -1,0 +1,14 @@
+# Cleaned copy (2026-12-16): only the default icon pool is kept;
+# country-tag sections reference tags that do not exist in this MOD.
+default = {
+	small_plane_airframe = {
+		pool = {
+			icons = { 
+				
+			 }
+			 models= {
+
+			 }
+		}
+	}
+}

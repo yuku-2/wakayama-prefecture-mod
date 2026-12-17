@@ -1,0 +1,5 @@
+# 中津村 (解放国家)。色は合併先 日高川町 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 156 214 101 }
+color_ui = { 156 214 101 }

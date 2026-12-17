@@ -1,0 +1,136 @@
+# Crashfix5 diagnostic restore (2026-12-12): vanilla definitions missing from this MOD,
+# extracted verbatim from vanilla_ref (common/doctrines/subdoctrines/land/{combat_support_subdoctrines.txt}, 1 definitions). Missing-only, no duplicates.
+# If the game boots with this bundle, remove/reintroduce groups one by one to isolate the cause.
+siege_artillery = {
+    track = combat_support
+    name = SUBDOCTRINE_SIEGE_ARTILLERY
+    description = SUBDOCTRINE_SIEGE_ARTILLERY_DESC
+    icon = GFX_doctrine_siege_artillery_medium
+
+    xp_cost = 100
+    xp_type = army
+
+    available = {
+        is_special_project_completed = sp:sp_land_super_heavy_howitzer
+
+    }
+    visible = {
+        has_dlc = "Gotterdammerung"
+    }
+
+    ai_will_do = { base = 0 }
+
+    super_heavy_artillery = {
+        battalion_mult = {
+            category = category_army
+            soft_attack = 0.1
+            defense = 0.1
+        }
+    }
+
+    equipment_bonus = {
+        railway_gun_equipment = {
+            railway_gun_attack = 0.25
+            instant = yes
+        }
+        super_heavy_railway_gun_equipment = {
+            railway_gun_attack = 0.25
+            instant = yes
+        }
+    }
+
+    rewards = {
+
+        fortress_busters = {
+            super_heavy_artillery = {
+                fort = {
+                    attack = 0.25
+                }
+            }
+            self_propelled_super_heavy_artillery = {
+                fort = {
+                    attack = 0.25
+                }
+            }
+        }
+        improved_transport_preparation = {
+            category_line_artillery = {
+                default_morale = 0.1
+            }
+            super_heavy_artillery = {
+                default_morale = 0.1
+            }
+            self_propelled_super_heavy_artillery = {
+                default_morale = 0.1
+            }
+
+            equipment_bonus = {
+                railway_gun_equipment = {
+                    railway_gun_hours_between_redistribution = -0.5
+                    instant = yes
+                }
+                super_heavy_railway_gun_equipment = {
+                    railway_gun_hours_between_redistribution = -0.5
+                    instant = yes
+                }
+                
+            }
+        }
+        precomputed_firing_data = {
+            super_heavy_artillery = {
+                max_organisation = 10
+                defense = 0.2
+            }
+            self_propelled_super_heavy_artillery = {
+                max_organisation = 10
+                defense = 0.2
+            }
+			
+        }
+        urban_strongpoint_sieges = {
+
+            category_artillery = {
+                soft_attack = 0.05
+            }
+            super_heavy_artillery = {
+                urban = {
+                    attack = 0.1
+                    defence = 0.1
+                }
+            }
+            self_propelled_super_heavy_artillery = {
+                urban = {
+                    attack = 0.1
+                    defence = 0.1
+                }
+            }
+			fire_support = {
+                soft_attack = 0.1
+			}
+			category_regimental_support_artillery = {
+                soft_attack = 0.05				
+			}
+        }
+        mobile_artillery_command = {
+            category_support_artillery = {
+                max_organisation = 10
+            }
+            self_propelled_super_heavy_artillery = {
+                max_organisation = 10
+                maximum_speed = 0.5
+            }
+
+            equipment_bonus = {
+                railway_gun_equipment = {
+                    maximum_speed = 1
+                    instant = yes
+                }
+                super_heavy_railway_gun_equipment = {
+                    maximum_speed = 1
+                    instant = yes
+                }
+
+            }
+        }
+    }
+}

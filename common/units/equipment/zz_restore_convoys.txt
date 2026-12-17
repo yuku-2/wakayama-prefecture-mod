@@ -1,0 +1,13 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/convoys.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	convoy_1 = {
+			year = 1910
+	
+			archetype = convoy
+			active = yes
+			priority = 10
+		}
+}

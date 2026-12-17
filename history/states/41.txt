@@ -1,0 +1,23 @@
+state = {
+	id = 41
+	name = "STATE_41"
+	manpower = 4146
+	state_category = large_town
+	resources = {
+		food = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_07 }
+		owner = KAN
+		add_core_of = KAN
+		victory_points = { 156 5 }
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 4
+			156 = { naval_base = 7 }
+		}
+	}
+	provinces = { 156 157 2301 2302 2303 2304 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,24 @@
+# 尾鷲市 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# ヤーヤにゃん（尾鷲市 / 社会福祉協議会（おわせ観光大使））
+	OWS_pr_yaaya_nyan = {
+		name = OWS_pr_yaaya_nyan
+		portraits = {
+			army = {
+				large = GFX_portrait_OWS_pr_yaaya_nyan
+				small = GFX_portrait_OWS_pr_yaaya_nyan_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 0
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

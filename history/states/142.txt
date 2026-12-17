@@ -1,0 +1,22 @@
+state = {
+	id = 142
+	name = "STATE_142"
+	manpower = 224
+	state_category = town
+	resources = {
+		steel = 1
+		timber = 6
+		coal = 2
+	}
+	history = {
+		owner = KTG
+		add_core_of = KTG
+		add_core_of = HZN # crashfix6: 解放国家コア開始時付与
+		victory_points = { 601 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 593 594 595 596 597 598 599 600 601 3032 3033 3034 3035 3036 3037 3038 3039 3040 }
+	local_supplies = 0.0
+}

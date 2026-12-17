@@ -1,0 +1,30 @@
+# Local supply floors (user decision 2026-11-28): each state grants a
+# small amount of supply usable only by the country controlling it,
+# scaled by the state's real population. Applied per state in the
+# state history files. The global out-of-supply defines stay vanilla,
+# so encirclement keeps its vanilla strength; the floors only keep
+# garrisons in their own territory from starving when their supply
+# hub is isolated (the AI does not build railways to reconnect hubs).
+kii_supply_floor_03 = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_railways
+	local_supplies_for_controller = 0.3
+}
+
+kii_supply_floor_07 = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_railways
+	local_supplies_for_controller = 0.7
+}
+
+kii_supply_floor_12 = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_railways
+	local_supplies_for_controller = 1.2
+}
+
+kii_supply_floor_20 = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_railways
+	local_supplies_for_controller = 2.0
+}

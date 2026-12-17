@@ -1,0 +1,63 @@
+# 資源定義 (2026-12-13 監査修正: 使用6資源を先頭へ)
+# バニラ順 (oil/aluminium/rubber/tungsten/steel/chromium/coal) + food/timber では
+# 資源ストリップ (7枠) と外交画面 (6枠) から食料・木材が切れて表示されなかった。
+# 使用6資源 (ベースメタル/レアメタル/電力/石炭/食料/木材) を先頭に置き、
+# 未使用3資源 (aluminium/rubber/chromium) を末尾へ回す。
+# icon_frame は従来のスプライト枠のまま (順序と枠は独立)。
+# defines の MIN_FACTORIES_TO_WANT_TO_IMPORT もこの順序に合わせた。
+resources = {
+
+	steel = {
+		icon_frame = 5
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	tungsten = {
+		icon_frame = 4
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	oil = {
+		icon_frame = 1
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	coal = {
+		icon_frame = 7
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	food = {
+		icon_frame = 8
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	timber = {
+		icon_frame = 9
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	aluminium = {
+		icon_frame = 2
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	rubber = {
+		icon_frame = 3
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	chromium = {
+		icon_frame = 6
+		cic = 0.125
+		convoys = 0.1
+	}
+}

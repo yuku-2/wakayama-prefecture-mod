@@ -1,0 +1,22 @@
+state = {
+	id = 191
+	name = "STATE_191"
+	manpower = 226
+	state_category = town
+	resources = {
+		tungsten = 23
+		timber = 9
+		coal = 17
+	}
+	history = {
+		owner = HDG
+		add_core_of = HDG
+		add_core_of = MIY # crashfix6: 解放国家コア開始時付与
+		victory_points = { 898 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902 903 3501 3502 3503 3504 3505 3506 3507 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,58 @@
+# 食料(food)動的修飾子の付与 (2026-12-13 監査修正)
+# 修正点:
+# 1) 未付与の州への remove_dynamic_modifier は error.log に
+#    「modifier does not exist」を州数×段階数だけ出すため、
+#    has_dynamic_modifier でガードしてから除去する。
+# 2) on_weekly は国ごとに発火するため、そのままでは全州走査が
+#    国数分繰り返される。期限付き全体フラグで週1回だけ実行する。
+# 段階判定は従来通り (has_resources_amount、期限10日で付け直し)。
+
+on_actions = {
+	on_startup = {
+		effect = {
+			every_state = {
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_1 } } remove_dynamic_modifier = { modifier = kii_food_state_1 } }
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_2 } } remove_dynamic_modifier = { modifier = kii_food_state_2 } }
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_3 } } remove_dynamic_modifier = { modifier = kii_food_state_3 } }
+				if = {
+					limit = { has_resources_amount = { resource = food amount > 6 } }
+					add_dynamic_modifier = { modifier = kii_food_state_3 days = 10 }
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 3 } }
+					add_dynamic_modifier = { modifier = kii_food_state_2 days = 10 }
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 1 } }
+					add_dynamic_modifier = { modifier = kii_food_state_1 days = 10 }
+				}
+			}
+		}
+	}
+
+	on_weekly = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = kii_food_weekly_lock } }
+				set_global_flag = { flag = kii_food_weekly_lock value = 1 days = 6 }
+				every_state = {
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_1 } } remove_dynamic_modifier = { modifier = kii_food_state_1 } }
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_2 } } remove_dynamic_modifier = { modifier = kii_food_state_2 } }
+				if = { limit = { has_dynamic_modifier = { modifier = kii_food_state_3 } } remove_dynamic_modifier = { modifier = kii_food_state_3 } }
+				if = {
+					limit = { has_resources_amount = { resource = food amount > 6 } }
+					add_dynamic_modifier = { modifier = kii_food_state_3 days = 10 }
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 3 } }
+					add_dynamic_modifier = { modifier = kii_food_state_2 days = 10 }
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 1 } }
+					add_dynamic_modifier = { modifier = kii_food_state_1 days = 10 }
+				}
+				}
+			}
+		}
+	}
+}

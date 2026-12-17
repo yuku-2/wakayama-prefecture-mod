@@ -1,0 +1,24 @@
+# 有田川町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# ありりん（有田川町 / 有田川ライブラリーのイメージキャラ）
+	ARK_pr_aririn = {
+		name = ARK_pr_aririn
+		portraits = {
+			army = {
+				large = GFX_portrait_ARK_pr_aririn
+				small = GFX_portrait_ARK_pr_aririn_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 0
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

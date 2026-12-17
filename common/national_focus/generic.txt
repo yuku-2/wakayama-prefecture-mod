@@ -1,0 +1,66 @@
+focus_tree = {
+	id = generic_focus
+	default = yes
+	country = {
+		factor = 1
+	}
+
+
+	focus = {
+		id = kii_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = kii_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = kii_navy_effort
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = kii_air_effort
+		icon = GFX_goal_generic_air_doctrine
+		x = 6
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 15
+		}
+	}
+	focus = {
+		id = kii_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 8
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+}

@@ -1,0 +1,44 @@
+# 食料(food)の動的修飾子 (2026-12-12 実装漏れの補完)
+# 設計: 台帳「食料の使い道は歩兵装備の糧食と動的修飾子の併用」。
+# 歩兵装備の food = 1 消費は実装済みで、こちらは動的修飾子側。
+# 段階は州の food 産出量で判定し、付与は common/on_actions/kii_food.txt の
+# on_startup / on_weekly (期限8日で付け直し)。木材(kii_timber.txt)と同形。
+# 州別分布(384州・合計516、2026-12-12実測): >=2 が118州 / >=4 が40州 / >=7 が12州。
+# 木材の閾値 >=2/5/8 (153/46/15州) に対し、食料は総量が少なく上位に集中するため
+# >=2/4/7 とし、段階の希少さを木材と同程度に揃えた。
+# 効果: 食料が豊かな州は人口を養えるため、徴兵可能人口の割合と現地の人的資源に効かせる。
+# 人口の伸び (monthly_population) はバニラでは国修飾子としてのみ使われ
+# (common/country_leader/00_traits.txt、common/bop/DEN.txt、
+#  common/dynamic_modifiers/aat_dynamic_modifiers.txt の DEN 分など)、
+# 州修飾子としての実例がないため使わない。
+# 修飾子キーの実例(いずれも州修飾子):
+#   recruitable_population_factor はバニラ
+#     common/dynamic_modifiers/0_dynamic_modifiers.txt の autonomous_state (-0.5)、
+#     devout_islamists / kemalist_loyalties (+0.15)、SOV_defend_moscow (+0.25、#STATE MODIFIER)、
+#     common/dynamic_modifiers/bba_dynamic_modifiers.txt の
+#     ETH_state_decentralization_dynamic_modifier。
+#   local_manpower はバニラ common/dynamic_modifiers/0_dynamic_modifiers.txt の
+#     yellow_river_blown (-0.5、#State Modifier)、
+#     common/dynamic_modifiers/aat_dynamic_modifiers.txt の
+#     NOR_prep_his_dmod_1/2/3 (+0.1、State Modifiers 節)。
+# 値は木材 (+0.05/+0.10/+0.15 の2効果) と同規模。両キーは同じ人的資源プールに
+# 効くため段階3の州では複合で約+32%になるが、対象は12州のみで、
+# 人口加重では全体への影響は限られる。
+
+kii_food_state_1 = {
+	icon = GFX_idea_generic_agrarian_society
+	recruitable_population_factor = 0.05
+	local_manpower = 0.05
+}
+
+kii_food_state_2 = {
+	icon = GFX_idea_generic_agrarian_society
+	recruitable_population_factor = 0.10
+	local_manpower = 0.10
+}
+
+kii_food_state_3 = {
+	icon = GFX_idea_generic_agrarian_society
+	recruitable_population_factor = 0.15
+	local_manpower = 0.15
+}

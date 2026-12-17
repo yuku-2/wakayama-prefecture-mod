@@ -1,0 +1,49 @@
+KII_INF = {
+	name = "歩兵師団"
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "第%d師団"
+}
+
+# 2026-12-13 監査修正: 歩兵以外の師団種別にも名前グループを用意する。
+KII_MTN = {
+	name = "山岳師団"
+	can_use = { always = yes }
+	division_types = { "mountaineers" }
+	fallback_name = "第%d山岳師団"
+}
+
+KII_MAR = {
+	name = "上陸師団"
+	can_use = { always = yes }
+	division_types = { "marine" }
+	fallback_name = "第%d上陸師団"
+}
+
+KII_ARM = {
+	name = "機甲師団"
+	can_use = { always = yes }
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "第%d機甲師団"
+}
+
+KII_MOT = {
+	name = "自動車化師団"
+	can_use = { always = yes }
+	division_types = { "motorized" "mechanized" }
+	fallback_name = "第%d自動車化師団"
+}
+
+KII_CAV = {
+	name = "騎兵師団"
+	can_use = { always = yes }
+	division_types = { "cavalry" }
+	fallback_name = "第%d騎兵師団"
+}
+
+KII_GAR = {
+	name = "警備隊"
+	can_use = { always = yes }
+	division_types = { "militia" }
+	fallback_name = "第%d警備隊"
+}

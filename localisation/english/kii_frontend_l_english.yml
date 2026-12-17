@@ -1,0 +1,12 @@
+﻿l_english:
+ kii_region_all:0 "All Regions"
+ kii_region_kihoku:0 "Kihoku"
+ kii_region_kichu:0 "Kichu"
+ kii_region_kinan:0 "Kinan"
+ kii_region_higashikishu:0 "Higashikishu"
+ kii_region_yoshino:0 "Yoshino"
+ OTHER_KII_BOOKMARK_DESC:0 "Only the 47 cities, towns and villages can be chosen at the start. The 31 former municipalities abolished in the Heisei mergers do not exist yet; they appear when released in a peace conference or through the diplomacy screen. Formable nations likewise appear only once their conditions are met. Pick one of the 47 and aim to unify the Kii Peninsula."
+ FE_SELECT_COUNTRY:0 "Select a Municipality"
+ FE_INTERESTING_COUNTRIES:0 "The 47 Municipalities"
+ FE_NO_COUNTRY_SELECTED:0 "No municipality selected"
+ FE_COUNTRY_HISTORY_TITLE:0 "Municipality Overview"

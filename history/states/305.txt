@@ -1,0 +1,22 @@
+state = {
+	id = 305
+	name = "STATE_305"
+	manpower = 130
+	state_category = pastoral
+	resources = {
+		coal = 2
+		timber = 5
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = TTG
+		add_core_of = TTG
+		victory_points = { 1516 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1511 1513 1515 1516 1519 4584 4585 4587 4588 4591 4592 4593 4595 4596 4597 4598 4599 4600 4607 4608 }
+	local_supplies = 0.0
+}

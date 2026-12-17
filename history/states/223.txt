@@ -1,0 +1,20 @@
+state = {
+	id = 223
+	name = "STATE_223"
+	manpower = 1164
+	state_category = town
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KSM
+		add_core_of = KSM
+		add_core_of = KZA # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1137 2 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3
+			1137 = { naval_base = 1 }
+		}
+	}
+	provinces = { 1137 1138 3856 3857 3859 }
+	local_supplies = 0.0
+}

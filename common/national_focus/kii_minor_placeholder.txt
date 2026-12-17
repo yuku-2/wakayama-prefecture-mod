@@ -1,0 +1,1485 @@
+# 国家選択画面の下段表示用プレースホルダー（2026-12-16実機で確定）
+# minor国は、自国のフォーカスツリーに属するfocusesをブックマークに持たないと下段リストに出ない。
+# NF設計が決まるまでの仮ツリーで、内容は汎用努力3件のみ。NF実装時に各市町村の固有ツリーへ置き換える。
+
+focus_tree = {
+	id = kan_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KAN
+		}
+	}
+	focus = {
+		id = kan_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kan_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kan_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = iwd_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = IWD
+		}
+	}
+	focus = {
+		id = iwd_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = iwd_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = iwd_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kmn_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KMN
+		}
+	}
+	focus = {
+		id = kmn_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kmn_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kmn_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ktg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KTG
+		}
+	}
+	focus = {
+		id = ktg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ktg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ktg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kdy_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KDY
+		}
+	}
+	focus = {
+		id = kdy_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kdy_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kdy_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = koy_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KOY
+		}
+	}
+	focus = {
+		id = koy_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = koy_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = koy_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ard_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = ARD
+		}
+	}
+	focus = {
+		id = ard_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ard_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ard_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ark_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = ARK
+		}
+	}
+	focus = {
+		id = ark_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ark_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ark_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = yua_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = YUA
+		}
+	}
+	focus = {
+		id = yua_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = yua_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = yua_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = hrg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = HRG
+		}
+	}
+	focus = {
+		id = hrg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = hrg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = hrg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = mih_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = MIH
+		}
+	}
+	focus = {
+		id = mih_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = mih_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = mih_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = hdk_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = HDK
+		}
+	}
+	focus = {
+		id = hdk_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = hdk_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = hdk_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = yur_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = YUR
+		}
+	}
+	focus = {
+		id = yur_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = yur_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = yur_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = inm_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = INM
+		}
+	}
+	focus = {
+		id = inm_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = inm_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = inm_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = hdg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = HDG
+		}
+	}
+	focus = {
+		id = hdg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = hdg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = hdg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = mnb_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = MNB
+		}
+	}
+	focus = {
+		id = mnb_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = mnb_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = mnb_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kmt_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KMT
+		}
+	}
+	focus = {
+		id = kmt_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kmt_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kmt_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = srh_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = SRH
+		}
+	}
+	focus = {
+		id = srh_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = srh_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = srh_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ssm_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = SSM
+		}
+	}
+	focus = {
+		id = ssm_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ssm_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ssm_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ksm_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KSM
+		}
+	}
+	focus = {
+		id = ksm_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ksm_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ksm_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kzg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KZG
+		}
+	}
+	focus = {
+		id = kzg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kzg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kzg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = nck_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = NCK
+		}
+	}
+	focus = {
+		id = nck_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = nck_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = nck_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = tai_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = TAI
+		}
+	}
+	focus = {
+		id = tai_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = tai_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = tai_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kty_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KTY
+		}
+	}
+	focus = {
+		id = kty_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kty_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kty_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kma_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KMA
+		}
+	}
+	focus = {
+		id = kma_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kma_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kma_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = mhm_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = MHM
+		}
+	}
+	focus = {
+		id = mhm_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = mhm_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = mhm_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kih_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KIH
+		}
+	}
+	focus = {
+		id = kih_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kih_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kih_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = khk_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KHK
+		}
+	}
+	focus = {
+		id = khk_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = khk_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = khk_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ysn_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = YSN
+		}
+	}
+	focus = {
+		id = ysn_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ysn_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ysn_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = oyd_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = OYD
+		}
+	}
+	focus = {
+		id = oyd_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = oyd_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = oyd_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = smc_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = SMC
+		}
+	}
+	focus = {
+		id = smc_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = smc_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = smc_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = hgy_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = HGY
+		}
+	}
+	focus = {
+		id = hgy_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = hgy_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = hgy_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kwk_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KWK
+		}
+	}
+	focus = {
+		id = kwk_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kwk_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kwk_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = krt_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KRT
+		}
+	}
+	focus = {
+		id = krt_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = krt_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = krt_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = tnk_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = TNK
+		}
+	}
+	focus = {
+		id = tnk_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = tnk_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = tnk_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = nsg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = NSG
+		}
+	}
+	focus = {
+		id = nsg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = nsg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = nsg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = ttg_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = TTG
+		}
+	}
+	focus = {
+		id = ttg_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = ttg_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = ttg_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = kkm_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = KKM
+		}
+	}
+	focus = {
+		id = kkm_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = kkm_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = kkm_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}
+
+focus_tree = {
+	id = sky_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = SKY
+		}
+	}
+	focus = {
+		id = sky_political_effort
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 120 add_stability = 0.05 }
+	}
+	focus = {
+		id = sky_army_effort
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { army_experience = 15 }
+	}
+	focus = {
+		id = sky_industrial_effort
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 1 }
+		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
+	}
+}

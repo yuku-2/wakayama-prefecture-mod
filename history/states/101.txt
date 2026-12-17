@@ -1,0 +1,19 @@
+state = {
+	id = 101
+	name = "STATE_101"
+	manpower = 250
+	state_category = town
+	resources = {
+		timber = 6
+	}
+	history = {
+		owner = SGU
+		add_core_of = SGU
+		victory_points = { 434 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 434 435 436 437 438 439 440 441 442 443 444 445 446 2776 2777 2778 2779 2780 2781 2782 2783 2784 2785 2786 2787 2788 2789 2790 2791 2792 2793 2794 2795 }
+	local_supplies = 0.0
+}

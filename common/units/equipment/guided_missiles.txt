@@ -1,0 +1,51 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	guided_missile_equipment = {
+		year = 1936
+
+		can_be_produced = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = BUL_army_restrictions_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = BUL_army_restrictions
+				}
+			}
+		}
+
+		allow_mission_type = {
+			strategic_bomber
+		}
+
+		is_archetype = yes
+		is_buildable = yes
+		can_license = no
+		type = missile
+		group_by = type
+		sprite = missile_default
+		air_map_icon_frame = 21
+		
+		interface_category = interface_category_air
+				
+		reliability = 0.8
+
+		
+		naval_strike_attack = 1.5
+		naval_strike_targetting = 0.6
+
+		
+		lend_lease_cost = 1.5
+		
+		build_cost_ic = 36
+
+
+		fuel_consumption = 0
+	
+	}
+}

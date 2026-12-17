@@ -1,0 +1,23 @@
+state = {
+	id = 167
+	name = "STATE_167"
+	manpower = 372
+	state_category = town
+	resources = {
+		timber = 1
+		coal = 2
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = ARK
+		add_core_of = ARK
+		add_core_of = SMZ # crashfix6: 解放国家コア開始時付与
+		victory_points = { 735 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 734 735 736 3289 3290 3291 3292 }
+	local_supplies = 0.0
+}

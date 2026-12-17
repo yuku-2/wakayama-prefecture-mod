@@ -1,0 +1,7 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept; other vanilla definitions
+# referenced nonexistent country tags and were dropped.
+
+SIA_should_add_national_savings_bond = {
+	always = no
+}

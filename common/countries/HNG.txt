@@ -1,0 +1,5 @@
+# 本宮町 (解放国家)。色は合併先 田辺市 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 86 86 86 }
+color_ui = { 86 86 86 }

@@ -1,0 +1,16 @@
+# Partial shadow for total conversion (2026-12-16): only definitions
+# referenced by loaded content are kept; other vanilla definitions
+# referenced nonexistent country tags and were dropped.
+
+NOR_AAT = { # Trigger to check if playing as Norway while having AAT
+	original_tag = NOR
+	has_dlc = "Arms Against Tyranny"
+}
+
+NOR_prep_his_mod_remove_trigger = {
+	always = no
+}
+
+NOR_prep_fasc_mod_remove_trigger = {
+	always = no
+}

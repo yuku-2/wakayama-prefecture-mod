@@ -1,0 +1,23 @@
+state = {
+	id = 174
+	name = "STATE_174"
+	manpower = 2232
+	state_category = large_town
+	resources = {
+		timber = 1
+		coal = 1
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = HDK
+		add_core_of = HDK
+		victory_points = { 759 3 }
+		buildings = {
+			industrial_complex = 2
+			infrastructure = 2
+		}
+	}
+	provinces = { 756 757 758 759 760 761 762 3325 3326 3327 3328 3329 3330 3331 3332 3333 }
+	local_supplies = 0.0
+}

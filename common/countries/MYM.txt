@@ -1,0 +1,5 @@
+# 桃山町 (解放国家)。色は桃色（地名由来）（2026-12-16、重複解消）。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 255 170 140 }
+color_ui = { 255 170 140 }

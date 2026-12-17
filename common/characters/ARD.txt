@@ -1,0 +1,24 @@
+# 有田市 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# あり太くん（有田市 / 有田市公式ゆるキャラ（市役所明記））
+	ARD_pr_arita_kun = {
+		name = ARD_pr_arita_kun
+		portraits = {
+			army = {
+				large = GFX_portrait_ARD_pr_arita_kun
+				small = GFX_portrait_ARD_pr_arita_kun_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

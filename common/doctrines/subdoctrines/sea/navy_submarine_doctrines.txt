@@ -1,0 +1,54 @@
+# Kii Wakayama MOD (担当B 2026-12-12): バニラ実ファイルを土台に変換生成。生成元 staging/impl_B_build.py
+coastal_minelaying = {
+	track = kii_coastal
+    name = SUBDOCTRINE_SUBMARINE_COASTAL_MINELAYING
+    description = SUBDOCTRINE_SUBMARINE_COASTAL_MINELAYING_DESC
+    icon = GFX_doctrine_convoy_interdiction_medium
+
+    xp_cost = 60
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+
+    naval_mines_effect_reduction = 0.1
+
+    rewards = {
+
+    	covert_buildup = {
+    		destroyer = {
+    			naval_speed = 0.1
+    			mines_planting = 0.25
+    		}
+
+    	}
+
+    	placement_for_effect = {
+    		naval_mines_damage_factor = 0.25
+    	}
+
+
+    	minefield_patrols = {
+    		destroyer = {
+    			mines_planting = 0.25
+    			lg_attack = 0.1
+    		}
+
+    	}
+    	overhead_protection = {
+    		destroyer = {
+    			anti_air_attack = 0.1
+    		}
+
+    	}
+    	clearing_procedures = {
+    		destroyer = {
+    			mines_sweeping = 0.25
+    		}
+    	}
+    }
+}

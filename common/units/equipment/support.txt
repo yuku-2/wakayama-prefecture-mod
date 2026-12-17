@@ -1,0 +1,44 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	support_equipment = {
+		year = 1918
+
+		is_archetype = yes
+		picture = archetype_support_equipment
+		is_buildable = no
+		type = {
+			infantry
+			motorized
+			support
+		}
+		group_by = archetype
+		
+		interface_category = interface_category_land
+		
+		reliability = 0.8
+
+		
+		lend_lease_cost = 1
+
+		build_cost_ic = 40
+
+	
+	}
+
+	support_equipment_1 = {
+
+		reliability = 0.8
+
+		build_cost_ic = 40
+
+		year = 1918
+
+		archetype = support_equipment
+		priority = 20	
+	
+		resources = {
+			steel = 3
+		}
+
+	}
+}

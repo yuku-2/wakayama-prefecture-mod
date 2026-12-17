@@ -1,0 +1,22 @@
+state = {
+	id = 234
+	name = "STATE_234"
+	manpower = 83
+	state_category = pastoral
+	resources = {
+		coal = 2
+		timber = 3
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = KZG
+		add_core_of = KZG
+		victory_points = { 1232 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+	}
+	provinces = { 1210 1213 1217 1221 1223 1226 1231 1232 3951 3953 3954 3958 3963 3965 3968 3973 3974 3975 3976 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,18 @@
+state = {
+	id = 93
+	name = "STATE_93"
+	manpower = 98
+	state_category = town
+	history = {
+		owner = TNB
+		add_core_of = TNB
+		add_core_of = SGU
+		add_core_of = HNG # crashfix6: 解放国家コア開始時付与
+		victory_points = { 406 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 406 2732 2733 2734 }
+	local_supplies = 0.0
+}

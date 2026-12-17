@@ -1,0 +1,5 @@
+# 熊野川町 (解放国家)。色は合併先 新宮市 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 185 63 44 }
+color_ui = { 185 63 44 }

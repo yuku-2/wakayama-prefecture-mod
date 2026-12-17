@@ -1,0 +1,3722 @@
+# 汎用ディシジョン18件 (担当E 2026-12-12)。「争点の主張」は開戦事由を直接付与する (裁定済み)。
+# 争点の根拠: 対象領内の中核/請求、または対象への示威・通行差し止めで立てた争点フラグ。
+# (開始時の中核だけでは隣接206方向中10方向・9国のみで点火しないため実測してこの形にした)
+kii_generic_category = {
+	kii_rationing = { # 配給の維持
+		icon = generic_civil_support
+		visible = { always = yes }
+		available = { has_stability < 0.95 }
+		cost = 50
+		days_re_enable = 180
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { add_stability = 0.03 }
+		ai_will_do = { base = 1 modifier = { add = 4 has_stability < 0.70 } }
+	}
+	kii_release_stockpile = { # 備蓄の放出
+		icon = generic_civil_support
+		visible = { always = yes }
+		available = { has_stability < 0.95 }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = { add_stability = 0.05 add_war_support = -0.02 }
+		ai_will_do = { base = 1 modifier = { add = 4 has_stability < 0.55 } }
+	}
+	kii_broadcast = { # 域内放送の再開
+		icon = generic_political_discourse
+		visible = { always = yes }
+		available = { always = yes }
+		cost = 25
+		days_re_enable = 180
+		complete_effect = { add_stability = 0.02 add_war_support = 0.02 }
+		ai_will_do = { base = 1 }
+	}
+	kii_accept_stranded = { # 滞留者の受け入れ (イベント版と排他)
+		icon = generic_civil_support
+		visible = { NOT = { has_country_flag = kii_stranded_accepted } }
+		available = { has_stability > 0.40 }
+		cost = 25
+		fire_only_once = yes
+		complete_effect = {
+			add_manpower = 100
+			add_stability = -0.02
+			set_country_flag = kii_stranded_accepted
+		}
+		ai_will_do = { base = 1 modifier = { add = 2 has_stability > 0.60 } }
+	}
+	kii_border_patrol = { # 境界巡回の強化
+		icon = generic_army_support
+		visible = { always = yes }
+		available = { always = yes }
+		cost = 25
+		days_re_enable = 90
+		complete_effect = { add_war_support = 0.03 }
+		ai_will_do = { base = 1 modifier = { add = 3 has_war = yes } }
+	}
+	kii_assert_dispute = { # 争点の主張: 開戦事由 (併合) を直接付与
+		icon = border_war
+		visible = {
+			FROM = { is_neighbor_of = ROOT }
+			NOT = { is_in_faction_with = FROM }
+			NOT = { has_war_with = FROM }
+		}
+		target_root_trigger = { is_subject = no has_war = no }
+		target_trigger = {
+			FROM = { is_neighbor_of = ROOT is_subject = no }
+			NOT = { is_in_faction_with = FROM }
+		}
+		available = {
+			is_subject = no
+			NOT = { has_war_with = FROM }
+			NOT = { has_wargoal_against = FROM }
+			NOT = { is_in_faction_with = FROM }
+			FROM = { is_neighbor_of = ROOT is_subject = no }
+			custom_trigger_tooltip = {
+				tooltip = kii_assert_dispute_ground_tt
+				OR = {
+					FROM = { any_owned_state = { OR = { is_core_of = ROOT is_claimed_by = ROOT } } }
+					AND = { FROM = { tag = WAK } has_country_flag = kii_dispute_WAK }
+					AND = { FROM = { tag = KAN } has_country_flag = kii_dispute_KAN }
+					AND = { FROM = { tag = HAS } has_country_flag = kii_dispute_HAS }
+					AND = { FROM = { tag = ARD } has_country_flag = kii_dispute_ARD }
+					AND = { FROM = { tag = GOB } has_country_flag = kii_dispute_GOB }
+					AND = { FROM = { tag = KNK } has_country_flag = kii_dispute_KNK }
+					AND = { FROM = { tag = IWD } has_country_flag = kii_dispute_IWD }
+					AND = { FROM = { tag = KMN } has_country_flag = kii_dispute_KMN }
+					AND = { FROM = { tag = KTG } has_country_flag = kii_dispute_KTG }
+					AND = { FROM = { tag = KDY } has_country_flag = kii_dispute_KDY }
+					AND = { FROM = { tag = KOY } has_country_flag = kii_dispute_KOY }
+					AND = { FROM = { tag = YUA } has_country_flag = kii_dispute_YUA }
+					AND = { FROM = { tag = HRG } has_country_flag = kii_dispute_HRG }
+					AND = { FROM = { tag = ARK } has_country_flag = kii_dispute_ARK }
+					AND = { FROM = { tag = YUR } has_country_flag = kii_dispute_YUR }
+					AND = { FROM = { tag = HDK } has_country_flag = kii_dispute_HDK }
+					AND = { FROM = { tag = MIH } has_country_flag = kii_dispute_MIH }
+					AND = { FROM = { tag = HDG } has_country_flag = kii_dispute_HDG }
+					AND = { FROM = { tag = INM } has_country_flag = kii_dispute_INM }
+					AND = { FROM = { tag = MNB } has_country_flag = kii_dispute_MNB }
+					AND = { FROM = { tag = TNB } has_country_flag = kii_dispute_TNB }
+					AND = { FROM = { tag = KMT } has_country_flag = kii_dispute_KMT }
+					AND = { FROM = { tag = SRH } has_country_flag = kii_dispute_SRH }
+					AND = { FROM = { tag = SSM } has_country_flag = kii_dispute_SSM }
+					AND = { FROM = { tag = KSM } has_country_flag = kii_dispute_KSM }
+					AND = { FROM = { tag = KZG } has_country_flag = kii_dispute_KZG }
+					AND = { FROM = { tag = NCK } has_country_flag = kii_dispute_NCK }
+					AND = { FROM = { tag = TAI } has_country_flag = kii_dispute_TAI }
+					AND = { FROM = { tag = SGU } has_country_flag = kii_dispute_SGU }
+					AND = { FROM = { tag = KTY } has_country_flag = kii_dispute_KTY }
+					AND = { FROM = { tag = KMA } has_country_flag = kii_dispute_KMA }
+					AND = { FROM = { tag = MHM } has_country_flag = kii_dispute_MHM }
+					AND = { FROM = { tag = KIH } has_country_flag = kii_dispute_KIH }
+					AND = { FROM = { tag = OWS } has_country_flag = kii_dispute_OWS }
+					AND = { FROM = { tag = KHK } has_country_flag = kii_dispute_KHK }
+					AND = { FROM = { tag = GOJ } has_country_flag = kii_dispute_GOJ }
+					AND = { FROM = { tag = YSN } has_country_flag = kii_dispute_YSN }
+					AND = { FROM = { tag = OYD } has_country_flag = kii_dispute_OYD }
+					AND = { FROM = { tag = SMC } has_country_flag = kii_dispute_SMC }
+					AND = { FROM = { tag = KKM } has_country_flag = kii_dispute_KKM }
+					AND = { FROM = { tag = KWK } has_country_flag = kii_dispute_KWK }
+					AND = { FROM = { tag = KRT } has_country_flag = kii_dispute_KRT }
+					AND = { FROM = { tag = SKY } has_country_flag = kii_dispute_SKY }
+					AND = { FROM = { tag = TNK } has_country_flag = kii_dispute_TNK }
+					AND = { FROM = { tag = TTG } has_country_flag = kii_dispute_TTG }
+					AND = { FROM = { tag = NSG } has_country_flag = kii_dispute_NSG }
+					AND = { FROM = { tag = HGY } has_country_flag = kii_dispute_HGY }
+					AND = { FROM = { tag = SHM } has_country_flag = kii_dispute_SHM }
+					AND = { FROM = { tag = NGM } has_country_flag = kii_dispute_NGM }
+					AND = { FROM = { tag = MST } has_country_flag = kii_dispute_MST }
+					AND = { FROM = { tag = UTD } has_country_flag = kii_dispute_UTD }
+					AND = { FROM = { tag = KKW } has_country_flag = kii_dispute_KKW }
+					AND = { FROM = { tag = NKA } has_country_flag = kii_dispute_NKA }
+					AND = { FROM = { tag = MYM } has_country_flag = kii_dispute_MYM }
+					AND = { FROM = { tag = KGW } has_country_flag = kii_dispute_KGW }
+					AND = { FROM = { tag = KNG } has_country_flag = kii_dispute_KNG }
+					AND = { FROM = { tag = HZN } has_country_flag = kii_dispute_HZN }
+					AND = { FROM = { tag = KIB } has_country_flag = kii_dispute_KIB }
+					AND = { FROM = { tag = KNY } has_country_flag = kii_dispute_KNY }
+					AND = { FROM = { tag = SMZ } has_country_flag = kii_dispute_SMZ }
+					AND = { FROM = { tag = KWB } has_country_flag = kii_dispute_KWB }
+					AND = { FROM = { tag = NKT } has_country_flag = kii_dispute_NKT }
+					AND = { FROM = { tag = MIY } has_country_flag = kii_dispute_MIY }
+					AND = { FROM = { tag = RYJ } has_country_flag = kii_dispute_RYJ }
+					AND = { FROM = { tag = NNB } has_country_flag = kii_dispute_NNB }
+					AND = { FROM = { tag = NNK } has_country_flag = kii_dispute_NNK }
+					AND = { FROM = { tag = NKH } has_country_flag = kii_dispute_NKH }
+					AND = { FROM = { tag = OTN } has_country_flag = kii_dispute_OTN }
+					AND = { FROM = { tag = HKW } has_country_flag = kii_dispute_HKW }
+					AND = { FROM = { tag = KZA } has_country_flag = kii_dispute_KZA }
+					AND = { FROM = { tag = KMG } has_country_flag = kii_dispute_KMG }
+					AND = { FROM = { tag = HNG } has_country_flag = kii_dispute_HNG }
+					AND = { FROM = { tag = KNS } has_country_flag = kii_dispute_KNS }
+					AND = { FROM = { tag = MYA } has_country_flag = kii_dispute_MYA }
+					AND = { FROM = { tag = KIW } has_country_flag = kii_dispute_KIW }
+					AND = { FROM = { tag = UDN } has_country_flag = kii_dispute_UDN }
+					AND = { FROM = { tag = NSY } has_country_flag = kii_dispute_NSY }
+					AND = { FROM = { tag = OTY } has_country_flag = kii_dispute_OTY }
+				}
+			}
+		}
+		cost = 50
+		days_re_enable = 365
+		complete_effect = {
+			create_wargoal = { type = annex_everything target = FROM }
+			add_opinion_modifier = { target = FROM modifier = large_decrease }
+			FROM = { add_opinion_modifier = { target = ROOT modifier = large_decrease } }
+			set_country_flag = kii_asserted_dispute
+		}
+		ai_will_do = {
+			base = 3
+			modifier = { add = 3 has_war_support > 0.35 }
+			# 第2巡: 自軍が対象の半分未満の戦力では主張しない (小村の自滅的開戦防止)。
+			# 対象より2割以上強い場合は積極化する
+			modifier = {
+				factor = 0
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.5
+				}
+			}
+			modifier = {
+				add = 3
+				strength_ratio = {
+					tag = FROM
+					ratio > 1.2
+				}
+			}
+		}
+	}
+	kii_border_demonstration = { # 境目での示威: 争点フラグを立てる
+		icon = generic_army_support
+		visible = { FROM = { is_neighbor_of = ROOT } NOT = { has_war_with = FROM } }
+		target_root_trigger = { has_war = no }
+		target_trigger = { FROM = { is_neighbor_of = ROOT } }
+		available = {
+			NOT = { has_war_with = FROM }
+			NOT = { is_in_faction_with = FROM }
+			FROM = { is_neighbor_of = ROOT }
+		}
+		cost = 15
+		days_re_enable = 90
+		complete_effect = {
+			add_war_support = 0.02
+			add_opinion_modifier = { target = FROM modifier = medium_decrease }
+			FROM = { add_opinion_modifier = { target = ROOT modifier = medium_decrease } }
+			set_country_flag = { flag = kii_demonstration_recent days = 180 }
+			if = { limit = { FROM = { tag = WAK } } set_country_flag = kii_dispute_WAK }
+			if = { limit = { FROM = { tag = KAN } } set_country_flag = kii_dispute_KAN }
+			if = { limit = { FROM = { tag = HAS } } set_country_flag = kii_dispute_HAS }
+			if = { limit = { FROM = { tag = ARD } } set_country_flag = kii_dispute_ARD }
+			if = { limit = { FROM = { tag = GOB } } set_country_flag = kii_dispute_GOB }
+			if = { limit = { FROM = { tag = KNK } } set_country_flag = kii_dispute_KNK }
+			if = { limit = { FROM = { tag = IWD } } set_country_flag = kii_dispute_IWD }
+			if = { limit = { FROM = { tag = KMN } } set_country_flag = kii_dispute_KMN }
+			if = { limit = { FROM = { tag = KTG } } set_country_flag = kii_dispute_KTG }
+			if = { limit = { FROM = { tag = KDY } } set_country_flag = kii_dispute_KDY }
+			if = { limit = { FROM = { tag = KOY } } set_country_flag = kii_dispute_KOY }
+			if = { limit = { FROM = { tag = YUA } } set_country_flag = kii_dispute_YUA }
+			if = { limit = { FROM = { tag = HRG } } set_country_flag = kii_dispute_HRG }
+			if = { limit = { FROM = { tag = ARK } } set_country_flag = kii_dispute_ARK }
+			if = { limit = { FROM = { tag = YUR } } set_country_flag = kii_dispute_YUR }
+			if = { limit = { FROM = { tag = HDK } } set_country_flag = kii_dispute_HDK }
+			if = { limit = { FROM = { tag = MIH } } set_country_flag = kii_dispute_MIH }
+			if = { limit = { FROM = { tag = HDG } } set_country_flag = kii_dispute_HDG }
+			if = { limit = { FROM = { tag = INM } } set_country_flag = kii_dispute_INM }
+			if = { limit = { FROM = { tag = MNB } } set_country_flag = kii_dispute_MNB }
+			if = { limit = { FROM = { tag = TNB } } set_country_flag = kii_dispute_TNB }
+			if = { limit = { FROM = { tag = KMT } } set_country_flag = kii_dispute_KMT }
+			if = { limit = { FROM = { tag = SRH } } set_country_flag = kii_dispute_SRH }
+			if = { limit = { FROM = { tag = SSM } } set_country_flag = kii_dispute_SSM }
+			if = { limit = { FROM = { tag = KSM } } set_country_flag = kii_dispute_KSM }
+			if = { limit = { FROM = { tag = KZG } } set_country_flag = kii_dispute_KZG }
+			if = { limit = { FROM = { tag = NCK } } set_country_flag = kii_dispute_NCK }
+			if = { limit = { FROM = { tag = TAI } } set_country_flag = kii_dispute_TAI }
+			if = { limit = { FROM = { tag = SGU } } set_country_flag = kii_dispute_SGU }
+			if = { limit = { FROM = { tag = KTY } } set_country_flag = kii_dispute_KTY }
+			if = { limit = { FROM = { tag = KMA } } set_country_flag = kii_dispute_KMA }
+			if = { limit = { FROM = { tag = MHM } } set_country_flag = kii_dispute_MHM }
+			if = { limit = { FROM = { tag = KIH } } set_country_flag = kii_dispute_KIH }
+			if = { limit = { FROM = { tag = OWS } } set_country_flag = kii_dispute_OWS }
+			if = { limit = { FROM = { tag = KHK } } set_country_flag = kii_dispute_KHK }
+			if = { limit = { FROM = { tag = GOJ } } set_country_flag = kii_dispute_GOJ }
+			if = { limit = { FROM = { tag = YSN } } set_country_flag = kii_dispute_YSN }
+			if = { limit = { FROM = { tag = OYD } } set_country_flag = kii_dispute_OYD }
+			if = { limit = { FROM = { tag = SMC } } set_country_flag = kii_dispute_SMC }
+			if = { limit = { FROM = { tag = KKM } } set_country_flag = kii_dispute_KKM }
+			if = { limit = { FROM = { tag = KWK } } set_country_flag = kii_dispute_KWK }
+			if = { limit = { FROM = { tag = KRT } } set_country_flag = kii_dispute_KRT }
+			if = { limit = { FROM = { tag = SKY } } set_country_flag = kii_dispute_SKY }
+			if = { limit = { FROM = { tag = TNK } } set_country_flag = kii_dispute_TNK }
+			if = { limit = { FROM = { tag = TTG } } set_country_flag = kii_dispute_TTG }
+			if = { limit = { FROM = { tag = NSG } } set_country_flag = kii_dispute_NSG }
+			if = { limit = { FROM = { tag = HGY } } set_country_flag = kii_dispute_HGY }
+			if = { limit = { FROM = { tag = SHM } } set_country_flag = kii_dispute_SHM }
+			if = { limit = { FROM = { tag = NGM } } set_country_flag = kii_dispute_NGM }
+			if = { limit = { FROM = { tag = MST } } set_country_flag = kii_dispute_MST }
+			if = { limit = { FROM = { tag = UTD } } set_country_flag = kii_dispute_UTD }
+			if = { limit = { FROM = { tag = KKW } } set_country_flag = kii_dispute_KKW }
+			if = { limit = { FROM = { tag = NKA } } set_country_flag = kii_dispute_NKA }
+			if = { limit = { FROM = { tag = MYM } } set_country_flag = kii_dispute_MYM }
+			if = { limit = { FROM = { tag = KGW } } set_country_flag = kii_dispute_KGW }
+			if = { limit = { FROM = { tag = KNG } } set_country_flag = kii_dispute_KNG }
+			if = { limit = { FROM = { tag = HZN } } set_country_flag = kii_dispute_HZN }
+			if = { limit = { FROM = { tag = KIB } } set_country_flag = kii_dispute_KIB }
+			if = { limit = { FROM = { tag = KNY } } set_country_flag = kii_dispute_KNY }
+			if = { limit = { FROM = { tag = SMZ } } set_country_flag = kii_dispute_SMZ }
+			if = { limit = { FROM = { tag = KWB } } set_country_flag = kii_dispute_KWB }
+			if = { limit = { FROM = { tag = NKT } } set_country_flag = kii_dispute_NKT }
+			if = { limit = { FROM = { tag = MIY } } set_country_flag = kii_dispute_MIY }
+			if = { limit = { FROM = { tag = RYJ } } set_country_flag = kii_dispute_RYJ }
+			if = { limit = { FROM = { tag = NNB } } set_country_flag = kii_dispute_NNB }
+			if = { limit = { FROM = { tag = NNK } } set_country_flag = kii_dispute_NNK }
+			if = { limit = { FROM = { tag = NKH } } set_country_flag = kii_dispute_NKH }
+			if = { limit = { FROM = { tag = OTN } } set_country_flag = kii_dispute_OTN }
+			if = { limit = { FROM = { tag = HKW } } set_country_flag = kii_dispute_HKW }
+			if = { limit = { FROM = { tag = KZA } } set_country_flag = kii_dispute_KZA }
+			if = { limit = { FROM = { tag = KMG } } set_country_flag = kii_dispute_KMG }
+			if = { limit = { FROM = { tag = HNG } } set_country_flag = kii_dispute_HNG }
+			if = { limit = { FROM = { tag = KNS } } set_country_flag = kii_dispute_KNS }
+			if = { limit = { FROM = { tag = MYA } } set_country_flag = kii_dispute_MYA }
+			if = { limit = { FROM = { tag = KIW } } set_country_flag = kii_dispute_KIW }
+			if = { limit = { FROM = { tag = UDN } } set_country_flag = kii_dispute_UDN }
+			if = { limit = { FROM = { tag = NSY } } set_country_flag = kii_dispute_NSY }
+			if = { limit = { FROM = { tag = OTY } } set_country_flag = kii_dispute_OTY }
+		}
+		ai_will_do = {
+			base = 2
+			# 第2巡: 対象の3割未満の戦力では示威も行わない
+			modifier = {
+				factor = 0
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.3
+				}
+			}
+		}
+	}
+	kii_close_passage = { # 通行の差し止め: 争点フラグを立てる
+		icon = oppression
+		visible = { FROM = { is_neighbor_of = ROOT } NOT = { has_war_with = FROM } }
+		target_root_trigger = { has_war = no }
+		target_trigger = { FROM = { is_neighbor_of = ROOT } }
+		available = {
+			NOT = { has_war_with = FROM }
+			NOT = { is_in_faction_with = FROM }
+			FROM = { is_neighbor_of = ROOT }
+		}
+		cost = 15
+		days_re_enable = 180
+		complete_effect = {
+			add_stability = 0.01
+			add_opinion_modifier = { target = FROM modifier = medium_decrease }
+			FROM = { add_opinion_modifier = { target = ROOT modifier = medium_decrease } }
+			set_country_flag = { flag = kii_demonstration_recent days = 180 }
+			if = { limit = { FROM = { tag = WAK } } set_country_flag = kii_dispute_WAK }
+			if = { limit = { FROM = { tag = KAN } } set_country_flag = kii_dispute_KAN }
+			if = { limit = { FROM = { tag = HAS } } set_country_flag = kii_dispute_HAS }
+			if = { limit = { FROM = { tag = ARD } } set_country_flag = kii_dispute_ARD }
+			if = { limit = { FROM = { tag = GOB } } set_country_flag = kii_dispute_GOB }
+			if = { limit = { FROM = { tag = KNK } } set_country_flag = kii_dispute_KNK }
+			if = { limit = { FROM = { tag = IWD } } set_country_flag = kii_dispute_IWD }
+			if = { limit = { FROM = { tag = KMN } } set_country_flag = kii_dispute_KMN }
+			if = { limit = { FROM = { tag = KTG } } set_country_flag = kii_dispute_KTG }
+			if = { limit = { FROM = { tag = KDY } } set_country_flag = kii_dispute_KDY }
+			if = { limit = { FROM = { tag = KOY } } set_country_flag = kii_dispute_KOY }
+			if = { limit = { FROM = { tag = YUA } } set_country_flag = kii_dispute_YUA }
+			if = { limit = { FROM = { tag = HRG } } set_country_flag = kii_dispute_HRG }
+			if = { limit = { FROM = { tag = ARK } } set_country_flag = kii_dispute_ARK }
+			if = { limit = { FROM = { tag = YUR } } set_country_flag = kii_dispute_YUR }
+			if = { limit = { FROM = { tag = HDK } } set_country_flag = kii_dispute_HDK }
+			if = { limit = { FROM = { tag = MIH } } set_country_flag = kii_dispute_MIH }
+			if = { limit = { FROM = { tag = HDG } } set_country_flag = kii_dispute_HDG }
+			if = { limit = { FROM = { tag = INM } } set_country_flag = kii_dispute_INM }
+			if = { limit = { FROM = { tag = MNB } } set_country_flag = kii_dispute_MNB }
+			if = { limit = { FROM = { tag = TNB } } set_country_flag = kii_dispute_TNB }
+			if = { limit = { FROM = { tag = KMT } } set_country_flag = kii_dispute_KMT }
+			if = { limit = { FROM = { tag = SRH } } set_country_flag = kii_dispute_SRH }
+			if = { limit = { FROM = { tag = SSM } } set_country_flag = kii_dispute_SSM }
+			if = { limit = { FROM = { tag = KSM } } set_country_flag = kii_dispute_KSM }
+			if = { limit = { FROM = { tag = KZG } } set_country_flag = kii_dispute_KZG }
+			if = { limit = { FROM = { tag = NCK } } set_country_flag = kii_dispute_NCK }
+			if = { limit = { FROM = { tag = TAI } } set_country_flag = kii_dispute_TAI }
+			if = { limit = { FROM = { tag = SGU } } set_country_flag = kii_dispute_SGU }
+			if = { limit = { FROM = { tag = KTY } } set_country_flag = kii_dispute_KTY }
+			if = { limit = { FROM = { tag = KMA } } set_country_flag = kii_dispute_KMA }
+			if = { limit = { FROM = { tag = MHM } } set_country_flag = kii_dispute_MHM }
+			if = { limit = { FROM = { tag = KIH } } set_country_flag = kii_dispute_KIH }
+			if = { limit = { FROM = { tag = OWS } } set_country_flag = kii_dispute_OWS }
+			if = { limit = { FROM = { tag = KHK } } set_country_flag = kii_dispute_KHK }
+			if = { limit = { FROM = { tag = GOJ } } set_country_flag = kii_dispute_GOJ }
+			if = { limit = { FROM = { tag = YSN } } set_country_flag = kii_dispute_YSN }
+			if = { limit = { FROM = { tag = OYD } } set_country_flag = kii_dispute_OYD }
+			if = { limit = { FROM = { tag = SMC } } set_country_flag = kii_dispute_SMC }
+			if = { limit = { FROM = { tag = KKM } } set_country_flag = kii_dispute_KKM }
+			if = { limit = { FROM = { tag = KWK } } set_country_flag = kii_dispute_KWK }
+			if = { limit = { FROM = { tag = KRT } } set_country_flag = kii_dispute_KRT }
+			if = { limit = { FROM = { tag = SKY } } set_country_flag = kii_dispute_SKY }
+			if = { limit = { FROM = { tag = TNK } } set_country_flag = kii_dispute_TNK }
+			if = { limit = { FROM = { tag = TTG } } set_country_flag = kii_dispute_TTG }
+			if = { limit = { FROM = { tag = NSG } } set_country_flag = kii_dispute_NSG }
+			if = { limit = { FROM = { tag = HGY } } set_country_flag = kii_dispute_HGY }
+			if = { limit = { FROM = { tag = SHM } } set_country_flag = kii_dispute_SHM }
+			if = { limit = { FROM = { tag = NGM } } set_country_flag = kii_dispute_NGM }
+			if = { limit = { FROM = { tag = MST } } set_country_flag = kii_dispute_MST }
+			if = { limit = { FROM = { tag = UTD } } set_country_flag = kii_dispute_UTD }
+			if = { limit = { FROM = { tag = KKW } } set_country_flag = kii_dispute_KKW }
+			if = { limit = { FROM = { tag = NKA } } set_country_flag = kii_dispute_NKA }
+			if = { limit = { FROM = { tag = MYM } } set_country_flag = kii_dispute_MYM }
+			if = { limit = { FROM = { tag = KGW } } set_country_flag = kii_dispute_KGW }
+			if = { limit = { FROM = { tag = KNG } } set_country_flag = kii_dispute_KNG }
+			if = { limit = { FROM = { tag = HZN } } set_country_flag = kii_dispute_HZN }
+			if = { limit = { FROM = { tag = KIB } } set_country_flag = kii_dispute_KIB }
+			if = { limit = { FROM = { tag = KNY } } set_country_flag = kii_dispute_KNY }
+			if = { limit = { FROM = { tag = SMZ } } set_country_flag = kii_dispute_SMZ }
+			if = { limit = { FROM = { tag = KWB } } set_country_flag = kii_dispute_KWB }
+			if = { limit = { FROM = { tag = NKT } } set_country_flag = kii_dispute_NKT }
+			if = { limit = { FROM = { tag = MIY } } set_country_flag = kii_dispute_MIY }
+			if = { limit = { FROM = { tag = RYJ } } set_country_flag = kii_dispute_RYJ }
+			if = { limit = { FROM = { tag = NNB } } set_country_flag = kii_dispute_NNB }
+			if = { limit = { FROM = { tag = NNK } } set_country_flag = kii_dispute_NNK }
+			if = { limit = { FROM = { tag = NKH } } set_country_flag = kii_dispute_NKH }
+			if = { limit = { FROM = { tag = OTN } } set_country_flag = kii_dispute_OTN }
+			if = { limit = { FROM = { tag = HKW } } set_country_flag = kii_dispute_HKW }
+			if = { limit = { FROM = { tag = KZA } } set_country_flag = kii_dispute_KZA }
+			if = { limit = { FROM = { tag = KMG } } set_country_flag = kii_dispute_KMG }
+			if = { limit = { FROM = { tag = HNG } } set_country_flag = kii_dispute_HNG }
+			if = { limit = { FROM = { tag = KNS } } set_country_flag = kii_dispute_KNS }
+			if = { limit = { FROM = { tag = MYA } } set_country_flag = kii_dispute_MYA }
+			if = { limit = { FROM = { tag = KIW } } set_country_flag = kii_dispute_KIW }
+			if = { limit = { FROM = { tag = UDN } } set_country_flag = kii_dispute_UDN }
+			if = { limit = { FROM = { tag = NSY } } set_country_flag = kii_dispute_NSY }
+			if = { limit = { FROM = { tag = OTY } } set_country_flag = kii_dispute_OTY }
+		}
+		ai_will_do = { base = 2 }
+	}
+	kii_trade_offer = { # 物資の融通を持ちかける (相手イベントで受諾判定)
+		icon = generic_political_discourse
+		visible = { FROM = { is_neighbor_of = ROOT } NOT = { has_war_with = FROM } }
+		target_root_trigger = { has_war = no }
+		target_trigger = { FROM = { is_neighbor_of = ROOT } }
+		available = { NOT = { has_war_with = FROM } FROM = { is_neighbor_of = ROOT } }
+		cost = 15
+		days_re_enable = 90
+		complete_effect = { FROM = { country_event = { id = kii_generic.15 days = 3 } } }
+		ai_will_do = { base = 1 }
+	}
+	kii_envoy = { # 使節の派遣
+		icon = generic_political_discourse
+		visible = { NOT = { has_war_with = FROM } }
+		target_root_trigger = { has_war = no }
+		target_trigger = { FROM = { exists = yes NOT = { tag = ROOT } } }
+		available = { NOT = { has_war_with = FROM } }
+		cost = 15
+		days_re_enable = 180
+		complete_effect = {
+			add_opinion_modifier = { target = FROM modifier = small_increase }
+			FROM = { add_opinion_modifier = { target = ROOT modifier = small_increase } }
+		}
+		ai_will_do = { base = 1 }
+	}
+	kii_investigate_returned = { # 復活者の調査
+		icon = generic_operation
+		visible = { always = yes }
+		available = { always = yes }
+		cost = 25
+		fire_only_once = yes
+		complete_effect = { add_stability = 0.02 set_country_flag = kii_returned_investigated }
+		ai_will_do = { base = 2 }
+	}
+	kii_returned_policy = { # 復活者の登用方針 (迎える/距離を置く の切替)
+		icon = generic_nationalism
+		visible = { has_country_flag = kii_returned_investigated }
+		available = { has_country_flag = kii_returned_investigated }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = kii_returned_welcome }
+				clr_country_flag = kii_returned_welcome
+			}
+			else = {
+				set_country_flag = kii_returned_welcome
+				add_stability = 0.01
+			}
+		}
+		ai_will_do = { base = 1 }
+	}
+	kii_rumor_control = { # 噂の火消し
+		icon = oppression
+		visible = { always = yes }
+		available = { always = yes }
+		cost = 15
+		days_re_enable = 180
+		complete_effect = { add_stability = 0.02 add_war_support = -0.01 }
+		ai_will_do = { base = 1 }
+	}
+	kii_occupation_admin = { # 占領地行政の整備
+		icon = generic_construction
+		visible = { any_controlled_state = { NOT = { is_core_of = ROOT } } }
+		available = { any_controlled_state = { NOT = { is_core_of = ROOT } } }
+		cost = 50
+		days_re_enable = 180
+		complete_effect = {
+			add_stability = -0.02
+			add_war_support = 0.03
+			every_controlled_state = {
+				limit = { NOT = { is_core_of = ROOT } }
+				add_compliance = 5
+				add_resistance = -5
+			}
+		}
+		ai_will_do = { base = 2 }
+	}
+	kii_integration_demand = { # 統合への参加要求 (従属国が対象、相手イベントで受諾判定)
+		icon = generic_nationalism
+		visible = { FROM = { is_subject_of = ROOT } }
+		target_root_trigger = { is_subject = no }
+		target_trigger = { FROM = { is_subject_of = ROOT } }
+		available = { FROM = { is_subject_of = ROOT NOT = { has_country_flag = kii_integration_refused } } }
+		cost = 50
+		days_re_enable = 365
+		complete_effect = { FROM = { country_event = { id = kii_generic.16 days = 3 } } }
+		ai_will_do = { base = 3 }
+	}
+	kii_declare_domain = { # 版図の宣言: 次段の形成範囲へ請求権 (段ごと1回)
+		icon = generic_nationalism
+		visible = { OR = { has_country_flag = kii_formed_tier1_flag has_country_flag = kii_formed_tier2_flag } }
+		available = {
+			OR = {
+				AND = { has_country_flag = kii_formed_tier1_flag NOT = { has_country_flag = kii_domain_declared_tier1 } }
+				AND = { has_country_flag = kii_formed_tier2_flag NOT = { has_country_flag = kii_domain_declared_tier2 } }
+			}
+		}
+		cost = 25
+		days_re_enable = 30
+		complete_effect = {
+			custom_effect_tooltip = kii_declare_domain_claims_tt
+			hidden_effect = {
+				if = {
+					limit = { has_country_flag = kii_formed_tier2_flag NOT = { has_country_flag = kii_domain_declared_tier2 } }
+					set_country_flag = kii_domain_declared_tier2
+					1 = { add_claim_by = ROOT }
+					2 = { add_claim_by = ROOT }
+					3 = { add_claim_by = ROOT }
+					4 = { add_claim_by = ROOT }
+					5 = { add_claim_by = ROOT }
+					6 = { add_claim_by = ROOT }
+					7 = { add_claim_by = ROOT }
+					8 = { add_claim_by = ROOT }
+					9 = { add_claim_by = ROOT }
+					10 = { add_claim_by = ROOT }
+					11 = { add_claim_by = ROOT }
+					12 = { add_claim_by = ROOT }
+					13 = { add_claim_by = ROOT }
+					14 = { add_claim_by = ROOT }
+					15 = { add_claim_by = ROOT }
+					16 = { add_claim_by = ROOT }
+					17 = { add_claim_by = ROOT }
+					18 = { add_claim_by = ROOT }
+					19 = { add_claim_by = ROOT }
+					20 = { add_claim_by = ROOT }
+					21 = { add_claim_by = ROOT }
+					22 = { add_claim_by = ROOT }
+					23 = { add_claim_by = ROOT }
+					24 = { add_claim_by = ROOT }
+					25 = { add_claim_by = ROOT }
+					26 = { add_claim_by = ROOT }
+					27 = { add_claim_by = ROOT }
+					28 = { add_claim_by = ROOT }
+					29 = { add_claim_by = ROOT }
+					30 = { add_claim_by = ROOT }
+					31 = { add_claim_by = ROOT }
+					32 = { add_claim_by = ROOT }
+					33 = { add_claim_by = ROOT }
+					34 = { add_claim_by = ROOT }
+					35 = { add_claim_by = ROOT }
+					36 = { add_claim_by = ROOT }
+					37 = { add_claim_by = ROOT }
+					38 = { add_claim_by = ROOT }
+					39 = { add_claim_by = ROOT }
+					40 = { add_claim_by = ROOT }
+					41 = { add_claim_by = ROOT }
+					42 = { add_claim_by = ROOT }
+					43 = { add_claim_by = ROOT }
+					44 = { add_claim_by = ROOT }
+					45 = { add_claim_by = ROOT }
+					46 = { add_claim_by = ROOT }
+					47 = { add_claim_by = ROOT }
+					48 = { add_claim_by = ROOT }
+					49 = { add_claim_by = ROOT }
+					50 = { add_claim_by = ROOT }
+					51 = { add_claim_by = ROOT }
+					52 = { add_claim_by = ROOT }
+					53 = { add_claim_by = ROOT }
+					54 = { add_claim_by = ROOT }
+					55 = { add_claim_by = ROOT }
+					56 = { add_claim_by = ROOT }
+					57 = { add_claim_by = ROOT }
+					58 = { add_claim_by = ROOT }
+					59 = { add_claim_by = ROOT }
+					60 = { add_claim_by = ROOT }
+					61 = { add_claim_by = ROOT }
+					62 = { add_claim_by = ROOT }
+					63 = { add_claim_by = ROOT }
+					64 = { add_claim_by = ROOT }
+					65 = { add_claim_by = ROOT }
+					66 = { add_claim_by = ROOT }
+					67 = { add_claim_by = ROOT }
+					68 = { add_claim_by = ROOT }
+					69 = { add_claim_by = ROOT }
+					70 = { add_claim_by = ROOT }
+					71 = { add_claim_by = ROOT }
+					72 = { add_claim_by = ROOT }
+					73 = { add_claim_by = ROOT }
+					74 = { add_claim_by = ROOT }
+					75 = { add_claim_by = ROOT }
+					76 = { add_claim_by = ROOT }
+					77 = { add_claim_by = ROOT }
+					78 = { add_claim_by = ROOT }
+					79 = { add_claim_by = ROOT }
+					80 = { add_claim_by = ROOT }
+					81 = { add_claim_by = ROOT }
+					82 = { add_claim_by = ROOT }
+					83 = { add_claim_by = ROOT }
+					84 = { add_claim_by = ROOT }
+					85 = { add_claim_by = ROOT }
+					86 = { add_claim_by = ROOT }
+					87 = { add_claim_by = ROOT }
+					88 = { add_claim_by = ROOT }
+					89 = { add_claim_by = ROOT }
+					90 = { add_claim_by = ROOT }
+					91 = { add_claim_by = ROOT }
+					92 = { add_claim_by = ROOT }
+					93 = { add_claim_by = ROOT }
+					94 = { add_claim_by = ROOT }
+					95 = { add_claim_by = ROOT }
+					96 = { add_claim_by = ROOT }
+					97 = { add_claim_by = ROOT }
+					98 = { add_claim_by = ROOT }
+					99 = { add_claim_by = ROOT }
+					100 = { add_claim_by = ROOT }
+					101 = { add_claim_by = ROOT }
+					102 = { add_claim_by = ROOT }
+					103 = { add_claim_by = ROOT }
+					104 = { add_claim_by = ROOT }
+					105 = { add_claim_by = ROOT }
+					106 = { add_claim_by = ROOT }
+					107 = { add_claim_by = ROOT }
+					108 = { add_claim_by = ROOT }
+					109 = { add_claim_by = ROOT }
+					110 = { add_claim_by = ROOT }
+					111 = { add_claim_by = ROOT }
+					112 = { add_claim_by = ROOT }
+					113 = { add_claim_by = ROOT }
+					114 = { add_claim_by = ROOT }
+					115 = { add_claim_by = ROOT }
+					116 = { add_claim_by = ROOT }
+					117 = { add_claim_by = ROOT }
+					118 = { add_claim_by = ROOT }
+					119 = { add_claim_by = ROOT }
+					120 = { add_claim_by = ROOT }
+					121 = { add_claim_by = ROOT }
+					122 = { add_claim_by = ROOT }
+					123 = { add_claim_by = ROOT }
+					124 = { add_claim_by = ROOT }
+					125 = { add_claim_by = ROOT }
+					126 = { add_claim_by = ROOT }
+					127 = { add_claim_by = ROOT }
+					128 = { add_claim_by = ROOT }
+					129 = { add_claim_by = ROOT }
+					130 = { add_claim_by = ROOT }
+					131 = { add_claim_by = ROOT }
+					132 = { add_claim_by = ROOT }
+					133 = { add_claim_by = ROOT }
+					134 = { add_claim_by = ROOT }
+					135 = { add_claim_by = ROOT }
+					136 = { add_claim_by = ROOT }
+					137 = { add_claim_by = ROOT }
+					138 = { add_claim_by = ROOT }
+					139 = { add_claim_by = ROOT }
+					140 = { add_claim_by = ROOT }
+					141 = { add_claim_by = ROOT }
+					142 = { add_claim_by = ROOT }
+					143 = { add_claim_by = ROOT }
+					144 = { add_claim_by = ROOT }
+					145 = { add_claim_by = ROOT }
+					146 = { add_claim_by = ROOT }
+					147 = { add_claim_by = ROOT }
+					148 = { add_claim_by = ROOT }
+					149 = { add_claim_by = ROOT }
+					150 = { add_claim_by = ROOT }
+					151 = { add_claim_by = ROOT }
+					152 = { add_claim_by = ROOT }
+					153 = { add_claim_by = ROOT }
+					154 = { add_claim_by = ROOT }
+					155 = { add_claim_by = ROOT }
+					156 = { add_claim_by = ROOT }
+					157 = { add_claim_by = ROOT }
+					158 = { add_claim_by = ROOT }
+					159 = { add_claim_by = ROOT }
+					160 = { add_claim_by = ROOT }
+					161 = { add_claim_by = ROOT }
+					162 = { add_claim_by = ROOT }
+					163 = { add_claim_by = ROOT }
+					164 = { add_claim_by = ROOT }
+					165 = { add_claim_by = ROOT }
+					166 = { add_claim_by = ROOT }
+					167 = { add_claim_by = ROOT }
+					168 = { add_claim_by = ROOT }
+					169 = { add_claim_by = ROOT }
+					170 = { add_claim_by = ROOT }
+					171 = { add_claim_by = ROOT }
+					172 = { add_claim_by = ROOT }
+					173 = { add_claim_by = ROOT }
+					174 = { add_claim_by = ROOT }
+					175 = { add_claim_by = ROOT }
+					176 = { add_claim_by = ROOT }
+					177 = { add_claim_by = ROOT }
+					178 = { add_claim_by = ROOT }
+					179 = { add_claim_by = ROOT }
+					180 = { add_claim_by = ROOT }
+					181 = { add_claim_by = ROOT }
+					182 = { add_claim_by = ROOT }
+					183 = { add_claim_by = ROOT }
+					184 = { add_claim_by = ROOT }
+					185 = { add_claim_by = ROOT }
+					186 = { add_claim_by = ROOT }
+					187 = { add_claim_by = ROOT }
+					188 = { add_claim_by = ROOT }
+					189 = { add_claim_by = ROOT }
+					190 = { add_claim_by = ROOT }
+					191 = { add_claim_by = ROOT }
+					192 = { add_claim_by = ROOT }
+					193 = { add_claim_by = ROOT }
+					194 = { add_claim_by = ROOT }
+					195 = { add_claim_by = ROOT }
+					196 = { add_claim_by = ROOT }
+					197 = { add_claim_by = ROOT }
+					198 = { add_claim_by = ROOT }
+					199 = { add_claim_by = ROOT }
+					200 = { add_claim_by = ROOT }
+					201 = { add_claim_by = ROOT }
+					202 = { add_claim_by = ROOT }
+					203 = { add_claim_by = ROOT }
+					204 = { add_claim_by = ROOT }
+					205 = { add_claim_by = ROOT }
+					206 = { add_claim_by = ROOT }
+					207 = { add_claim_by = ROOT }
+					208 = { add_claim_by = ROOT }
+					209 = { add_claim_by = ROOT }
+					210 = { add_claim_by = ROOT }
+					211 = { add_claim_by = ROOT }
+					212 = { add_claim_by = ROOT }
+					213 = { add_claim_by = ROOT }
+					214 = { add_claim_by = ROOT }
+					215 = { add_claim_by = ROOT }
+					216 = { add_claim_by = ROOT }
+					217 = { add_claim_by = ROOT }
+					218 = { add_claim_by = ROOT }
+					219 = { add_claim_by = ROOT }
+					220 = { add_claim_by = ROOT }
+					221 = { add_claim_by = ROOT }
+					222 = { add_claim_by = ROOT }
+					223 = { add_claim_by = ROOT }
+					224 = { add_claim_by = ROOT }
+					225 = { add_claim_by = ROOT }
+					226 = { add_claim_by = ROOT }
+					227 = { add_claim_by = ROOT }
+					228 = { add_claim_by = ROOT }
+					229 = { add_claim_by = ROOT }
+					230 = { add_claim_by = ROOT }
+					231 = { add_claim_by = ROOT }
+					232 = { add_claim_by = ROOT }
+					233 = { add_claim_by = ROOT }
+					234 = { add_claim_by = ROOT }
+					235 = { add_claim_by = ROOT }
+					236 = { add_claim_by = ROOT }
+					237 = { add_claim_by = ROOT }
+					238 = { add_claim_by = ROOT }
+					239 = { add_claim_by = ROOT }
+					240 = { add_claim_by = ROOT }
+					241 = { add_claim_by = ROOT }
+					242 = { add_claim_by = ROOT }
+					243 = { add_claim_by = ROOT }
+					244 = { add_claim_by = ROOT }
+					245 = { add_claim_by = ROOT }
+					246 = { add_claim_by = ROOT }
+					247 = { add_claim_by = ROOT }
+					248 = { add_claim_by = ROOT }
+					249 = { add_claim_by = ROOT }
+					250 = { add_claim_by = ROOT }
+					251 = { add_claim_by = ROOT }
+					252 = { add_claim_by = ROOT }
+					253 = { add_claim_by = ROOT }
+					254 = { add_claim_by = ROOT }
+					255 = { add_claim_by = ROOT }
+					256 = { add_claim_by = ROOT }
+					257 = { add_claim_by = ROOT }
+					258 = { add_claim_by = ROOT }
+					259 = { add_claim_by = ROOT }
+					260 = { add_claim_by = ROOT }
+					261 = { add_claim_by = ROOT }
+					262 = { add_claim_by = ROOT }
+					263 = { add_claim_by = ROOT }
+					264 = { add_claim_by = ROOT }
+					265 = { add_claim_by = ROOT }
+					266 = { add_claim_by = ROOT }
+					267 = { add_claim_by = ROOT }
+					268 = { add_claim_by = ROOT }
+					269 = { add_claim_by = ROOT }
+					270 = { add_claim_by = ROOT }
+					271 = { add_claim_by = ROOT }
+					272 = { add_claim_by = ROOT }
+					273 = { add_claim_by = ROOT }
+					274 = { add_claim_by = ROOT }
+					275 = { add_claim_by = ROOT }
+					276 = { add_claim_by = ROOT }
+					277 = { add_claim_by = ROOT }
+					278 = { add_claim_by = ROOT }
+					279 = { add_claim_by = ROOT }
+					280 = { add_claim_by = ROOT }
+					281 = { add_claim_by = ROOT }
+					282 = { add_claim_by = ROOT }
+					283 = { add_claim_by = ROOT }
+					284 = { add_claim_by = ROOT }
+					285 = { add_claim_by = ROOT }
+					286 = { add_claim_by = ROOT }
+					287 = { add_claim_by = ROOT }
+					288 = { add_claim_by = ROOT }
+					289 = { add_claim_by = ROOT }
+					290 = { add_claim_by = ROOT }
+					291 = { add_claim_by = ROOT }
+					292 = { add_claim_by = ROOT }
+					293 = { add_claim_by = ROOT }
+					294 = { add_claim_by = ROOT }
+					295 = { add_claim_by = ROOT }
+					296 = { add_claim_by = ROOT }
+					297 = { add_claim_by = ROOT }
+					298 = { add_claim_by = ROOT }
+					299 = { add_claim_by = ROOT }
+					300 = { add_claim_by = ROOT }
+					301 = { add_claim_by = ROOT }
+					302 = { add_claim_by = ROOT }
+					303 = { add_claim_by = ROOT }
+					304 = { add_claim_by = ROOT }
+					305 = { add_claim_by = ROOT }
+					306 = { add_claim_by = ROOT }
+					307 = { add_claim_by = ROOT }
+					308 = { add_claim_by = ROOT }
+					309 = { add_claim_by = ROOT }
+					310 = { add_claim_by = ROOT }
+					311 = { add_claim_by = ROOT }
+					312 = { add_claim_by = ROOT }
+					313 = { add_claim_by = ROOT }
+					314 = { add_claim_by = ROOT }
+					315 = { add_claim_by = ROOT }
+					316 = { add_claim_by = ROOT }
+					317 = { add_claim_by = ROOT }
+					318 = { add_claim_by = ROOT }
+					319 = { add_claim_by = ROOT }
+					320 = { add_claim_by = ROOT }
+					321 = { add_claim_by = ROOT }
+					322 = { add_claim_by = ROOT }
+					323 = { add_claim_by = ROOT }
+					324 = { add_claim_by = ROOT }
+					325 = { add_claim_by = ROOT }
+					326 = { add_claim_by = ROOT }
+					327 = { add_claim_by = ROOT }
+					328 = { add_claim_by = ROOT }
+					329 = { add_claim_by = ROOT }
+					330 = { add_claim_by = ROOT }
+					331 = { add_claim_by = ROOT }
+					332 = { add_claim_by = ROOT }
+					333 = { add_claim_by = ROOT }
+					334 = { add_claim_by = ROOT }
+					335 = { add_claim_by = ROOT }
+					336 = { add_claim_by = ROOT }
+					337 = { add_claim_by = ROOT }
+					338 = { add_claim_by = ROOT }
+					339 = { add_claim_by = ROOT }
+					340 = { add_claim_by = ROOT }
+					341 = { add_claim_by = ROOT }
+					342 = { add_claim_by = ROOT }
+					343 = { add_claim_by = ROOT }
+					344 = { add_claim_by = ROOT }
+					345 = { add_claim_by = ROOT }
+					346 = { add_claim_by = ROOT }
+					347 = { add_claim_by = ROOT }
+					348 = { add_claim_by = ROOT }
+					349 = { add_claim_by = ROOT }
+					350 = { add_claim_by = ROOT }
+					352 = { add_claim_by = ROOT }
+					353 = { add_claim_by = ROOT }
+					354 = { add_claim_by = ROOT }
+					355 = { add_claim_by = ROOT }
+					356 = { add_claim_by = ROOT }
+					357 = { add_claim_by = ROOT }
+					363 = { add_claim_by = ROOT }
+					364 = { add_claim_by = ROOT }
+					365 = { add_claim_by = ROOT }
+					366 = { add_claim_by = ROOT }
+					367 = { add_claim_by = ROOT }
+					368 = { add_claim_by = ROOT }
+					369 = { add_claim_by = ROOT }
+					370 = { add_claim_by = ROOT }
+					371 = { add_claim_by = ROOT }
+					372 = { add_claim_by = ROOT }
+					373 = { add_claim_by = ROOT }
+					374 = { add_claim_by = ROOT }
+					375 = { add_claim_by = ROOT }
+					376 = { add_claim_by = ROOT }
+					377 = { add_claim_by = ROOT }
+					378 = { add_claim_by = ROOT }
+					379 = { add_claim_by = ROOT }
+					380 = { add_claim_by = ROOT }
+					381 = { add_claim_by = ROOT }
+					382 = { add_claim_by = ROOT }
+					383 = { add_claim_by = ROOT }
+					384 = { add_claim_by = ROOT }
+				}
+				else = {
+					set_country_flag = kii_domain_declared_tier1
+					if = { limit = { has_country_flag = kii_form_kai_saga_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_naga_saga_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_ito_saga_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_arida_saga_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_hidaka_saga_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_nishimuro_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_higashimuro_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						268 = { add_claim_by = ROOT }
+						269 = { add_claim_by = ROOT }
+						270 = { add_claim_by = ROOT }
+						271 = { add_claim_by = ROOT }
+						272 = { add_claim_by = ROOT }
+						289 = { add_claim_by = ROOT }
+						290 = { add_claim_by = ROOT }
+						291 = { add_claim_by = ROOT }
+						292 = { add_claim_by = ROOT }
+						293 = { add_claim_by = ROOT }
+						294 = { add_claim_by = ROOT }
+						302 = { add_claim_by = ROOT }
+						303 = { add_claim_by = ROOT }
+						304 = { add_claim_by = ROOT }
+						305 = { add_claim_by = ROOT }
+						306 = { add_claim_by = ROOT }
+						307 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						363 = { add_claim_by = ROOT }
+						364 = { add_claim_by = ROOT }
+						365 = { add_claim_by = ROOT }
+						366 = { add_claim_by = ROOT }
+						367 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						378 = { add_claim_by = ROOT }
+						379 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+						384 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_kitamuro_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_minamimuro_done }
+						1 = { add_claim_by = ROOT }
+						2 = { add_claim_by = ROOT }
+						3 = { add_claim_by = ROOT }
+						4 = { add_claim_by = ROOT }
+						5 = { add_claim_by = ROOT }
+						6 = { add_claim_by = ROOT }
+						7 = { add_claim_by = ROOT }
+						8 = { add_claim_by = ROOT }
+						9 = { add_claim_by = ROOT }
+						10 = { add_claim_by = ROOT }
+						11 = { add_claim_by = ROOT }
+						12 = { add_claim_by = ROOT }
+						13 = { add_claim_by = ROOT }
+						14 = { add_claim_by = ROOT }
+						15 = { add_claim_by = ROOT }
+						16 = { add_claim_by = ROOT }
+						17 = { add_claim_by = ROOT }
+						18 = { add_claim_by = ROOT }
+						19 = { add_claim_by = ROOT }
+						20 = { add_claim_by = ROOT }
+						21 = { add_claim_by = ROOT }
+						22 = { add_claim_by = ROOT }
+						23 = { add_claim_by = ROOT }
+						24 = { add_claim_by = ROOT }
+						25 = { add_claim_by = ROOT }
+						26 = { add_claim_by = ROOT }
+						27 = { add_claim_by = ROOT }
+						28 = { add_claim_by = ROOT }
+						29 = { add_claim_by = ROOT }
+						30 = { add_claim_by = ROOT }
+						31 = { add_claim_by = ROOT }
+						32 = { add_claim_by = ROOT }
+						33 = { add_claim_by = ROOT }
+						34 = { add_claim_by = ROOT }
+						35 = { add_claim_by = ROOT }
+						36 = { add_claim_by = ROOT }
+						37 = { add_claim_by = ROOT }
+						38 = { add_claim_by = ROOT }
+						39 = { add_claim_by = ROOT }
+						40 = { add_claim_by = ROOT }
+						41 = { add_claim_by = ROOT }
+						42 = { add_claim_by = ROOT }
+						43 = { add_claim_by = ROOT }
+						44 = { add_claim_by = ROOT }
+						45 = { add_claim_by = ROOT }
+						46 = { add_claim_by = ROOT }
+						47 = { add_claim_by = ROOT }
+						48 = { add_claim_by = ROOT }
+						49 = { add_claim_by = ROOT }
+						50 = { add_claim_by = ROOT }
+						51 = { add_claim_by = ROOT }
+						52 = { add_claim_by = ROOT }
+						53 = { add_claim_by = ROOT }
+						54 = { add_claim_by = ROOT }
+						55 = { add_claim_by = ROOT }
+						56 = { add_claim_by = ROOT }
+						57 = { add_claim_by = ROOT }
+						58 = { add_claim_by = ROOT }
+						59 = { add_claim_by = ROOT }
+						60 = { add_claim_by = ROOT }
+						61 = { add_claim_by = ROOT }
+						62 = { add_claim_by = ROOT }
+						63 = { add_claim_by = ROOT }
+						64 = { add_claim_by = ROOT }
+						65 = { add_claim_by = ROOT }
+						66 = { add_claim_by = ROOT }
+						67 = { add_claim_by = ROOT }
+						68 = { add_claim_by = ROOT }
+						69 = { add_claim_by = ROOT }
+						70 = { add_claim_by = ROOT }
+						71 = { add_claim_by = ROOT }
+						72 = { add_claim_by = ROOT }
+						73 = { add_claim_by = ROOT }
+						74 = { add_claim_by = ROOT }
+						75 = { add_claim_by = ROOT }
+						76 = { add_claim_by = ROOT }
+						77 = { add_claim_by = ROOT }
+						78 = { add_claim_by = ROOT }
+						79 = { add_claim_by = ROOT }
+						80 = { add_claim_by = ROOT }
+						81 = { add_claim_by = ROOT }
+						82 = { add_claim_by = ROOT }
+						83 = { add_claim_by = ROOT }
+						84 = { add_claim_by = ROOT }
+						85 = { add_claim_by = ROOT }
+						86 = { add_claim_by = ROOT }
+						87 = { add_claim_by = ROOT }
+						88 = { add_claim_by = ROOT }
+						89 = { add_claim_by = ROOT }
+						90 = { add_claim_by = ROOT }
+						91 = { add_claim_by = ROOT }
+						92 = { add_claim_by = ROOT }
+						93 = { add_claim_by = ROOT }
+						94 = { add_claim_by = ROOT }
+						95 = { add_claim_by = ROOT }
+						96 = { add_claim_by = ROOT }
+						97 = { add_claim_by = ROOT }
+						98 = { add_claim_by = ROOT }
+						99 = { add_claim_by = ROOT }
+						100 = { add_claim_by = ROOT }
+						101 = { add_claim_by = ROOT }
+						102 = { add_claim_by = ROOT }
+						103 = { add_claim_by = ROOT }
+						104 = { add_claim_by = ROOT }
+						105 = { add_claim_by = ROOT }
+						106 = { add_claim_by = ROOT }
+						107 = { add_claim_by = ROOT }
+						108 = { add_claim_by = ROOT }
+						109 = { add_claim_by = ROOT }
+						110 = { add_claim_by = ROOT }
+						111 = { add_claim_by = ROOT }
+						112 = { add_claim_by = ROOT }
+						113 = { add_claim_by = ROOT }
+						114 = { add_claim_by = ROOT }
+						115 = { add_claim_by = ROOT }
+						116 = { add_claim_by = ROOT }
+						117 = { add_claim_by = ROOT }
+						118 = { add_claim_by = ROOT }
+						119 = { add_claim_by = ROOT }
+						120 = { add_claim_by = ROOT }
+						121 = { add_claim_by = ROOT }
+						122 = { add_claim_by = ROOT }
+						123 = { add_claim_by = ROOT }
+						124 = { add_claim_by = ROOT }
+						125 = { add_claim_by = ROOT }
+						126 = { add_claim_by = ROOT }
+						127 = { add_claim_by = ROOT }
+						128 = { add_claim_by = ROOT }
+						129 = { add_claim_by = ROOT }
+						130 = { add_claim_by = ROOT }
+						131 = { add_claim_by = ROOT }
+						132 = { add_claim_by = ROOT }
+						133 = { add_claim_by = ROOT }
+						134 = { add_claim_by = ROOT }
+						135 = { add_claim_by = ROOT }
+						136 = { add_claim_by = ROOT }
+						137 = { add_claim_by = ROOT }
+						138 = { add_claim_by = ROOT }
+						139 = { add_claim_by = ROOT }
+						140 = { add_claim_by = ROOT }
+						141 = { add_claim_by = ROOT }
+						142 = { add_claim_by = ROOT }
+						143 = { add_claim_by = ROOT }
+						144 = { add_claim_by = ROOT }
+						145 = { add_claim_by = ROOT }
+						146 = { add_claim_by = ROOT }
+						147 = { add_claim_by = ROOT }
+						148 = { add_claim_by = ROOT }
+						149 = { add_claim_by = ROOT }
+						150 = { add_claim_by = ROOT }
+						151 = { add_claim_by = ROOT }
+						152 = { add_claim_by = ROOT }
+						153 = { add_claim_by = ROOT }
+						154 = { add_claim_by = ROOT }
+						155 = { add_claim_by = ROOT }
+						156 = { add_claim_by = ROOT }
+						157 = { add_claim_by = ROOT }
+						158 = { add_claim_by = ROOT }
+						159 = { add_claim_by = ROOT }
+						160 = { add_claim_by = ROOT }
+						161 = { add_claim_by = ROOT }
+						162 = { add_claim_by = ROOT }
+						163 = { add_claim_by = ROOT }
+						164 = { add_claim_by = ROOT }
+						165 = { add_claim_by = ROOT }
+						166 = { add_claim_by = ROOT }
+						167 = { add_claim_by = ROOT }
+						168 = { add_claim_by = ROOT }
+						169 = { add_claim_by = ROOT }
+						170 = { add_claim_by = ROOT }
+						171 = { add_claim_by = ROOT }
+						172 = { add_claim_by = ROOT }
+						173 = { add_claim_by = ROOT }
+						174 = { add_claim_by = ROOT }
+						175 = { add_claim_by = ROOT }
+						176 = { add_claim_by = ROOT }
+						177 = { add_claim_by = ROOT }
+						178 = { add_claim_by = ROOT }
+						179 = { add_claim_by = ROOT }
+						180 = { add_claim_by = ROOT }
+						181 = { add_claim_by = ROOT }
+						182 = { add_claim_by = ROOT }
+						183 = { add_claim_by = ROOT }
+						184 = { add_claim_by = ROOT }
+						185 = { add_claim_by = ROOT }
+						186 = { add_claim_by = ROOT }
+						187 = { add_claim_by = ROOT }
+						188 = { add_claim_by = ROOT }
+						189 = { add_claim_by = ROOT }
+						190 = { add_claim_by = ROOT }
+						191 = { add_claim_by = ROOT }
+						192 = { add_claim_by = ROOT }
+						193 = { add_claim_by = ROOT }
+						194 = { add_claim_by = ROOT }
+						195 = { add_claim_by = ROOT }
+						196 = { add_claim_by = ROOT }
+						197 = { add_claim_by = ROOT }
+						198 = { add_claim_by = ROOT }
+						199 = { add_claim_by = ROOT }
+						200 = { add_claim_by = ROOT }
+						201 = { add_claim_by = ROOT }
+						202 = { add_claim_by = ROOT }
+						203 = { add_claim_by = ROOT }
+						204 = { add_claim_by = ROOT }
+						205 = { add_claim_by = ROOT }
+						206 = { add_claim_by = ROOT }
+						207 = { add_claim_by = ROOT }
+						208 = { add_claim_by = ROOT }
+						209 = { add_claim_by = ROOT }
+						210 = { add_claim_by = ROOT }
+						211 = { add_claim_by = ROOT }
+						212 = { add_claim_by = ROOT }
+						213 = { add_claim_by = ROOT }
+						214 = { add_claim_by = ROOT }
+						215 = { add_claim_by = ROOT }
+						216 = { add_claim_by = ROOT }
+						217 = { add_claim_by = ROOT }
+						218 = { add_claim_by = ROOT }
+						219 = { add_claim_by = ROOT }
+						220 = { add_claim_by = ROOT }
+						221 = { add_claim_by = ROOT }
+						222 = { add_claim_by = ROOT }
+						223 = { add_claim_by = ROOT }
+						224 = { add_claim_by = ROOT }
+						225 = { add_claim_by = ROOT }
+						226 = { add_claim_by = ROOT }
+						227 = { add_claim_by = ROOT }
+						228 = { add_claim_by = ROOT }
+						229 = { add_claim_by = ROOT }
+						230 = { add_claim_by = ROOT }
+						231 = { add_claim_by = ROOT }
+						232 = { add_claim_by = ROOT }
+						233 = { add_claim_by = ROOT }
+						234 = { add_claim_by = ROOT }
+						235 = { add_claim_by = ROOT }
+						236 = { add_claim_by = ROOT }
+						237 = { add_claim_by = ROOT }
+						238 = { add_claim_by = ROOT }
+						239 = { add_claim_by = ROOT }
+						240 = { add_claim_by = ROOT }
+						241 = { add_claim_by = ROOT }
+						242 = { add_claim_by = ROOT }
+						243 = { add_claim_by = ROOT }
+						268 = { add_claim_by = ROOT }
+						269 = { add_claim_by = ROOT }
+						270 = { add_claim_by = ROOT }
+						271 = { add_claim_by = ROOT }
+						272 = { add_claim_by = ROOT }
+						289 = { add_claim_by = ROOT }
+						290 = { add_claim_by = ROOT }
+						291 = { add_claim_by = ROOT }
+						292 = { add_claim_by = ROOT }
+						293 = { add_claim_by = ROOT }
+						294 = { add_claim_by = ROOT }
+						302 = { add_claim_by = ROOT }
+						303 = { add_claim_by = ROOT }
+						304 = { add_claim_by = ROOT }
+						305 = { add_claim_by = ROOT }
+						306 = { add_claim_by = ROOT }
+						307 = { add_claim_by = ROOT }
+						317 = { add_claim_by = ROOT }
+						318 = { add_claim_by = ROOT }
+						319 = { add_claim_by = ROOT }
+						320 = { add_claim_by = ROOT }
+						321 = { add_claim_by = ROOT }
+						322 = { add_claim_by = ROOT }
+						323 = { add_claim_by = ROOT }
+						324 = { add_claim_by = ROOT }
+						325 = { add_claim_by = ROOT }
+						326 = { add_claim_by = ROOT }
+						327 = { add_claim_by = ROOT }
+						328 = { add_claim_by = ROOT }
+						329 = { add_claim_by = ROOT }
+						330 = { add_claim_by = ROOT }
+						331 = { add_claim_by = ROOT }
+						332 = { add_claim_by = ROOT }
+						333 = { add_claim_by = ROOT }
+						334 = { add_claim_by = ROOT }
+						335 = { add_claim_by = ROOT }
+						336 = { add_claim_by = ROOT }
+						337 = { add_claim_by = ROOT }
+						338 = { add_claim_by = ROOT }
+						339 = { add_claim_by = ROOT }
+						340 = { add_claim_by = ROOT }
+						341 = { add_claim_by = ROOT }
+						342 = { add_claim_by = ROOT }
+						343 = { add_claim_by = ROOT }
+						344 = { add_claim_by = ROOT }
+						345 = { add_claim_by = ROOT }
+						346 = { add_claim_by = ROOT }
+						347 = { add_claim_by = ROOT }
+						348 = { add_claim_by = ROOT }
+						349 = { add_claim_by = ROOT }
+						350 = { add_claim_by = ROOT }
+						352 = { add_claim_by = ROOT }
+						353 = { add_claim_by = ROOT }
+						354 = { add_claim_by = ROOT }
+						355 = { add_claim_by = ROOT }
+						356 = { add_claim_by = ROOT }
+						357 = { add_claim_by = ROOT }
+						363 = { add_claim_by = ROOT }
+						364 = { add_claim_by = ROOT }
+						365 = { add_claim_by = ROOT }
+						366 = { add_claim_by = ROOT }
+						367 = { add_claim_by = ROOT }
+						368 = { add_claim_by = ROOT }
+						369 = { add_claim_by = ROOT }
+						370 = { add_claim_by = ROOT }
+						371 = { add_claim_by = ROOT }
+						374 = { add_claim_by = ROOT }
+						375 = { add_claim_by = ROOT }
+						376 = { add_claim_by = ROOT }
+						377 = { add_claim_by = ROOT }
+						378 = { add_claim_by = ROOT }
+						379 = { add_claim_by = ROOT }
+						380 = { add_claim_by = ROOT }
+						381 = { add_claim_by = ROOT }
+						382 = { add_claim_by = ROOT }
+						383 = { add_claim_by = ROOT }
+						384 = { add_claim_by = ROOT }
+					}
+					if = { limit = { has_country_flag = kii_form_yoshino_saga_done }
+						244 = { add_claim_by = ROOT }
+						245 = { add_claim_by = ROOT }
+						246 = { add_claim_by = ROOT }
+						247 = { add_claim_by = ROOT }
+						248 = { add_claim_by = ROOT }
+						249 = { add_claim_by = ROOT }
+						250 = { add_claim_by = ROOT }
+						251 = { add_claim_by = ROOT }
+						252 = { add_claim_by = ROOT }
+						253 = { add_claim_by = ROOT }
+						254 = { add_claim_by = ROOT }
+						255 = { add_claim_by = ROOT }
+						256 = { add_claim_by = ROOT }
+						257 = { add_claim_by = ROOT }
+						258 = { add_claim_by = ROOT }
+						259 = { add_claim_by = ROOT }
+						260 = { add_claim_by = ROOT }
+						261 = { add_claim_by = ROOT }
+						262 = { add_claim_by = ROOT }
+						263 = { add_claim_by = ROOT }
+						264 = { add_claim_by = ROOT }
+						265 = { add_claim_by = ROOT }
+						266 = { add_claim_by = ROOT }
+						267 = { add_claim_by = ROOT }
+						268 = { add_claim_by = ROOT }
+						269 = { add_claim_by = ROOT }
+						270 = { add_claim_by = ROOT }
+						271 = { add_claim_by = ROOT }
+						272 = { add_claim_by = ROOT }
+						273 = { add_claim_by = ROOT }
+						274 = { add_claim_by = ROOT }
+						275 = { add_claim_by = ROOT }
+						276 = { add_claim_by = ROOT }
+						277 = { add_claim_by = ROOT }
+						278 = { add_claim_by = ROOT }
+						279 = { add_claim_by = ROOT }
+						280 = { add_claim_by = ROOT }
+						281 = { add_claim_by = ROOT }
+						282 = { add_claim_by = ROOT }
+						283 = { add_claim_by = ROOT }
+						284 = { add_claim_by = ROOT }
+						285 = { add_claim_by = ROOT }
+						286 = { add_claim_by = ROOT }
+						287 = { add_claim_by = ROOT }
+						288 = { add_claim_by = ROOT }
+						289 = { add_claim_by = ROOT }
+						290 = { add_claim_by = ROOT }
+						291 = { add_claim_by = ROOT }
+						292 = { add_claim_by = ROOT }
+						293 = { add_claim_by = ROOT }
+						294 = { add_claim_by = ROOT }
+						295 = { add_claim_by = ROOT }
+						296 = { add_claim_by = ROOT }
+						297 = { add_claim_by = ROOT }
+						298 = { add_claim_by = ROOT }
+						299 = { add_claim_by = ROOT }
+						300 = { add_claim_by = ROOT }
+						301 = { add_claim_by = ROOT }
+						302 = { add_claim_by = ROOT }
+						303 = { add_claim_by = ROOT }
+						304 = { add_claim_by = ROOT }
+						305 = { add_claim_by = ROOT }
+						306 = { add_claim_by = ROOT }
+						307 = { add_claim_by = ROOT }
+						308 = { add_claim_by = ROOT }
+						309 = { add_claim_by = ROOT }
+						310 = { add_claim_by = ROOT }
+						311 = { add_claim_by = ROOT }
+						312 = { add_claim_by = ROOT }
+						313 = { add_claim_by = ROOT }
+						314 = { add_claim_by = ROOT }
+						315 = { add_claim_by = ROOT }
+						316 = { add_claim_by = ROOT }
+						363 = { add_claim_by = ROOT }
+						364 = { add_claim_by = ROOT }
+						365 = { add_claim_by = ROOT }
+						366 = { add_claim_by = ROOT }
+						367 = { add_claim_by = ROOT }
+						372 = { add_claim_by = ROOT }
+						373 = { add_claim_by = ROOT }
+						378 = { add_claim_by = ROOT }
+						379 = { add_claim_by = ROOT }
+						384 = { add_claim_by = ROOT }
+					}
+				}
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	kii_war_footing = { # 戦時体制への移行
+		icon = generic_army_support
+		visible = { always = yes }
+		available = {
+			OR = {
+				has_war = yes
+				has_country_flag = kii_asserted_dispute
+				has_war_support > 0.35
+			}
+		}
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			add_war_support = 0.10
+			add_stability = -0.05
+			set_country_flag = kii_war_footing_done
+		}
+		ai_will_do = { base = 2 modifier = { add = 5 has_war = yes } }
+	}
+	kii_demobilize_relief = { # 復員と救済
+		icon = generic_civil_support
+		visible = { has_war = no }
+		available = { has_war = no }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = { add_stability = 0.04 add_war_support = -0.05 }
+		ai_will_do = { base = 1 modifier = { add = 3 has_stability < 0.55 } }
+	}
+}

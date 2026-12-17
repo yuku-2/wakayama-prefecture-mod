@@ -1,0 +1,275 @@
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊3"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "消防団6"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "打田交番"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "貴志川交番"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "粉河交番"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "那賀交番"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "南中駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "調月駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "鞆渕駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "安楽川駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "長田駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "竜門駐在所"
+		location = 512
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "東消防署"
+		location = 512
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "南消防署"
+		location = 512
+		division_template = "消防隊3"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第1分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第2分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第3分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第4分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第5分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第6分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第7分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第8分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第9分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第10分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第11分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第12分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第13分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第14分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第15分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第16分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第17分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第18分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第19分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第20分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第21分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第22分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "紀の川市消防団第23分団"
+		location = 512
+		division_template = "消防団6"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+}

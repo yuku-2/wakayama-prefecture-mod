@@ -1,0 +1,17 @@
+state = {
+	id = 204
+	name = "STATE_204"
+	manpower = 1329
+	state_category = town
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = SRH
+		add_core_of = SRH
+		victory_points = { 1012 3 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 1012 3688 }
+	local_supplies = 0.0
+}

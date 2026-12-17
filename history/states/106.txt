@@ -1,0 +1,19 @@
+state = {
+	id = 106
+	name = "STATE_106"
+	manpower = 19
+	state_category = town
+	resources = {
+		timber = 1
+	}
+	history = {
+		owner = SGU
+		add_core_of = SGU
+		add_core_of = KMG # crashfix6: 解放国家コア開始時付与
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 471 472 473 2046 2837 2838 2839 2840 2841 }
+	local_supplies = 0.0
+}

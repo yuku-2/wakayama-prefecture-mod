@@ -1,0 +1,23 @@
+state = {
+	id = 107
+	name = "STATE_107"
+	manpower = 15956
+	state_category = metropolis
+	resources = {
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = SGU
+		add_core_of = SGU
+		victory_points = { 474 9 }
+		buildings = {
+			air_base = 1
+			industrial_complex = 7
+			arms_factory = 2
+			infrastructure = 4
+		}
+	}
+	provinces = { 474 475 2842 2843 2844 2845 2846 2847 2848 2849 2850 2851 }
+	local_supplies = 0.0
+}

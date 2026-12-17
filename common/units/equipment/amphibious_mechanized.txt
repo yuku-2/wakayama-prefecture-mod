@@ -1,0 +1,47 @@
+# 担当A実装(2026-12-12): A_equipment.csv の装備のみ。単価倍率 歩兵100/支援・輸送・ヘリ10/砲兵系12/車両60/艦艇・航空・列車1。
+equipments = {
+	amphibious_mechanized_equipment = {
+		year = 1936
+
+		is_archetype = yes
+		picture = archetype_motorized_equipment		
+		is_buildable = no
+		type = {
+			
+			mechanized
+		}
+
+		upgrades = {
+			tank_reliability_upgrade
+			tank_engine_upgrade
+			tank_armor_upgrade
+			mech_cost_upgrade
+		}
+		group_by = archetype
+		
+		interface_category = interface_category_land
+		
+		
+		maximum_speed = 7
+		reliability = 0.8
+		
+		
+		defense = 26
+		breakthrough = 4
+		hardness = 0.6
+		armor_value = 10
+
+		
+		ap_attack = 11
+		air_attack = 0
+
+		
+		lend_lease_cost = 5
+		
+		build_cost_ic = 8
+
+		
+		fuel_consumption = 4.0
+	
+	}
+}

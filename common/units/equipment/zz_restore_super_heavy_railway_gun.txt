@@ -1,0 +1,21 @@
+# Crashfix6 diagnostic restore (2026-12-13): vanilla equipment definitions
+# missing from this MOD, extracted verbatim from vanilla_ref (common/units/equipment/super_heavy_railway_gun.txt, 1 definitions).
+# Missing-only, no duplicates. If the game boots, reintroduce/remove
+# groups one by one to isolate the cause (see IMPLEMENTATION_LOG.md).
+equipments = {
+	super_heavy_railway_gun_equipment_1 = {
+			year = 1936
+	
+			archetype = super_heavy_railway_gun_equipment
+			priority = 50
+			visual_level = 0
+			active = no
+	
+			build_cost_ic = 1600.0
+			resources = {
+				steel = 8
+				tungsten = 4
+				chromium = 4
+			}		
+		}
+}

@@ -1,0 +1,333 @@
+# 2026-12-13 船種アップグレード改訂(ユーザー指摘): 船体の大きさ(トン数)が上がる
+# 3段階方式を廃止。船体は小型船体1種に固定し、哨戒船団と魚雷艇隊の
+# それぞれに性能改良(機関・航続・探知・武装)の研究を3件ずつ置く。
+# 旧 early/basic/improved_ship_hull_light の3件 -> 新6件(研究数は増)。
+technologies = {
+
+	# --- 哨戒船団(支援用) ---
+	kii_patrol_flotilla_1 = {
+
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+
+		research_cost = 1.5
+
+		start_year = 1922
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 0 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		path = {
+			leads_to_tech = kii_patrol_flotilla_2
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = kii_torpedo_flotilla_1
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = smoke_generator
+			research_cost_coeff = 1
+		}
+
+		enable_equipments = {
+			ship_hull_light_1
+			hull1_patrol
+			hull1_mine
+		}
+
+		enable_equipment_modules = {
+			light_ship_engine_1
+		}
+
+		# 2026-12-16 fix: no variant is created on research. The base
+		# hull1_patrol / hull1_mine designs are themselves producible
+		# (is_buildable = yes, default_modules fully filled, identical to
+		# the history variant modules), so a country researching this tech
+		# gets exactly one production entry per design. The six starting
+		# naval countries instead carry a history variant (obsolete = yes)
+		# only because their starting fleets reference it by version_name.
+
+	}
+
+	kii_patrol_flotilla_2 = {
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 0 y = 8 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		path = {
+			leads_to_tech = kii_patrol_flotilla_3
+			research_cost_coeff = 1
+		}
+
+		enable_equipments = {
+			hull2_patrol
+			hull2_mine
+		}
+
+		enable_equipment_modules = {
+			light_ship_engine_2
+		}
+
+	}
+
+	kii_patrol_flotilla_3 = {
+
+		research_cost = 1.5
+
+		start_year = 1939
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 0 y = 14 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		enable_equipments = {
+			hull3_patrol
+			hull3_mine
+		}
+
+		enable_equipment_modules = {
+			light_ship_engine_3
+		}
+
+	}
+
+	# --- 魚雷艇隊(決戦用) ---
+	kii_torpedo_flotilla_1 = {
+
+		research_cost = 1.5
+
+		start_year = 1922
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 1 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		path = {
+			leads_to_tech = kii_torpedo_flotilla_2
+			research_cost_coeff = 1
+		}
+
+		# 2026-12-16: ship_hull_light_1 is already unlocked by the
+		# prerequisite kii_patrol_flotilla_1.  It is listed again so the
+		# tech card shows the technology name instead of the single
+		# equipment name (same shape as the patrol flotilla techs, which
+		# enable 2+ equipments and show the technology name).
+		enable_equipments = {
+			hull1_torpedo
+			ship_hull_light_1
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_1
+		}
+
+	}
+
+	kii_torpedo_flotilla_2 = {
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 1 y = 8 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		path = {
+			leads_to_tech = kii_torpedo_flotilla_3
+			research_cost_coeff = 1
+		}
+
+		# hull1_torpedo: already unlocked by prerequisite; see above.
+		enable_equipments = {
+			hull2_torpedo
+			hull1_torpedo
+		}
+
+		enable_equipment_modules = {
+			light_ship_engine_2
+		}
+
+	}
+
+	kii_torpedo_flotilla_3 = {
+
+		research_cost = 1.5
+
+		start_year = 1939
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 1 y = 14 }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+		# hull2_torpedo: already unlocked by prerequisite; see above.
+		enable_equipments = {
+			hull3_torpedo
+			hull2_torpedo
+		}
+
+		enable_equipment_modules = {
+			light_ship_engine_3
+		}
+
+	}
+
+	smoke_generator = {
+
+		naval_retreat_speed = 0.2
+
+		research_cost = 0.75
+
+		start_year = 1922
+
+		folder = {
+			name = mtgnavalfolder
+			position = { x = 2 y = 2 }
+		}
+
+		ai_will_do = {
+			base = 2
+
+			modifier = {
+				has_navy_size = { size < 10 }
+				factor = 0.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1938.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			dd_tech
+			ship_modules_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+
+	}
+}

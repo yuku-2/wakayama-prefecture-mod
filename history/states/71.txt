@@ -1,0 +1,22 @@
+state = {
+	id = 71
+	name = "STATE_71"
+	manpower = 163
+	state_category = pastoral
+	resources = {
+		coal = 3
+		timber = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = TNB
+		add_core_of = TNB
+		add_core_of = OTN # crashfix6: 解放国家コア開始時付与
+		victory_points = { 275 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 262 270 271 275 277 2443 2444 2446 2452 2453 2454 2458 2459 }
+	local_supplies = 0.0
+}

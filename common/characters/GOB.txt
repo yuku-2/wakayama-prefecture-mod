@@ -1,0 +1,24 @@
+# 御坊市 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# みーやちゃん（御坊市 / 市公認PRキャラ）
+	GOB_pr_miiya_chan = {
+		name = GOB_pr_miiya_chan
+		portraits = {
+			army = {
+				large = GFX_portrait_GOB_pr_miiya_chan
+				small = GFX_portrait_GOB_pr_miiya_chan_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

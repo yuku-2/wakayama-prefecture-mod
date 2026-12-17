@@ -1,0 +1,146 @@
+# 担当A実装(2026-12-12): 必要数はA文書§3.3(大隊10人スケール)。
+sub_units = {
+	maintenance_company = {
+		abbreviation = "MAIN"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+		
+		type = {
+			infantry
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_army
+		}
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 1
+		max_organisation = 20	
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.03
+		can_be_parachuted = yes
+		
+		
+		reliability_factor = 0.05
+		equipment_capture_factor = 0.05
+		
+		essential = {
+			support_equipment
+		}
+		
+
+		same_support_type = maintenance_company
+	
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+		need = {
+			support_equipment = 3
+		}
+
+	}
+
+	armored_maintenance = {
+		abbreviation = "AMC"
+		sprite = armored_maintenance
+		map_icon_category = armored
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+		
+		type = {
+			armor
+			support
+		}
+		
+		group = support
+		
+		categories = {
+			category_support_battalions
+			category_divisional_support_battalions
+			category_tanks
+			category_all_armor
+			category_army
+		}
+
+		battalion_mult = {
+			category = category_all_armor
+			max_strength = 0.1
+			add = yes
+		}
+		
+		regimental = no
+		combat_width = 0
+	
+		
+		max_strength = 1
+		max_organisation = 20	
+		default_morale = 0.3
+		manpower = 5
+		training_time = 120
+
+		
+		weight = 0.1
+		supply_consumption = 0.035 
+		can_be_parachuted = no
+		
+		
+		reliability_factor = 0.02 
+		equipment_capture_factor = 0.1 
+		recovery = 0.1 
+
+		essential = {
+			support_equipment
+			armored_support_vehicle
+		}
+		
+
+
+		same_support_type = maintenance_company
+	
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+		need = {
+			support_equipment = 3
+			armored_support_vehicle = 1
+		}
+
+	}
+}

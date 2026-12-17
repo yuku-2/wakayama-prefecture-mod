@@ -1,0 +1,150 @@
+# kii tech-tree cleanup (2026-12-13): definitions kept for crash isolation / references,
+# but folder+path removed and allow={always=no} so these non-design vanilla techs
+# do not appear in or pollute the research tree. Design techs are the 266 in A_tech.csv.
+# Crashfix5 diagnostic restore (2026-12-12): vanilla definitions missing from this MOD,
+# extracted verbatim from vanilla_ref (common/technologies/bba_air_techs.txt segment 1, 5 definitions). Missing-only, no duplicates.
+# If the game boots with this bundle, remove/reintroduce groups one by one to isolate the cause.
+technologies = {
+	@transport_plane_x = 1
+	@mothership_x_bba = 3
+	@mothership_x = 3
+
+supersonic_small_airframe = { #supersonic
+
+		allow = { always = no }
+
+		enable_equipments = {
+			small_plane_airframe_5
+		}
+		
+		research_cost = 2
+		start_year = 1950
+		
+		categories = {
+			light_air
+			light_fighter
+		}
+		special_project_specialization = { specialization_air }
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+suicide_charge = {
+
+		enable_equipment_modules = {
+			fixed_explosive_charge
+		}
+				
+		research_cost = 1.5 #Carrier Variant
+		start_year = 1944
+
+		# only from focus!!! #####
+		allow = { always = no }
+
+		#folder = {
+		#	name = air_techs_folder
+		#	position = { x = -2 y = 8 }
+		#}
+		
+		ai_will_do = {
+			factor = 0
+		}
+		################
+	}
+
+reinforced_wings_mothership = {
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}	
+
+		allow = { always = no }
+
+		is_special_project_tech = yes
+				
+			
+		research_cost = 1.75
+		start_year = 1942
+
+		
+
+		
+
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		mothership = {
+			air_defence = 0.08
+		}
+		special_project_specialization = { specialization_air }	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+miniature_fighters = {
+		allow = { always = no }
+
+		is_special_project_tech = yes
+
+			
+
+		research_cost = 1.5
+		start_year = 1944
+
+		
+
+		
+
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }	
+		mothership = {
+			air_agility = 0.06
+			air_attack = 0.06
+			fuel_consumption_factor = -0.08
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+aerial_hangars = {
+		allow = { always = no }
+
+		is_special_project_tech = yes
+
+		research_cost = 1.75
+		start_year = 1946
+
+		
+
+		
+
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }			
+		mothership = {
+			air_agility = 0.1
+			air_range = 0.2
+			air_attack = 0.1
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

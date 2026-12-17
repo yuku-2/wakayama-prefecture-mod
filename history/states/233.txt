@@ -1,0 +1,16 @@
+state = {
+	id = 233
+	name = "STATE_233"
+	manpower = 222
+	state_category = town
+	history = {
+		owner = TAI
+		add_core_of = TAI
+		victory_points = { 1208 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 1206 1207 1208 3946 3947 }
+	local_supplies = 0.0
+}

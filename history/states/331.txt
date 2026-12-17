@@ -1,0 +1,20 @@
+state = {
+	id = 331
+	name = "STATE_331"
+	manpower = 267
+	state_category = town
+	resources = {
+		timber = 1
+		coal = 1
+	}
+	history = {
+		owner = KMA
+		add_core_of = KMA
+		victory_points = { 1683 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 1682 1683 4915 4916 4917 4918 }
+	local_supplies = 0.0
+}

@@ -1,0 +1,2637 @@
+# 国家形成ディシジョン13件 (2026-12-16ユーザー決定、2026-12-17訂正)。郡10件・和歌山県・東紀州・紀伊半島。
+# 形成できるのは範囲内の市町村 (解放国を含む) で、版図内全州を支配したら名乗れる。名乗りは世界で1国だけ。
+# 田辺藩・新宮藩・紀南・熊野国・南朝・紀州藩・紀伊国はディシジョン形成から外し、国家方針 (NF) 側で扱う。
+# 上記7件のコスメティックタグ・旗・ローカライズはNF実装時に使うため残してある。
+# 方式はコスメティックタグ。郡を形成した後に和歌山県・東紀州を形成でき、全47市町村を支配したら紀伊半島を形成できる。県・東紀州の形成後は郡の名乗りは出ない。
+kii_formable_category = {
+	kii_form_kai_saga = { # 海草郡 (第1段) 版図2市町村・23州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = KAN original_tag = KMN original_tag = SHM original_tag = NGM original_tag = MST }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_kai_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_kai_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_kai_saga_required_states_tt
+				controls_state = 33 # 加茂村
+				controls_state = 34 # 巽村
+				controls_state = 35 # 南野上村
+				controls_state = 36 # 北野上村
+				controls_state = 37 # 浜中村
+				controls_state = 38 # 亀川村
+				controls_state = 39 # 大崎村
+				controls_state = 40 # 仁義村
+				controls_state = 41 # 内海村
+				controls_state = 42 # 大野村
+				controls_state = 43 # 黒江町
+				controls_state = 44 # 中野上村
+				controls_state = 45 # 日方町
+				controls_state = 46 # 塩津村
+				controls_state = 133 # 長谷毛原村
+				controls_state = 134 # 上神野村
+				controls_state = 135 # 小川村
+				controls_state = 136 # 猿川村
+				controls_state = 137 # 東野上村
+				controls_state = 138 # 真国村
+				controls_state = 139 # 下神野村
+				controls_state = 140 # 志賀野村
+				controls_state = 141 # 南細野村
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_kai_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_kai_saga_coring_states_tt
+			hidden_effect = {
+				33 = { add_core_of = ROOT }
+				34 = { add_core_of = ROOT }
+				35 = { add_core_of = ROOT }
+				36 = { add_core_of = ROOT }
+				37 = { add_core_of = ROOT }
+				38 = { add_core_of = ROOT }
+				39 = { add_core_of = ROOT }
+				40 = { add_core_of = ROOT }
+				41 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				43 = { add_core_of = ROOT }
+				44 = { add_core_of = ROOT }
+				45 = { add_core_of = ROOT }
+				46 = { add_core_of = ROOT }
+				133 = { add_core_of = ROOT }
+				134 = { add_core_of = ROOT }
+				135 = { add_core_of = ROOT }
+				136 = { add_core_of = ROOT }
+				137 = { add_core_of = ROOT }
+				138 = { add_core_of = ROOT }
+				139 = { add_core_of = ROOT }
+				140 = { add_core_of = ROOT }
+				141 = { add_core_of = ROOT }
+				set_country_flag = kii_form_kai_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_kai_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_naga_saga = { # 那賀郡 (第1段) 版図2市町村・25州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = KNK original_tag = IWD original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KMN } # 紀美野町 (KMN) は海草郡・那賀郡のどちらも形成可 (2026-12-16ユーザー指示)
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_naga_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_naga_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_naga_saga_required_states_tt
+				controls_state = 108 # 池田村
+				controls_state = 109 # 鞆淵村
+				controls_state = 110 # 粉河町
+				controls_state = 111 # 奥安楽川村
+				controls_state = 112 # 田中村
+				controls_state = 113 # 上名手村
+				controls_state = 114 # 安楽川村
+				controls_state = 115 # 龍門村
+				controls_state = 116 # 麻生津村
+				controls_state = 117 # 北細野村
+				controls_state = 118 # 西貴志村
+				controls_state = 119 # 調月村
+				controls_state = 120 # 東貴志村
+				controls_state = 121 # 川原村
+				controls_state = 122 # 長田村
+				controls_state = 123 # 中貴志村
+				controls_state = 124 # 丸栖村
+				controls_state = 125 # 王子村
+				controls_state = 126 # 名手町
+				controls_state = 127 # 狩宿村
+				controls_state = 128 # 山崎村
+				controls_state = 129 # 根来村
+				controls_state = 130 # 上岩出村
+				controls_state = 131 # 岩出町
+				controls_state = 132 # 東小倉村
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_naga_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_naga_saga_coring_states_tt
+			hidden_effect = {
+				108 = { add_core_of = ROOT }
+				109 = { add_core_of = ROOT }
+				110 = { add_core_of = ROOT }
+				111 = { add_core_of = ROOT }
+				112 = { add_core_of = ROOT }
+				113 = { add_core_of = ROOT }
+				114 = { add_core_of = ROOT }
+				115 = { add_core_of = ROOT }
+				116 = { add_core_of = ROOT }
+				117 = { add_core_of = ROOT }
+				118 = { add_core_of = ROOT }
+				119 = { add_core_of = ROOT }
+				120 = { add_core_of = ROOT }
+				121 = { add_core_of = ROOT }
+				122 = { add_core_of = ROOT }
+				123 = { add_core_of = ROOT }
+				124 = { add_core_of = ROOT }
+				125 = { add_core_of = ROOT }
+				126 = { add_core_of = ROOT }
+				127 = { add_core_of = ROOT }
+				128 = { add_core_of = ROOT }
+				129 = { add_core_of = ROOT }
+				130 = { add_core_of = ROOT }
+				131 = { add_core_of = ROOT }
+				132 = { add_core_of = ROOT }
+				set_country_flag = kii_form_naga_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_naga_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_ito_saga = { # 伊都郡 (第1段) 版図4市町村・25州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = HAS original_tag = KTG original_tag = KDY original_tag = KOY original_tag = KNG original_tag = HZN }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_ito_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_ito_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_ito_saga_required_states_tt
+				controls_state = 47 # 恋野村
+				controls_state = 48 # 紀見村
+				controls_state = 49 # 学文路村
+				controls_state = 50 # 隅田村
+				controls_state = 51 # 山田村
+				controls_state = 52 # 信太村
+				controls_state = 53 # 橋本町
+				controls_state = 54 # 高野口町
+				controls_state = 55 # 応其村
+				controls_state = 56 # 端場村
+				controls_state = 57 # 岸上村
+				controls_state = 142 # 花園村
+				controls_state = 143 # 天野村
+				controls_state = 144 # 見好村
+				controls_state = 145 # 四郷村
+				controls_state = 146 # 妙寺町
+				controls_state = 147 # 笠田村
+				controls_state = 148 # 大谷村
+				controls_state = 149 # 河根村
+				controls_state = 150 # 九度山町
+				controls_state = 151 # 高野村
+				controls_state = 152 # 富貴村
+				controls_state = 350 # 名倉
+				controls_state = 380 # 高野村東部
+				controls_state = 381 # 高野村西部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_ito_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_ito_saga_coring_states_tt
+			hidden_effect = {
+				47 = { add_core_of = ROOT }
+				48 = { add_core_of = ROOT }
+				49 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				51 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				142 = { add_core_of = ROOT }
+				143 = { add_core_of = ROOT }
+				144 = { add_core_of = ROOT }
+				145 = { add_core_of = ROOT }
+				146 = { add_core_of = ROOT }
+				147 = { add_core_of = ROOT }
+				148 = { add_core_of = ROOT }
+				149 = { add_core_of = ROOT }
+				150 = { add_core_of = ROOT }
+				151 = { add_core_of = ROOT }
+				152 = { add_core_of = ROOT }
+				350 = { add_core_of = ROOT }
+				380 = { add_core_of = ROOT }
+				381 = { add_core_of = ROOT }
+				set_country_flag = kii_form_ito_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_ito_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_arida_saga = { # 有田郡 (第1段) 版図4市町村・24州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = ARD original_tag = YUA original_tag = HRG original_tag = ARK original_tag = KIB original_tag = KNY original_tag = SMZ }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_arida_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_arida_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_arida_saga_required_states_tt
+				controls_state = 58 # 箕島町
+				controls_state = 59 # 保田村
+				controls_state = 60 # 宮原村
+				controls_state = 61 # 椒村
+				controls_state = 62 # 糸我村
+				controls_state = 153 # 湯浅町
+				controls_state = 154 # 田栖川村
+				controls_state = 155 # 津木村
+				controls_state = 156 # 南広村
+				controls_state = 157 # 広村
+				controls_state = 158 # 八幡村
+				controls_state = 159 # 石垣村
+				controls_state = 160 # 安諦村
+				controls_state = 161 # 五村
+				controls_state = 162 # 五西月村
+				controls_state = 163 # 岩倉村
+				controls_state = 164 # 鳥屋城村
+				controls_state = 165 # 田殿村
+				controls_state = 166 # 生石村
+				controls_state = 167 # 城山村
+				controls_state = 168 # 藤並村
+				controls_state = 169 # 御霊村
+				controls_state = 354 # 鹿島
+				controls_state = 355 # 苅藻島
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_arida_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_arida_saga_coring_states_tt
+			hidden_effect = {
+				58 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				153 = { add_core_of = ROOT }
+				154 = { add_core_of = ROOT }
+				155 = { add_core_of = ROOT }
+				156 = { add_core_of = ROOT }
+				157 = { add_core_of = ROOT }
+				158 = { add_core_of = ROOT }
+				159 = { add_core_of = ROOT }
+				160 = { add_core_of = ROOT }
+				161 = { add_core_of = ROOT }
+				162 = { add_core_of = ROOT }
+				163 = { add_core_of = ROOT }
+				164 = { add_core_of = ROOT }
+				165 = { add_core_of = ROOT }
+				166 = { add_core_of = ROOT }
+				167 = { add_core_of = ROOT }
+				168 = { add_core_of = ROOT }
+				169 = { add_core_of = ROOT }
+				354 = { add_core_of = ROOT }
+				355 = { add_core_of = ROOT }
+				set_country_flag = kii_form_arida_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_arida_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_hidaka_saga = { # 日高郡 (第1段) 版図7市町村・35州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = GOB original_tag = MIH original_tag = HDK original_tag = YUR original_tag = INM original_tag = MNB original_tag = HDG original_tag = KWB original_tag = NKT original_tag = MIY original_tag = NNB original_tag = NNK original_tag = RYJ }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_hidaka_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_hidaka_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_hidaka_saga_required_states_tt
+				controls_state = 63 # 名田村
+				controls_state = 64 # 湯川村
+				controls_state = 65 # 塩屋村
+				controls_state = 66 # 野口村
+				controls_state = 67 # 藤田村
+				controls_state = 68 # 明神川
+				controls_state = 69 # 御坊町
+				controls_state = 170 # 和田村
+				controls_state = 171 # 三尾村
+				controls_state = 172 # 松原村
+				controls_state = 173 # 東内原村
+				controls_state = 174 # 志賀村
+				controls_state = 175 # 比井崎村
+				controls_state = 176 # 西内原村
+				controls_state = 177 # 由良村
+				controls_state = 178 # 衣奈村
+				controls_state = 179 # 白崎村
+				controls_state = 180 # 真妻村
+				controls_state = 181 # 切目川村
+				controls_state = 182 # 東稲原村
+				controls_state = 183 # 切目村
+				controls_state = 184 # 印南町
+				controls_state = 185 # 高城村
+				controls_state = 186 # 上南部村
+				controls_state = 187 # 清川村
+				controls_state = 188 # 岩代村
+				controls_state = 189 # 南部町
+				controls_state = 190 # 川上村
+				controls_state = 191 # 寒川村
+				controls_state = 192 # 船着村
+				controls_state = 193 # 川中村
+				controls_state = 194 # 丹生村
+				controls_state = 195 # 早蘇村
+				controls_state = 196 # 矢田村
+				controls_state = 356 # 黒島
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_hidaka_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_hidaka_saga_coring_states_tt
+			hidden_effect = {
+				63 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				69 = { add_core_of = ROOT }
+				170 = { add_core_of = ROOT }
+				171 = { add_core_of = ROOT }
+				172 = { add_core_of = ROOT }
+				173 = { add_core_of = ROOT }
+				174 = { add_core_of = ROOT }
+				175 = { add_core_of = ROOT }
+				176 = { add_core_of = ROOT }
+				177 = { add_core_of = ROOT }
+				178 = { add_core_of = ROOT }
+				179 = { add_core_of = ROOT }
+				180 = { add_core_of = ROOT }
+				181 = { add_core_of = ROOT }
+				182 = { add_core_of = ROOT }
+				183 = { add_core_of = ROOT }
+				184 = { add_core_of = ROOT }
+				185 = { add_core_of = ROOT }
+				186 = { add_core_of = ROOT }
+				187 = { add_core_of = ROOT }
+				188 = { add_core_of = ROOT }
+				189 = { add_core_of = ROOT }
+				190 = { add_core_of = ROOT }
+				191 = { add_core_of = ROOT }
+				192 = { add_core_of = ROOT }
+				193 = { add_core_of = ROOT }
+				194 = { add_core_of = ROOT }
+				195 = { add_core_of = ROOT }
+				196 = { add_core_of = ROOT }
+				356 = { add_core_of = ROOT }
+				set_country_flag = kii_form_hidaka_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_hidaka_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_nishimuro = { # 西牟婁郡 (第1段) 版図4市町村・52州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = TNB original_tag = SRH original_tag = KMT original_tag = SSM original_tag = RYJ original_tag = NKH original_tag = OTN original_tag = HKW original_tag = HNG }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_nishimuro_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_nishimuro_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_nishimuro_required_states_tt
+				controls_state = 70 # 龍神村
+				controls_state = 71 # 富里村
+				controls_state = 72 # 請川村
+				controls_state = 73 # 二川村
+				controls_state = 74 # 上山路村
+				controls_state = 75 # 三里村
+				controls_state = 76 # 近野村
+				controls_state = 77 # 栗栖川村
+				controls_state = 78 # 三川村
+				controls_state = 79 # 豊原村
+				controls_state = 80 # 下山路村
+				controls_state = 81 # 四村
+				controls_state = 82 # 鮎川
+				controls_state = 83 # 秋津川村
+				controls_state = 84 # 長野村
+				controls_state = 85 # 上芳養村
+				controls_state = 86 # 中山路村
+				controls_state = 87 # 上秋津村
+				controls_state = 88 # 稲成村
+				controls_state = 89 # 新庄村
+				controls_state = 90 # 三栖村
+				controls_state = 91 # 中芳養村
+				controls_state = 92 # 下芳養村
+				controls_state = 93 # 敷屋村（田辺市側）
+				controls_state = 94 # 本宮村
+				controls_state = 95 # 万呂村
+				controls_state = 96 # 湊村
+				controls_state = 97 # 西ノ谷村
+				controls_state = 98 # 下秋津村
+				controls_state = 99 # 田辺町
+				controls_state = 197 # 川添村
+				controls_state = 198 # 西三舞村
+				controls_state = 199 # 日置村
+				controls_state = 200 # 東富田村
+				controls_state = 201 # 北富田村
+				controls_state = 202 # 西富田村
+				controls_state = 203 # 瀬戸鉛山村
+				controls_state = 204 # 南富田村
+				controls_state = 205 # 生馬村
+				controls_state = 206 # 岩田村
+				controls_state = 207 # 市ノ瀬村
+				controls_state = 208 # 朝来村
+				controls_state = 209 # 下鮎川
+				controls_state = 210 # 大都河村
+				controls_state = 211 # 周参見村
+				controls_state = 212 # 佐本村
+				controls_state = 213 # 江住村
+				controls_state = 214 # 太間川
+				controls_state = 368 # 龍神村南部
+				controls_state = 369 # 龍神村北部
+				controls_state = 382 # 富里村西部
+				controls_state = 383 # 富里村東部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_nishimuro }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_nishimuro_coring_states_tt
+			hidden_effect = {
+				70 = { add_core_of = ROOT }
+				71 = { add_core_of = ROOT }
+				72 = { add_core_of = ROOT }
+				73 = { add_core_of = ROOT }
+				74 = { add_core_of = ROOT }
+				75 = { add_core_of = ROOT }
+				76 = { add_core_of = ROOT }
+				77 = { add_core_of = ROOT }
+				78 = { add_core_of = ROOT }
+				79 = { add_core_of = ROOT }
+				80 = { add_core_of = ROOT }
+				81 = { add_core_of = ROOT }
+				82 = { add_core_of = ROOT }
+				83 = { add_core_of = ROOT }
+				84 = { add_core_of = ROOT }
+				85 = { add_core_of = ROOT }
+				86 = { add_core_of = ROOT }
+				87 = { add_core_of = ROOT }
+				88 = { add_core_of = ROOT }
+				89 = { add_core_of = ROOT }
+				90 = { add_core_of = ROOT }
+				91 = { add_core_of = ROOT }
+				92 = { add_core_of = ROOT }
+				93 = { add_core_of = ROOT }
+				94 = { add_core_of = ROOT }
+				95 = { add_core_of = ROOT }
+				96 = { add_core_of = ROOT }
+				97 = { add_core_of = ROOT }
+				98 = { add_core_of = ROOT }
+				99 = { add_core_of = ROOT }
+				197 = { add_core_of = ROOT }
+				198 = { add_core_of = ROOT }
+				199 = { add_core_of = ROOT }
+				200 = { add_core_of = ROOT }
+				201 = { add_core_of = ROOT }
+				202 = { add_core_of = ROOT }
+				203 = { add_core_of = ROOT }
+				204 = { add_core_of = ROOT }
+				205 = { add_core_of = ROOT }
+				206 = { add_core_of = ROOT }
+				207 = { add_core_of = ROOT }
+				208 = { add_core_of = ROOT }
+				209 = { add_core_of = ROOT }
+				210 = { add_core_of = ROOT }
+				211 = { add_core_of = ROOT }
+				212 = { add_core_of = ROOT }
+				213 = { add_core_of = ROOT }
+				214 = { add_core_of = ROOT }
+				368 = { add_core_of = ROOT }
+				369 = { add_core_of = ROOT }
+				382 = { add_core_of = ROOT }
+				383 = { add_core_of = ROOT }
+				set_country_flag = kii_form_nishimuro_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_nishimuro_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_higashimuro = { # 東牟婁郡 (第1段) 版図6市町村・39州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = SGU original_tag = NCK original_tag = TAI original_tag = KZG original_tag = KSM original_tag = KTY original_tag = KZA original_tag = KMG original_tag = HNG }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_higashimuro_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_higashimuro_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_higashimuro_required_states_tt
+				controls_state = 100 # 小口村
+				controls_state = 101 # 高田村
+				controls_state = 102 # 三津ノ村
+				controls_state = 103 # 東敷屋村
+				controls_state = 104 # 九重村
+				controls_state = 105 # 三輪崎町
+				controls_state = 106 # 玉置口村
+				controls_state = 107 # 新宮町
+				controls_state = 215 # 和深村
+				controls_state = 216 # 田原村
+				controls_state = 217 # 富二橋村
+				controls_state = 218 # 西向村
+				controls_state = 219 # 大島村
+				controls_state = 220 # 田並村
+				controls_state = 221 # 有田村
+				controls_state = 222 # 潮岬村
+				controls_state = 223 # 古座町
+				controls_state = 224 # 串本町
+				controls_state = 225 # 色川村
+				controls_state = 226 # 那智村
+				controls_state = 227 # 上太田村
+				controls_state = 228 # 宇久井村
+				controls_state = 229 # 下里村
+				controls_state = 230 # 下太田村
+				controls_state = 231 # 勝浦町
+				controls_state = 232 # 太地
+				controls_state = 233 # 森浦
+				controls_state = 234 # 七川村
+				controls_state = 235 # 小川村
+				controls_state = 236 # 明神村
+				controls_state = 237 # 三尾川村
+				controls_state = 238 # 高池町
+				controls_state = 239 # 下尾井
+				controls_state = 240 # 七色
+				controls_state = 241 # 竹原
+				controls_state = 242 # 小松
+				controls_state = 243 # 大沼
+				controls_state = 376 # 七川村北部
+				controls_state = 377 # 七川村西部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_higashimuro }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_higashimuro_coring_states_tt
+			hidden_effect = {
+				100 = { add_core_of = ROOT }
+				101 = { add_core_of = ROOT }
+				102 = { add_core_of = ROOT }
+				103 = { add_core_of = ROOT }
+				104 = { add_core_of = ROOT }
+				105 = { add_core_of = ROOT }
+				106 = { add_core_of = ROOT }
+				107 = { add_core_of = ROOT }
+				215 = { add_core_of = ROOT }
+				216 = { add_core_of = ROOT }
+				217 = { add_core_of = ROOT }
+				218 = { add_core_of = ROOT }
+				219 = { add_core_of = ROOT }
+				220 = { add_core_of = ROOT }
+				221 = { add_core_of = ROOT }
+				222 = { add_core_of = ROOT }
+				223 = { add_core_of = ROOT }
+				224 = { add_core_of = ROOT }
+				225 = { add_core_of = ROOT }
+				226 = { add_core_of = ROOT }
+				227 = { add_core_of = ROOT }
+				228 = { add_core_of = ROOT }
+				229 = { add_core_of = ROOT }
+				230 = { add_core_of = ROOT }
+				231 = { add_core_of = ROOT }
+				232 = { add_core_of = ROOT }
+				233 = { add_core_of = ROOT }
+				234 = { add_core_of = ROOT }
+				235 = { add_core_of = ROOT }
+				236 = { add_core_of = ROOT }
+				237 = { add_core_of = ROOT }
+				238 = { add_core_of = ROOT }
+				239 = { add_core_of = ROOT }
+				240 = { add_core_of = ROOT }
+				241 = { add_core_of = ROOT }
+				242 = { add_core_of = ROOT }
+				243 = { add_core_of = ROOT }
+				376 = { add_core_of = ROOT }
+				377 = { add_core_of = ROOT }
+				set_country_flag = kii_form_higashimuro_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_higashimuro_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_kitamuro = { # 北牟婁郡 (第1段) 版図2市町村・18州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = OWS original_tag = KHK original_tag = KNS original_tag = MYA }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_kitamuro_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_kitamuro_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_kitamuro_required_states_tt
+				controls_state = 317 # 尾鷲町
+				controls_state = 318 # 南輪内村
+				controls_state = 319 # 北輪内村
+				controls_state = 320 # 九鬼村
+				controls_state = 321 # 須賀利村
+				controls_state = 334 # 相賀村
+				controls_state = 335 # 赤羽村
+				controls_state = 336 # 二郷村
+				controls_state = 337 # 三野瀬村
+				controls_state = 338 # 引本町
+				controls_state = 339 # 船津村
+				controls_state = 340 # 長島町
+				controls_state = 341 # 桂城村
+				controls_state = 357 # 佐波留島
+				controls_state = 370 # 相賀村北東部
+				controls_state = 371 # 相賀村西部
+				controls_state = 374 # 尾鷲町南部
+				controls_state = 375 # 尾鷲町北西部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_kitamuro }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_kitamuro_coring_states_tt
+			hidden_effect = {
+				317 = { add_core_of = ROOT }
+				318 = { add_core_of = ROOT }
+				319 = { add_core_of = ROOT }
+				320 = { add_core_of = ROOT }
+				321 = { add_core_of = ROOT }
+				334 = { add_core_of = ROOT }
+				335 = { add_core_of = ROOT }
+				336 = { add_core_of = ROOT }
+				337 = { add_core_of = ROOT }
+				338 = { add_core_of = ROOT }
+				339 = { add_core_of = ROOT }
+				340 = { add_core_of = ROOT }
+				341 = { add_core_of = ROOT }
+				357 = { add_core_of = ROOT }
+				370 = { add_core_of = ROOT }
+				371 = { add_core_of = ROOT }
+				374 = { add_core_of = ROOT }
+				375 = { add_core_of = ROOT }
+				set_country_flag = kii_form_kitamuro_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_kitamuro_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_minamimuro = { # 南牟婁郡 (第1段) 版図3市町村・20州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = KMA original_tag = MHM original_tag = KIH original_tag = KIW original_tag = UDN }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_minamimuro_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_minamimuro_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_minamimuro_required_states_tt
+				controls_state = 322 # 飛鳥村
+				controls_state = 323 # 神川村
+				controls_state = 324 # 入鹿村
+				controls_state = 325 # 五郷村
+				controls_state = 326 # 上川村
+				controls_state = 327 # 有井村
+				controls_state = 328 # 新鹿村
+				controls_state = 329 # 西山村
+				controls_state = 330 # 荒坂村
+				controls_state = 331 # 泊村
+				controls_state = 332 # 北神志山村
+				controls_state = 333 # 木本町
+				controls_state = 342 # 尾呂志村
+				controls_state = 343 # 市木村
+				controls_state = 344 # 南神志山村
+				controls_state = 345 # 阿田和村
+				controls_state = 346 # 御船村
+				controls_state = 347 # 相野谷村
+				controls_state = 348 # 井田村
+				controls_state = 349 # 鵜殿村
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_minamimuro }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_minamimuro_coring_states_tt
+			hidden_effect = {
+				322 = { add_core_of = ROOT }
+				323 = { add_core_of = ROOT }
+				324 = { add_core_of = ROOT }
+				325 = { add_core_of = ROOT }
+				326 = { add_core_of = ROOT }
+				327 = { add_core_of = ROOT }
+				328 = { add_core_of = ROOT }
+				329 = { add_core_of = ROOT }
+				330 = { add_core_of = ROOT }
+				331 = { add_core_of = ROOT }
+				332 = { add_core_of = ROOT }
+				333 = { add_core_of = ROOT }
+				342 = { add_core_of = ROOT }
+				343 = { add_core_of = ROOT }
+				344 = { add_core_of = ROOT }
+				345 = { add_core_of = ROOT }
+				346 = { add_core_of = ROOT }
+				347 = { add_core_of = ROOT }
+				348 = { add_core_of = ROOT }
+				349 = { add_core_of = ROOT }
+				set_country_flag = kii_form_minamimuro_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_minamimuro_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_yoshino_saga = { # 吉野郡 (第1段) 版図12市町村・83州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = GOJ original_tag = YSN original_tag = OYD original_tag = SMC original_tag = KKM original_tag = KWK original_tag = KRT original_tag = SKY original_tag = TNK original_tag = TTG original_tag = NSG original_tag = HGY original_tag = NSY original_tag = OTY }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_yoshino_saga_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_yoshino_saga_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_yoshino_saga_required_states_tt
+				controls_state = 244 # 大塔村
+				controls_state = 245 # 宗桧村
+				controls_state = 246 # 白銀村
+				controls_state = 247 # 阪合部村
+				controls_state = 248 # 賀名生村
+				controls_state = 249 # 牧野村
+				controls_state = 250 # 宇智村
+				controls_state = 251 # 北宇智村
+				controls_state = 252 # 南阿太村
+				controls_state = 253 # 西大阿太村
+				controls_state = 254 # 南宇智村
+				controls_state = 255 # 野原村
+				controls_state = 256 # 五條町
+				controls_state = 257 # 龍門村
+				controls_state = 258 # 中龍門村
+				controls_state = 259 # 吉野村
+				controls_state = 260 # 中荘村
+				controls_state = 261 # 国樔村
+				controls_state = 262 # 上市町
+				controls_state = 263 # 大淀村
+				controls_state = 264 # 佐名伝
+				controls_state = 265 # 下市町
+				controls_state = 266 # 秋野村
+				controls_state = 267 # 丹生村
+				controls_state = 268 # 東ノ川
+				controls_state = 269 # 白川
+				controls_state = 270 # 小橡
+				controls_state = 271 # 西原
+				controls_state = 272 # 河合
+				controls_state = 273 # 白川渡
+				controls_state = 274 # 入之波
+				controls_state = 275 # 瀬戸
+				controls_state = 276 # 高原
+				controls_state = 277 # 井光
+				controls_state = 278 # 下多古
+				controls_state = 279 # 伯母谷
+				controls_state = 280 # 大滝
+				controls_state = 281 # 中奥
+				controls_state = 282 # 東川
+				controls_state = 283 # 赤滝
+				controls_state = 284 # 槙尾
+				controls_state = 285 # 笠木
+				controls_state = 286 # 中戸
+				controls_state = 287 # 粟飯谷
+				controls_state = 288 # 脇川
+				controls_state = 289 # 上池原
+				controls_state = 290 # 下桑原
+				controls_state = 291 # 浦向
+				controls_state = 292 # 大瀬
+				controls_state = 293 # 池峰
+				controls_state = 294 # 寺垣内
+				controls_state = 295 # 洞川
+				controls_state = 296 # 北角
+				controls_state = 297 # 和田
+				controls_state = 298 # 坪内
+				controls_state = 299 # 広瀬
+				controls_state = 300 # 川合
+				controls_state = 301 # 塩野
+				controls_state = 302 # 北十津川村
+				controls_state = 303 # 西十津川村
+				controls_state = 304 # 十津川花園村
+				controls_state = 305 # 東十津川村
+				controls_state = 306 # 中十津川村
+				controls_state = 307 # 南十津川村
+				controls_state = 308 # 北股
+				controls_state = 309 # 池津川
+				controls_state = 310 # 北今西
+				controls_state = 311 # 檜股
+				controls_state = 312 # 弓手原
+				controls_state = 313 # 中津川
+				controls_state = 314 # 高見村
+				controls_state = 315 # 四郷村
+				controls_state = 316 # 小川村
+				controls_state = 363 # 北十津川村南西部
+				controls_state = 364 # 北十津川村西部
+				controls_state = 365 # 北十津川村東部
+				controls_state = 366 # 西十津川村北部
+				controls_state = 367 # 西十津川村南西部
+				controls_state = 372 # 大塔村南西部
+				controls_state = 373 # 大塔村東部
+				controls_state = 378 # 十津川花園村南部
+				controls_state = 379 # 十津川花園村東部
+				controls_state = 384 # 東十津川村北東部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_yoshino_saga }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_yoshino_saga_coring_states_tt
+			hidden_effect = {
+				244 = { add_core_of = ROOT }
+				245 = { add_core_of = ROOT }
+				246 = { add_core_of = ROOT }
+				247 = { add_core_of = ROOT }
+				248 = { add_core_of = ROOT }
+				249 = { add_core_of = ROOT }
+				250 = { add_core_of = ROOT }
+				251 = { add_core_of = ROOT }
+				252 = { add_core_of = ROOT }
+				253 = { add_core_of = ROOT }
+				254 = { add_core_of = ROOT }
+				255 = { add_core_of = ROOT }
+				256 = { add_core_of = ROOT }
+				257 = { add_core_of = ROOT }
+				258 = { add_core_of = ROOT }
+				259 = { add_core_of = ROOT }
+				260 = { add_core_of = ROOT }
+				261 = { add_core_of = ROOT }
+				262 = { add_core_of = ROOT }
+				263 = { add_core_of = ROOT }
+				264 = { add_core_of = ROOT }
+				265 = { add_core_of = ROOT }
+				266 = { add_core_of = ROOT }
+				267 = { add_core_of = ROOT }
+				268 = { add_core_of = ROOT }
+				269 = { add_core_of = ROOT }
+				270 = { add_core_of = ROOT }
+				271 = { add_core_of = ROOT }
+				272 = { add_core_of = ROOT }
+				273 = { add_core_of = ROOT }
+				274 = { add_core_of = ROOT }
+				275 = { add_core_of = ROOT }
+				276 = { add_core_of = ROOT }
+				277 = { add_core_of = ROOT }
+				278 = { add_core_of = ROOT }
+				279 = { add_core_of = ROOT }
+				280 = { add_core_of = ROOT }
+				281 = { add_core_of = ROOT }
+				282 = { add_core_of = ROOT }
+				283 = { add_core_of = ROOT }
+				284 = { add_core_of = ROOT }
+				285 = { add_core_of = ROOT }
+				286 = { add_core_of = ROOT }
+				287 = { add_core_of = ROOT }
+				288 = { add_core_of = ROOT }
+				289 = { add_core_of = ROOT }
+				290 = { add_core_of = ROOT }
+				291 = { add_core_of = ROOT }
+				292 = { add_core_of = ROOT }
+				293 = { add_core_of = ROOT }
+				294 = { add_core_of = ROOT }
+				295 = { add_core_of = ROOT }
+				296 = { add_core_of = ROOT }
+				297 = { add_core_of = ROOT }
+				298 = { add_core_of = ROOT }
+				299 = { add_core_of = ROOT }
+				300 = { add_core_of = ROOT }
+				301 = { add_core_of = ROOT }
+				302 = { add_core_of = ROOT }
+				303 = { add_core_of = ROOT }
+				304 = { add_core_of = ROOT }
+				305 = { add_core_of = ROOT }
+				306 = { add_core_of = ROOT }
+				307 = { add_core_of = ROOT }
+				308 = { add_core_of = ROOT }
+				309 = { add_core_of = ROOT }
+				310 = { add_core_of = ROOT }
+				311 = { add_core_of = ROOT }
+				312 = { add_core_of = ROOT }
+				313 = { add_core_of = ROOT }
+				314 = { add_core_of = ROOT }
+				315 = { add_core_of = ROOT }
+				316 = { add_core_of = ROOT }
+				363 = { add_core_of = ROOT }
+				364 = { add_core_of = ROOT }
+				365 = { add_core_of = ROOT }
+				366 = { add_core_of = ROOT }
+				367 = { add_core_of = ROOT }
+				372 = { add_core_of = ROOT }
+				373 = { add_core_of = ROOT }
+				378 = { add_core_of = ROOT }
+				379 = { add_core_of = ROOT }
+				384 = { add_core_of = ROOT }
+				set_country_flag = kii_form_yoshino_saga_done
+				set_country_flag = kii_formed_tier1_flag
+				set_global_flag = kii_form_yoshino_saga_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_wakayama_pref = { # 和歌山 (第2段) 版図30市町村・257州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = WAK original_tag = KAN original_tag = HAS original_tag = ARD original_tag = GOB original_tag = KNK original_tag = IWD original_tag = KMN original_tag = KTG original_tag = KDY original_tag = KOY original_tag = YUA original_tag = HRG original_tag = ARK original_tag = YUR original_tag = HDK original_tag = MIH original_tag = HDG original_tag = INM original_tag = MNB original_tag = TNB original_tag = KMT original_tag = SRH original_tag = SSM original_tag = KSM original_tag = KZG original_tag = NCK original_tag = TAI original_tag = SGU original_tag = KTY original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_wakayama_pref_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag } # 県・東紀州は1国1回 (形成後は郡も出ない)
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_wakayama_pref_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_wakayama_pref_required_states_tt
+				controls_state = 1 # 加太町
+				controls_state = 2 # 東山東村
+				controls_state = 3 # 山口村
+				controls_state = 4 # 西小倉村
+				controls_state = 5 # 紀伊村
+				controls_state = 6 # 安原村
+				controls_state = 7 # 直川村
+				controls_state = 8 # 湊村
+				controls_state = 9 # 貴志村
+				controls_state = 10 # 楠見村
+				controls_state = 11 # 和佐村
+				controls_state = 12 # 有功村
+				controls_state = 13 # 紀三井寺村
+				controls_state = 14 # 西脇野村
+				controls_state = 15 # 西山東村
+				controls_state = 16 # 和歌山市
+				controls_state = 17 # 雑賀村
+				controls_state = 18 # 西和佐村
+				controls_state = 19 # 木本村
+				controls_state = 20 # 宮村
+				controls_state = 21 # 川永村
+				controls_state = 22 # 岡崎村
+				controls_state = 23 # 四箇郷村
+				controls_state = 24 # 松江村
+				controls_state = 25 # 宮前村
+				controls_state = 26 # 野崎村
+				controls_state = 27 # 三田村
+				controls_state = 28 # 和歌浦町
+				controls_state = 29 # 鳴神村
+				controls_state = 30 # 雑賀崎村
+				controls_state = 31 # 中之島村
+				controls_state = 32 # 岡町村
+				controls_state = 33 # 加茂村
+				controls_state = 34 # 巽村
+				controls_state = 35 # 南野上村
+				controls_state = 36 # 北野上村
+				controls_state = 37 # 浜中村
+				controls_state = 38 # 亀川村
+				controls_state = 39 # 大崎村
+				controls_state = 40 # 仁義村
+				controls_state = 41 # 内海村
+				controls_state = 42 # 大野村
+				controls_state = 43 # 黒江町
+				controls_state = 44 # 中野上村
+				controls_state = 45 # 日方町
+				controls_state = 46 # 塩津村
+				controls_state = 47 # 恋野村
+				controls_state = 48 # 紀見村
+				controls_state = 49 # 学文路村
+				controls_state = 50 # 隅田村
+				controls_state = 51 # 山田村
+				controls_state = 52 # 信太村
+				controls_state = 53 # 橋本町
+				controls_state = 54 # 高野口町
+				controls_state = 55 # 応其村
+				controls_state = 56 # 端場村
+				controls_state = 57 # 岸上村
+				controls_state = 58 # 箕島町
+				controls_state = 59 # 保田村
+				controls_state = 60 # 宮原村
+				controls_state = 61 # 椒村
+				controls_state = 62 # 糸我村
+				controls_state = 63 # 名田村
+				controls_state = 64 # 湯川村
+				controls_state = 65 # 塩屋村
+				controls_state = 66 # 野口村
+				controls_state = 67 # 藤田村
+				controls_state = 68 # 明神川
+				controls_state = 69 # 御坊町
+				controls_state = 70 # 龍神村
+				controls_state = 71 # 富里村
+				controls_state = 72 # 請川村
+				controls_state = 73 # 二川村
+				controls_state = 74 # 上山路村
+				controls_state = 75 # 三里村
+				controls_state = 76 # 近野村
+				controls_state = 77 # 栗栖川村
+				controls_state = 78 # 三川村
+				controls_state = 79 # 豊原村
+				controls_state = 80 # 下山路村
+				controls_state = 81 # 四村
+				controls_state = 82 # 鮎川
+				controls_state = 83 # 秋津川村
+				controls_state = 84 # 長野村
+				controls_state = 85 # 上芳養村
+				controls_state = 86 # 中山路村
+				controls_state = 87 # 上秋津村
+				controls_state = 88 # 稲成村
+				controls_state = 89 # 新庄村
+				controls_state = 90 # 三栖村
+				controls_state = 91 # 中芳養村
+				controls_state = 92 # 下芳養村
+				controls_state = 93 # 敷屋村（田辺市側）
+				controls_state = 94 # 本宮村
+				controls_state = 95 # 万呂村
+				controls_state = 96 # 湊村
+				controls_state = 97 # 西ノ谷村
+				controls_state = 98 # 下秋津村
+				controls_state = 99 # 田辺町
+				controls_state = 100 # 小口村
+				controls_state = 101 # 高田村
+				controls_state = 102 # 三津ノ村
+				controls_state = 103 # 東敷屋村
+				controls_state = 104 # 九重村
+				controls_state = 105 # 三輪崎町
+				controls_state = 106 # 玉置口村
+				controls_state = 107 # 新宮町
+				controls_state = 108 # 池田村
+				controls_state = 109 # 鞆淵村
+				controls_state = 110 # 粉河町
+				controls_state = 111 # 奥安楽川村
+				controls_state = 112 # 田中村
+				controls_state = 113 # 上名手村
+				controls_state = 114 # 安楽川村
+				controls_state = 115 # 龍門村
+				controls_state = 116 # 麻生津村
+				controls_state = 117 # 北細野村
+				controls_state = 118 # 西貴志村
+				controls_state = 119 # 調月村
+				controls_state = 120 # 東貴志村
+				controls_state = 121 # 川原村
+				controls_state = 122 # 長田村
+				controls_state = 123 # 中貴志村
+				controls_state = 124 # 丸栖村
+				controls_state = 125 # 王子村
+				controls_state = 126 # 名手町
+				controls_state = 127 # 狩宿村
+				controls_state = 128 # 山崎村
+				controls_state = 129 # 根来村
+				controls_state = 130 # 上岩出村
+				controls_state = 131 # 岩出町
+				controls_state = 132 # 東小倉村
+				controls_state = 133 # 長谷毛原村
+				controls_state = 134 # 上神野村
+				controls_state = 135 # 小川村
+				controls_state = 136 # 猿川村
+				controls_state = 137 # 東野上村
+				controls_state = 138 # 真国村
+				controls_state = 139 # 下神野村
+				controls_state = 140 # 志賀野村
+				controls_state = 141 # 南細野村
+				controls_state = 142 # 花園村
+				controls_state = 143 # 天野村
+				controls_state = 144 # 見好村
+				controls_state = 145 # 四郷村
+				controls_state = 146 # 妙寺町
+				controls_state = 147 # 笠田村
+				controls_state = 148 # 大谷村
+				controls_state = 149 # 河根村
+				controls_state = 150 # 九度山町
+				controls_state = 151 # 高野村
+				controls_state = 152 # 富貴村
+				controls_state = 153 # 湯浅町
+				controls_state = 154 # 田栖川村
+				controls_state = 155 # 津木村
+				controls_state = 156 # 南広村
+				controls_state = 157 # 広村
+				controls_state = 158 # 八幡村
+				controls_state = 159 # 石垣村
+				controls_state = 160 # 安諦村
+				controls_state = 161 # 五村
+				controls_state = 162 # 五西月村
+				controls_state = 163 # 岩倉村
+				controls_state = 164 # 鳥屋城村
+				controls_state = 165 # 田殿村
+				controls_state = 166 # 生石村
+				controls_state = 167 # 城山村
+				controls_state = 168 # 藤並村
+				controls_state = 169 # 御霊村
+				controls_state = 170 # 和田村
+				controls_state = 171 # 三尾村
+				controls_state = 172 # 松原村
+				controls_state = 173 # 東内原村
+				controls_state = 174 # 志賀村
+				controls_state = 175 # 比井崎村
+				controls_state = 176 # 西内原村
+				controls_state = 177 # 由良村
+				controls_state = 178 # 衣奈村
+				controls_state = 179 # 白崎村
+				controls_state = 180 # 真妻村
+				controls_state = 181 # 切目川村
+				controls_state = 182 # 東稲原村
+				controls_state = 183 # 切目村
+				controls_state = 184 # 印南町
+				controls_state = 185 # 高城村
+				controls_state = 186 # 上南部村
+				controls_state = 187 # 清川村
+				controls_state = 188 # 岩代村
+				controls_state = 189 # 南部町
+				controls_state = 190 # 川上村
+				controls_state = 191 # 寒川村
+				controls_state = 192 # 船着村
+				controls_state = 193 # 川中村
+				controls_state = 194 # 丹生村
+				controls_state = 195 # 早蘇村
+				controls_state = 196 # 矢田村
+				controls_state = 197 # 川添村
+				controls_state = 198 # 西三舞村
+				controls_state = 199 # 日置村
+				controls_state = 200 # 東富田村
+				controls_state = 201 # 北富田村
+				controls_state = 202 # 西富田村
+				controls_state = 203 # 瀬戸鉛山村
+				controls_state = 204 # 南富田村
+				controls_state = 205 # 生馬村
+				controls_state = 206 # 岩田村
+				controls_state = 207 # 市ノ瀬村
+				controls_state = 208 # 朝来村
+				controls_state = 209 # 下鮎川
+				controls_state = 210 # 大都河村
+				controls_state = 211 # 周参見村
+				controls_state = 212 # 佐本村
+				controls_state = 213 # 江住村
+				controls_state = 214 # 太間川
+				controls_state = 215 # 和深村
+				controls_state = 216 # 田原村
+				controls_state = 217 # 富二橋村
+				controls_state = 218 # 西向村
+				controls_state = 219 # 大島村
+				controls_state = 220 # 田並村
+				controls_state = 221 # 有田村
+				controls_state = 222 # 潮岬村
+				controls_state = 223 # 古座町
+				controls_state = 224 # 串本町
+				controls_state = 225 # 色川村
+				controls_state = 226 # 那智村
+				controls_state = 227 # 上太田村
+				controls_state = 228 # 宇久井村
+				controls_state = 229 # 下里村
+				controls_state = 230 # 下太田村
+				controls_state = 231 # 勝浦町
+				controls_state = 232 # 太地
+				controls_state = 233 # 森浦
+				controls_state = 234 # 七川村
+				controls_state = 235 # 小川村
+				controls_state = 236 # 明神村
+				controls_state = 237 # 三尾川村
+				controls_state = 238 # 高池町
+				controls_state = 239 # 下尾井
+				controls_state = 240 # 七色
+				controls_state = 241 # 竹原
+				controls_state = 242 # 小松
+				controls_state = 243 # 大沼
+				controls_state = 350 # 名倉
+				controls_state = 352 # マリーナシティ
+				controls_state = 353 # 友ヶ島
+				controls_state = 354 # 鹿島
+				controls_state = 355 # 苅藻島
+				controls_state = 356 # 黒島
+				controls_state = 368 # 龍神村南部
+				controls_state = 369 # 龍神村北部
+				controls_state = 376 # 七川村北部
+				controls_state = 377 # 七川村西部
+				controls_state = 380 # 高野村東部
+				controls_state = 381 # 高野村西部
+				controls_state = 382 # 富里村西部
+				controls_state = 383 # 富里村東部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_wakayama_pref }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_wakayama_pref_coring_states_tt
+			hidden_effect = {
+				1 = { add_core_of = ROOT }
+				2 = { add_core_of = ROOT }
+				3 = { add_core_of = ROOT }
+				4 = { add_core_of = ROOT }
+				5 = { add_core_of = ROOT }
+				6 = { add_core_of = ROOT }
+				7 = { add_core_of = ROOT }
+				8 = { add_core_of = ROOT }
+				9 = { add_core_of = ROOT }
+				10 = { add_core_of = ROOT }
+				11 = { add_core_of = ROOT }
+				12 = { add_core_of = ROOT }
+				13 = { add_core_of = ROOT }
+				14 = { add_core_of = ROOT }
+				15 = { add_core_of = ROOT }
+				16 = { add_core_of = ROOT }
+				17 = { add_core_of = ROOT }
+				18 = { add_core_of = ROOT }
+				19 = { add_core_of = ROOT }
+				20 = { add_core_of = ROOT }
+				21 = { add_core_of = ROOT }
+				22 = { add_core_of = ROOT }
+				23 = { add_core_of = ROOT }
+				24 = { add_core_of = ROOT }
+				25 = { add_core_of = ROOT }
+				26 = { add_core_of = ROOT }
+				27 = { add_core_of = ROOT }
+				28 = { add_core_of = ROOT }
+				29 = { add_core_of = ROOT }
+				30 = { add_core_of = ROOT }
+				31 = { add_core_of = ROOT }
+				32 = { add_core_of = ROOT }
+				33 = { add_core_of = ROOT }
+				34 = { add_core_of = ROOT }
+				35 = { add_core_of = ROOT }
+				36 = { add_core_of = ROOT }
+				37 = { add_core_of = ROOT }
+				38 = { add_core_of = ROOT }
+				39 = { add_core_of = ROOT }
+				40 = { add_core_of = ROOT }
+				41 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				43 = { add_core_of = ROOT }
+				44 = { add_core_of = ROOT }
+				45 = { add_core_of = ROOT }
+				46 = { add_core_of = ROOT }
+				47 = { add_core_of = ROOT }
+				48 = { add_core_of = ROOT }
+				49 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				51 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				58 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				63 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				69 = { add_core_of = ROOT }
+				70 = { add_core_of = ROOT }
+				71 = { add_core_of = ROOT }
+				72 = { add_core_of = ROOT }
+				73 = { add_core_of = ROOT }
+				74 = { add_core_of = ROOT }
+				75 = { add_core_of = ROOT }
+				76 = { add_core_of = ROOT }
+				77 = { add_core_of = ROOT }
+				78 = { add_core_of = ROOT }
+				79 = { add_core_of = ROOT }
+				80 = { add_core_of = ROOT }
+				81 = { add_core_of = ROOT }
+				82 = { add_core_of = ROOT }
+				83 = { add_core_of = ROOT }
+				84 = { add_core_of = ROOT }
+				85 = { add_core_of = ROOT }
+				86 = { add_core_of = ROOT }
+				87 = { add_core_of = ROOT }
+				88 = { add_core_of = ROOT }
+				89 = { add_core_of = ROOT }
+				90 = { add_core_of = ROOT }
+				91 = { add_core_of = ROOT }
+				92 = { add_core_of = ROOT }
+				93 = { add_core_of = ROOT }
+				94 = { add_core_of = ROOT }
+				95 = { add_core_of = ROOT }
+				96 = { add_core_of = ROOT }
+				97 = { add_core_of = ROOT }
+				98 = { add_core_of = ROOT }
+				99 = { add_core_of = ROOT }
+				100 = { add_core_of = ROOT }
+				101 = { add_core_of = ROOT }
+				102 = { add_core_of = ROOT }
+				103 = { add_core_of = ROOT }
+				104 = { add_core_of = ROOT }
+				105 = { add_core_of = ROOT }
+				106 = { add_core_of = ROOT }
+				107 = { add_core_of = ROOT }
+				108 = { add_core_of = ROOT }
+				109 = { add_core_of = ROOT }
+				110 = { add_core_of = ROOT }
+				111 = { add_core_of = ROOT }
+				112 = { add_core_of = ROOT }
+				113 = { add_core_of = ROOT }
+				114 = { add_core_of = ROOT }
+				115 = { add_core_of = ROOT }
+				116 = { add_core_of = ROOT }
+				117 = { add_core_of = ROOT }
+				118 = { add_core_of = ROOT }
+				119 = { add_core_of = ROOT }
+				120 = { add_core_of = ROOT }
+				121 = { add_core_of = ROOT }
+				122 = { add_core_of = ROOT }
+				123 = { add_core_of = ROOT }
+				124 = { add_core_of = ROOT }
+				125 = { add_core_of = ROOT }
+				126 = { add_core_of = ROOT }
+				127 = { add_core_of = ROOT }
+				128 = { add_core_of = ROOT }
+				129 = { add_core_of = ROOT }
+				130 = { add_core_of = ROOT }
+				131 = { add_core_of = ROOT }
+				132 = { add_core_of = ROOT }
+				133 = { add_core_of = ROOT }
+				134 = { add_core_of = ROOT }
+				135 = { add_core_of = ROOT }
+				136 = { add_core_of = ROOT }
+				137 = { add_core_of = ROOT }
+				138 = { add_core_of = ROOT }
+				139 = { add_core_of = ROOT }
+				140 = { add_core_of = ROOT }
+				141 = { add_core_of = ROOT }
+				142 = { add_core_of = ROOT }
+				143 = { add_core_of = ROOT }
+				144 = { add_core_of = ROOT }
+				145 = { add_core_of = ROOT }
+				146 = { add_core_of = ROOT }
+				147 = { add_core_of = ROOT }
+				148 = { add_core_of = ROOT }
+				149 = { add_core_of = ROOT }
+				150 = { add_core_of = ROOT }
+				151 = { add_core_of = ROOT }
+				152 = { add_core_of = ROOT }
+				153 = { add_core_of = ROOT }
+				154 = { add_core_of = ROOT }
+				155 = { add_core_of = ROOT }
+				156 = { add_core_of = ROOT }
+				157 = { add_core_of = ROOT }
+				158 = { add_core_of = ROOT }
+				159 = { add_core_of = ROOT }
+				160 = { add_core_of = ROOT }
+				161 = { add_core_of = ROOT }
+				162 = { add_core_of = ROOT }
+				163 = { add_core_of = ROOT }
+				164 = { add_core_of = ROOT }
+				165 = { add_core_of = ROOT }
+				166 = { add_core_of = ROOT }
+				167 = { add_core_of = ROOT }
+				168 = { add_core_of = ROOT }
+				169 = { add_core_of = ROOT }
+				170 = { add_core_of = ROOT }
+				171 = { add_core_of = ROOT }
+				172 = { add_core_of = ROOT }
+				173 = { add_core_of = ROOT }
+				174 = { add_core_of = ROOT }
+				175 = { add_core_of = ROOT }
+				176 = { add_core_of = ROOT }
+				177 = { add_core_of = ROOT }
+				178 = { add_core_of = ROOT }
+				179 = { add_core_of = ROOT }
+				180 = { add_core_of = ROOT }
+				181 = { add_core_of = ROOT }
+				182 = { add_core_of = ROOT }
+				183 = { add_core_of = ROOT }
+				184 = { add_core_of = ROOT }
+				185 = { add_core_of = ROOT }
+				186 = { add_core_of = ROOT }
+				187 = { add_core_of = ROOT }
+				188 = { add_core_of = ROOT }
+				189 = { add_core_of = ROOT }
+				190 = { add_core_of = ROOT }
+				191 = { add_core_of = ROOT }
+				192 = { add_core_of = ROOT }
+				193 = { add_core_of = ROOT }
+				194 = { add_core_of = ROOT }
+				195 = { add_core_of = ROOT }
+				196 = { add_core_of = ROOT }
+				197 = { add_core_of = ROOT }
+				198 = { add_core_of = ROOT }
+				199 = { add_core_of = ROOT }
+				200 = { add_core_of = ROOT }
+				201 = { add_core_of = ROOT }
+				202 = { add_core_of = ROOT }
+				203 = { add_core_of = ROOT }
+				204 = { add_core_of = ROOT }
+				205 = { add_core_of = ROOT }
+				206 = { add_core_of = ROOT }
+				207 = { add_core_of = ROOT }
+				208 = { add_core_of = ROOT }
+				209 = { add_core_of = ROOT }
+				210 = { add_core_of = ROOT }
+				211 = { add_core_of = ROOT }
+				212 = { add_core_of = ROOT }
+				213 = { add_core_of = ROOT }
+				214 = { add_core_of = ROOT }
+				215 = { add_core_of = ROOT }
+				216 = { add_core_of = ROOT }
+				217 = { add_core_of = ROOT }
+				218 = { add_core_of = ROOT }
+				219 = { add_core_of = ROOT }
+				220 = { add_core_of = ROOT }
+				221 = { add_core_of = ROOT }
+				222 = { add_core_of = ROOT }
+				223 = { add_core_of = ROOT }
+				224 = { add_core_of = ROOT }
+				225 = { add_core_of = ROOT }
+				226 = { add_core_of = ROOT }
+				227 = { add_core_of = ROOT }
+				228 = { add_core_of = ROOT }
+				229 = { add_core_of = ROOT }
+				230 = { add_core_of = ROOT }
+				231 = { add_core_of = ROOT }
+				232 = { add_core_of = ROOT }
+				233 = { add_core_of = ROOT }
+				234 = { add_core_of = ROOT }
+				235 = { add_core_of = ROOT }
+				236 = { add_core_of = ROOT }
+				237 = { add_core_of = ROOT }
+				238 = { add_core_of = ROOT }
+				239 = { add_core_of = ROOT }
+				240 = { add_core_of = ROOT }
+				241 = { add_core_of = ROOT }
+				242 = { add_core_of = ROOT }
+				243 = { add_core_of = ROOT }
+				350 = { add_core_of = ROOT }
+				352 = { add_core_of = ROOT }
+				353 = { add_core_of = ROOT }
+				354 = { add_core_of = ROOT }
+				355 = { add_core_of = ROOT }
+				356 = { add_core_of = ROOT }
+				368 = { add_core_of = ROOT }
+				369 = { add_core_of = ROOT }
+				376 = { add_core_of = ROOT }
+				377 = { add_core_of = ROOT }
+				380 = { add_core_of = ROOT }
+				381 = { add_core_of = ROOT }
+				382 = { add_core_of = ROOT }
+				383 = { add_core_of = ROOT }
+				set_country_flag = kii_form_wakayama_pref_done
+				set_country_flag = kii_formed_tier2_flag
+				set_global_flag = kii_form_wakayama_pref_flag
+			}
+			add_stability = 0.1
+			add_war_support = 0.05
+			hidden_effect = { news_event = { id = kii_generic.11 hours = 6 } }
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_higashikishu = { # 東紀州 (第2段) 版図5市町村・38州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = KMA original_tag = MHM original_tag = KIH original_tag = OWS original_tag = KHK original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_higashikishu_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag } # 県・東紀州は1国1回 (形成後は郡も出ない)
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_higashikishu_flag }
+			NOT = { has_country_flag = kii_formed_tier2_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_higashikishu_required_states_tt
+				controls_state = 317 # 尾鷲町
+				controls_state = 318 # 南輪内村
+				controls_state = 319 # 北輪内村
+				controls_state = 320 # 九鬼村
+				controls_state = 321 # 須賀利村
+				controls_state = 322 # 飛鳥村
+				controls_state = 323 # 神川村
+				controls_state = 324 # 入鹿村
+				controls_state = 325 # 五郷村
+				controls_state = 326 # 上川村
+				controls_state = 327 # 有井村
+				controls_state = 328 # 新鹿村
+				controls_state = 329 # 西山村
+				controls_state = 330 # 荒坂村
+				controls_state = 331 # 泊村
+				controls_state = 332 # 北神志山村
+				controls_state = 333 # 木本町
+				controls_state = 334 # 相賀村
+				controls_state = 335 # 赤羽村
+				controls_state = 336 # 二郷村
+				controls_state = 337 # 三野瀬村
+				controls_state = 338 # 引本町
+				controls_state = 339 # 船津村
+				controls_state = 340 # 長島町
+				controls_state = 341 # 桂城村
+				controls_state = 342 # 尾呂志村
+				controls_state = 343 # 市木村
+				controls_state = 344 # 南神志山村
+				controls_state = 345 # 阿田和村
+				controls_state = 346 # 御船村
+				controls_state = 347 # 相野谷村
+				controls_state = 348 # 井田村
+				controls_state = 349 # 鵜殿村
+				controls_state = 357 # 佐波留島
+				controls_state = 370 # 相賀村北東部
+				controls_state = 371 # 相賀村西部
+				controls_state = 374 # 尾鷲町南部
+				controls_state = 375 # 尾鷲町北西部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_higashikishu }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_higashikishu_coring_states_tt
+			hidden_effect = {
+				317 = { add_core_of = ROOT }
+				318 = { add_core_of = ROOT }
+				319 = { add_core_of = ROOT }
+				320 = { add_core_of = ROOT }
+				321 = { add_core_of = ROOT }
+				322 = { add_core_of = ROOT }
+				323 = { add_core_of = ROOT }
+				324 = { add_core_of = ROOT }
+				325 = { add_core_of = ROOT }
+				326 = { add_core_of = ROOT }
+				327 = { add_core_of = ROOT }
+				328 = { add_core_of = ROOT }
+				329 = { add_core_of = ROOT }
+				330 = { add_core_of = ROOT }
+				331 = { add_core_of = ROOT }
+				332 = { add_core_of = ROOT }
+				333 = { add_core_of = ROOT }
+				334 = { add_core_of = ROOT }
+				335 = { add_core_of = ROOT }
+				336 = { add_core_of = ROOT }
+				337 = { add_core_of = ROOT }
+				338 = { add_core_of = ROOT }
+				339 = { add_core_of = ROOT }
+				340 = { add_core_of = ROOT }
+				341 = { add_core_of = ROOT }
+				342 = { add_core_of = ROOT }
+				343 = { add_core_of = ROOT }
+				344 = { add_core_of = ROOT }
+				345 = { add_core_of = ROOT }
+				346 = { add_core_of = ROOT }
+				347 = { add_core_of = ROOT }
+				348 = { add_core_of = ROOT }
+				349 = { add_core_of = ROOT }
+				357 = { add_core_of = ROOT }
+				370 = { add_core_of = ROOT }
+				371 = { add_core_of = ROOT }
+				374 = { add_core_of = ROOT }
+				375 = { add_core_of = ROOT }
+				set_country_flag = kii_form_higashikishu_done
+				set_country_flag = kii_formed_tier2_flag
+				set_global_flag = kii_form_higashikishu_flag
+			}
+			add_stability = 0.1
+			add_war_support = 0.05
+			hidden_effect = { news_event = { id = kii_generic.11 hours = 6 } }
+		}
+		ai_will_do = { factor = 200 }
+	}
+	# 旧郡の中核州化 (2026-12-16ユーザー指示)。郡形成後に旧郡範囲を支配したら中核化できる。
+	# 旧郡範囲は1879年 (海草郡は1896年) 発足時の郡域を州単位で写したもの。州の一部だけが旧郡だった区域は含めない。海草郡は和歌山市を除く (2026-12-16ユーザー指示)。
+	# 伊都・有田・日高・北牟婁・吉野は現在の版図が旧郡範囲を州単位で含むため追加分なし。和歌山市 (WAK) は郡形成・旧郡中核化とも対象外。
+	kii_form_kii_peninsula = { # 紀伊半島 (第3段) 版図47市町村・378州
+		icon = generic_form_nation
+		allowed = {
+			OR = { original_tag = WAK original_tag = KAN original_tag = HAS original_tag = ARD original_tag = GOB original_tag = KNK original_tag = IWD original_tag = KMN original_tag = KTG original_tag = KDY original_tag = KOY original_tag = YUA original_tag = HRG original_tag = ARK original_tag = YUR original_tag = HDK original_tag = MIH original_tag = HDG original_tag = INM original_tag = MNB original_tag = TNB original_tag = KMT original_tag = SRH original_tag = SSM original_tag = KSM original_tag = KZG original_tag = NCK original_tag = TAI original_tag = SGU original_tag = KTY original_tag = KMA original_tag = MHM original_tag = KIH original_tag = OWS original_tag = KHK original_tag = GOJ original_tag = YSN original_tag = OYD original_tag = SMC original_tag = KKM original_tag = KWK original_tag = KRT original_tag = SKY original_tag = TNK original_tag = TTG original_tag = NSG original_tag = HGY original_tag = SHM original_tag = NGM original_tag = MST original_tag = UTD original_tag = KKW original_tag = NKA original_tag = MYM original_tag = KGW original_tag = KNG original_tag = HZN original_tag = KIB original_tag = KNY original_tag = SMZ original_tag = KWB original_tag = NKT original_tag = MIY original_tag = RYJ original_tag = NNB original_tag = NNK original_tag = NKH original_tag = OTN original_tag = HKW original_tag = KZA original_tag = KMG original_tag = HNG original_tag = KNS original_tag = MYA original_tag = KIW original_tag = UDN original_tag = NSY original_tag = OTY }
+		}
+		visible = {
+			NOT = { has_global_flag = kii_form_kii_peninsula_flag }
+		}
+		available = {
+			NOT = { has_global_flag = kii_form_kii_peninsula_flag }
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_kii_peninsula_required_states_tt
+				controls_state = 1 # 加太町
+				controls_state = 2 # 東山東村
+				controls_state = 3 # 山口村
+				controls_state = 4 # 西小倉村
+				controls_state = 5 # 紀伊村
+				controls_state = 6 # 安原村
+				controls_state = 7 # 直川村
+				controls_state = 8 # 湊村
+				controls_state = 9 # 貴志村
+				controls_state = 10 # 楠見村
+				controls_state = 11 # 和佐村
+				controls_state = 12 # 有功村
+				controls_state = 13 # 紀三井寺村
+				controls_state = 14 # 西脇野村
+				controls_state = 15 # 西山東村
+				controls_state = 16 # 和歌山市
+				controls_state = 17 # 雑賀村
+				controls_state = 18 # 西和佐村
+				controls_state = 19 # 木本村
+				controls_state = 20 # 宮村
+				controls_state = 21 # 川永村
+				controls_state = 22 # 岡崎村
+				controls_state = 23 # 四箇郷村
+				controls_state = 24 # 松江村
+				controls_state = 25 # 宮前村
+				controls_state = 26 # 野崎村
+				controls_state = 27 # 三田村
+				controls_state = 28 # 和歌浦町
+				controls_state = 29 # 鳴神村
+				controls_state = 30 # 雑賀崎村
+				controls_state = 31 # 中之島村
+				controls_state = 32 # 岡町村
+				controls_state = 33 # 加茂村
+				controls_state = 34 # 巽村
+				controls_state = 35 # 南野上村
+				controls_state = 36 # 北野上村
+				controls_state = 37 # 浜中村
+				controls_state = 38 # 亀川村
+				controls_state = 39 # 大崎村
+				controls_state = 40 # 仁義村
+				controls_state = 41 # 内海村
+				controls_state = 42 # 大野村
+				controls_state = 43 # 黒江町
+				controls_state = 44 # 中野上村
+				controls_state = 45 # 日方町
+				controls_state = 46 # 塩津村
+				controls_state = 47 # 恋野村
+				controls_state = 48 # 紀見村
+				controls_state = 49 # 学文路村
+				controls_state = 50 # 隅田村
+				controls_state = 51 # 山田村
+				controls_state = 52 # 信太村
+				controls_state = 53 # 橋本町
+				controls_state = 54 # 高野口町
+				controls_state = 55 # 応其村
+				controls_state = 56 # 端場村
+				controls_state = 57 # 岸上村
+				controls_state = 58 # 箕島町
+				controls_state = 59 # 保田村
+				controls_state = 60 # 宮原村
+				controls_state = 61 # 椒村
+				controls_state = 62 # 糸我村
+				controls_state = 63 # 名田村
+				controls_state = 64 # 湯川村
+				controls_state = 65 # 塩屋村
+				controls_state = 66 # 野口村
+				controls_state = 67 # 藤田村
+				controls_state = 68 # 明神川
+				controls_state = 69 # 御坊町
+				controls_state = 70 # 龍神村
+				controls_state = 71 # 富里村
+				controls_state = 72 # 請川村
+				controls_state = 73 # 二川村
+				controls_state = 74 # 上山路村
+				controls_state = 75 # 三里村
+				controls_state = 76 # 近野村
+				controls_state = 77 # 栗栖川村
+				controls_state = 78 # 三川村
+				controls_state = 79 # 豊原村
+				controls_state = 80 # 下山路村
+				controls_state = 81 # 四村
+				controls_state = 82 # 鮎川
+				controls_state = 83 # 秋津川村
+				controls_state = 84 # 長野村
+				controls_state = 85 # 上芳養村
+				controls_state = 86 # 中山路村
+				controls_state = 87 # 上秋津村
+				controls_state = 88 # 稲成村
+				controls_state = 89 # 新庄村
+				controls_state = 90 # 三栖村
+				controls_state = 91 # 中芳養村
+				controls_state = 92 # 下芳養村
+				controls_state = 93 # 敷屋村（田辺市側）
+				controls_state = 94 # 本宮村
+				controls_state = 95 # 万呂村
+				controls_state = 96 # 湊村
+				controls_state = 97 # 西ノ谷村
+				controls_state = 98 # 下秋津村
+				controls_state = 99 # 田辺町
+				controls_state = 100 # 小口村
+				controls_state = 101 # 高田村
+				controls_state = 102 # 三津ノ村
+				controls_state = 103 # 東敷屋村
+				controls_state = 104 # 九重村
+				controls_state = 105 # 三輪崎町
+				controls_state = 106 # 玉置口村
+				controls_state = 107 # 新宮町
+				controls_state = 108 # 池田村
+				controls_state = 109 # 鞆淵村
+				controls_state = 110 # 粉河町
+				controls_state = 111 # 奥安楽川村
+				controls_state = 112 # 田中村
+				controls_state = 113 # 上名手村
+				controls_state = 114 # 安楽川村
+				controls_state = 115 # 龍門村
+				controls_state = 116 # 麻生津村
+				controls_state = 117 # 北細野村
+				controls_state = 118 # 西貴志村
+				controls_state = 119 # 調月村
+				controls_state = 120 # 東貴志村
+				controls_state = 121 # 川原村
+				controls_state = 122 # 長田村
+				controls_state = 123 # 中貴志村
+				controls_state = 124 # 丸栖村
+				controls_state = 125 # 王子村
+				controls_state = 126 # 名手町
+				controls_state = 127 # 狩宿村
+				controls_state = 128 # 山崎村
+				controls_state = 129 # 根来村
+				controls_state = 130 # 上岩出村
+				controls_state = 131 # 岩出町
+				controls_state = 132 # 東小倉村
+				controls_state = 133 # 長谷毛原村
+				controls_state = 134 # 上神野村
+				controls_state = 135 # 小川村
+				controls_state = 136 # 猿川村
+				controls_state = 137 # 東野上村
+				controls_state = 138 # 真国村
+				controls_state = 139 # 下神野村
+				controls_state = 140 # 志賀野村
+				controls_state = 141 # 南細野村
+				controls_state = 142 # 花園村
+				controls_state = 143 # 天野村
+				controls_state = 144 # 見好村
+				controls_state = 145 # 四郷村
+				controls_state = 146 # 妙寺町
+				controls_state = 147 # 笠田村
+				controls_state = 148 # 大谷村
+				controls_state = 149 # 河根村
+				controls_state = 150 # 九度山町
+				controls_state = 151 # 高野村
+				controls_state = 152 # 富貴村
+				controls_state = 153 # 湯浅町
+				controls_state = 154 # 田栖川村
+				controls_state = 155 # 津木村
+				controls_state = 156 # 南広村
+				controls_state = 157 # 広村
+				controls_state = 158 # 八幡村
+				controls_state = 159 # 石垣村
+				controls_state = 160 # 安諦村
+				controls_state = 161 # 五村
+				controls_state = 162 # 五西月村
+				controls_state = 163 # 岩倉村
+				controls_state = 164 # 鳥屋城村
+				controls_state = 165 # 田殿村
+				controls_state = 166 # 生石村
+				controls_state = 167 # 城山村
+				controls_state = 168 # 藤並村
+				controls_state = 169 # 御霊村
+				controls_state = 170 # 和田村
+				controls_state = 171 # 三尾村
+				controls_state = 172 # 松原村
+				controls_state = 173 # 東内原村
+				controls_state = 174 # 志賀村
+				controls_state = 175 # 比井崎村
+				controls_state = 176 # 西内原村
+				controls_state = 177 # 由良村
+				controls_state = 178 # 衣奈村
+				controls_state = 179 # 白崎村
+				controls_state = 180 # 真妻村
+				controls_state = 181 # 切目川村
+				controls_state = 182 # 東稲原村
+				controls_state = 183 # 切目村
+				controls_state = 184 # 印南町
+				controls_state = 185 # 高城村
+				controls_state = 186 # 上南部村
+				controls_state = 187 # 清川村
+				controls_state = 188 # 岩代村
+				controls_state = 189 # 南部町
+				controls_state = 190 # 川上村
+				controls_state = 191 # 寒川村
+				controls_state = 192 # 船着村
+				controls_state = 193 # 川中村
+				controls_state = 194 # 丹生村
+				controls_state = 195 # 早蘇村
+				controls_state = 196 # 矢田村
+				controls_state = 197 # 川添村
+				controls_state = 198 # 西三舞村
+				controls_state = 199 # 日置村
+				controls_state = 200 # 東富田村
+				controls_state = 201 # 北富田村
+				controls_state = 202 # 西富田村
+				controls_state = 203 # 瀬戸鉛山村
+				controls_state = 204 # 南富田村
+				controls_state = 205 # 生馬村
+				controls_state = 206 # 岩田村
+				controls_state = 207 # 市ノ瀬村
+				controls_state = 208 # 朝来村
+				controls_state = 209 # 下鮎川
+				controls_state = 210 # 大都河村
+				controls_state = 211 # 周参見村
+				controls_state = 212 # 佐本村
+				controls_state = 213 # 江住村
+				controls_state = 214 # 太間川
+				controls_state = 215 # 和深村
+				controls_state = 216 # 田原村
+				controls_state = 217 # 富二橋村
+				controls_state = 218 # 西向村
+				controls_state = 219 # 大島村
+				controls_state = 220 # 田並村
+				controls_state = 221 # 有田村
+				controls_state = 222 # 潮岬村
+				controls_state = 223 # 古座町
+				controls_state = 224 # 串本町
+				controls_state = 225 # 色川村
+				controls_state = 226 # 那智村
+				controls_state = 227 # 上太田村
+				controls_state = 228 # 宇久井村
+				controls_state = 229 # 下里村
+				controls_state = 230 # 下太田村
+				controls_state = 231 # 勝浦町
+				controls_state = 232 # 太地
+				controls_state = 233 # 森浦
+				controls_state = 234 # 七川村
+				controls_state = 235 # 小川村
+				controls_state = 236 # 明神村
+				controls_state = 237 # 三尾川村
+				controls_state = 238 # 高池町
+				controls_state = 239 # 下尾井
+				controls_state = 240 # 七色
+				controls_state = 241 # 竹原
+				controls_state = 242 # 小松
+				controls_state = 243 # 大沼
+				controls_state = 244 # 大塔村
+				controls_state = 245 # 宗桧村
+				controls_state = 246 # 白銀村
+				controls_state = 247 # 阪合部村
+				controls_state = 248 # 賀名生村
+				controls_state = 249 # 牧野村
+				controls_state = 250 # 宇智村
+				controls_state = 251 # 北宇智村
+				controls_state = 252 # 南阿太村
+				controls_state = 253 # 西大阿太村
+				controls_state = 254 # 南宇智村
+				controls_state = 255 # 野原村
+				controls_state = 256 # 五條町
+				controls_state = 257 # 龍門村
+				controls_state = 258 # 中龍門村
+				controls_state = 259 # 吉野村
+				controls_state = 260 # 中荘村
+				controls_state = 261 # 国樔村
+				controls_state = 262 # 上市町
+				controls_state = 263 # 大淀村
+				controls_state = 264 # 佐名伝
+				controls_state = 265 # 下市町
+				controls_state = 266 # 秋野村
+				controls_state = 267 # 丹生村
+				controls_state = 268 # 東ノ川
+				controls_state = 269 # 白川
+				controls_state = 270 # 小橡
+				controls_state = 271 # 西原
+				controls_state = 272 # 河合
+				controls_state = 273 # 白川渡
+				controls_state = 274 # 入之波
+				controls_state = 275 # 瀬戸
+				controls_state = 276 # 高原
+				controls_state = 277 # 井光
+				controls_state = 278 # 下多古
+				controls_state = 279 # 伯母谷
+				controls_state = 280 # 大滝
+				controls_state = 281 # 中奥
+				controls_state = 282 # 東川
+				controls_state = 283 # 赤滝
+				controls_state = 284 # 槙尾
+				controls_state = 285 # 笠木
+				controls_state = 286 # 中戸
+				controls_state = 287 # 粟飯谷
+				controls_state = 288 # 脇川
+				controls_state = 289 # 上池原
+				controls_state = 290 # 下桑原
+				controls_state = 291 # 浦向
+				controls_state = 292 # 大瀬
+				controls_state = 293 # 池峰
+				controls_state = 294 # 寺垣内
+				controls_state = 295 # 洞川
+				controls_state = 296 # 北角
+				controls_state = 297 # 和田
+				controls_state = 298 # 坪内
+				controls_state = 299 # 広瀬
+				controls_state = 300 # 川合
+				controls_state = 301 # 塩野
+				controls_state = 302 # 北十津川村
+				controls_state = 303 # 西十津川村
+				controls_state = 304 # 十津川花園村
+				controls_state = 305 # 東十津川村
+				controls_state = 306 # 中十津川村
+				controls_state = 307 # 南十津川村
+				controls_state = 308 # 北股
+				controls_state = 309 # 池津川
+				controls_state = 310 # 北今西
+				controls_state = 311 # 檜股
+				controls_state = 312 # 弓手原
+				controls_state = 313 # 中津川
+				controls_state = 314 # 高見村
+				controls_state = 315 # 四郷村
+				controls_state = 316 # 小川村
+				controls_state = 317 # 尾鷲町
+				controls_state = 318 # 南輪内村
+				controls_state = 319 # 北輪内村
+				controls_state = 320 # 九鬼村
+				controls_state = 321 # 須賀利村
+				controls_state = 322 # 飛鳥村
+				controls_state = 323 # 神川村
+				controls_state = 324 # 入鹿村
+				controls_state = 325 # 五郷村
+				controls_state = 326 # 上川村
+				controls_state = 327 # 有井村
+				controls_state = 328 # 新鹿村
+				controls_state = 329 # 西山村
+				controls_state = 330 # 荒坂村
+				controls_state = 331 # 泊村
+				controls_state = 332 # 北神志山村
+				controls_state = 333 # 木本町
+				controls_state = 334 # 相賀村
+				controls_state = 335 # 赤羽村
+				controls_state = 336 # 二郷村
+				controls_state = 337 # 三野瀬村
+				controls_state = 338 # 引本町
+				controls_state = 339 # 船津村
+				controls_state = 340 # 長島町
+				controls_state = 341 # 桂城村
+				controls_state = 342 # 尾呂志村
+				controls_state = 343 # 市木村
+				controls_state = 344 # 南神志山村
+				controls_state = 345 # 阿田和村
+				controls_state = 346 # 御船村
+				controls_state = 347 # 相野谷村
+				controls_state = 348 # 井田村
+				controls_state = 349 # 鵜殿村
+				controls_state = 350 # 名倉
+				controls_state = 352 # マリーナシティ
+				controls_state = 353 # 友ヶ島
+				controls_state = 354 # 鹿島
+				controls_state = 355 # 苅藻島
+				controls_state = 356 # 黒島
+				controls_state = 357 # 佐波留島
+				controls_state = 363 # 北十津川村南西部
+				controls_state = 364 # 北十津川村西部
+				controls_state = 365 # 北十津川村東部
+				controls_state = 366 # 西十津川村北部
+				controls_state = 367 # 西十津川村南西部
+				controls_state = 368 # 龍神村南部
+				controls_state = 369 # 龍神村北部
+				controls_state = 370 # 相賀村北東部
+				controls_state = 371 # 相賀村西部
+				controls_state = 372 # 大塔村南西部
+				controls_state = 373 # 大塔村東部
+				controls_state = 374 # 尾鷲町南部
+				controls_state = 375 # 尾鷲町北西部
+				controls_state = 376 # 七川村北部
+				controls_state = 377 # 七川村西部
+				controls_state = 378 # 十津川花園村南部
+				controls_state = 379 # 十津川花園村東部
+				controls_state = 380 # 高野村東部
+				controls_state = 381 # 高野村西部
+				controls_state = 382 # 富里村西部
+				controls_state = 383 # 富里村東部
+				controls_state = 384 # 東十津川村北東部
+			}
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = kii_cosmetic_pending_kii_peninsula }
+			country_event = { id = kii_formable.1 hours = 1 } # 国名・国旗の選択イベント (中核州化はどちらでも行う)
+			custom_effect_tooltip = kii_form_kii_peninsula_coring_states_tt
+			hidden_effect = {
+				1 = { add_core_of = ROOT }
+				2 = { add_core_of = ROOT }
+				3 = { add_core_of = ROOT }
+				4 = { add_core_of = ROOT }
+				5 = { add_core_of = ROOT }
+				6 = { add_core_of = ROOT }
+				7 = { add_core_of = ROOT }
+				8 = { add_core_of = ROOT }
+				9 = { add_core_of = ROOT }
+				10 = { add_core_of = ROOT }
+				11 = { add_core_of = ROOT }
+				12 = { add_core_of = ROOT }
+				13 = { add_core_of = ROOT }
+				14 = { add_core_of = ROOT }
+				15 = { add_core_of = ROOT }
+				16 = { add_core_of = ROOT }
+				17 = { add_core_of = ROOT }
+				18 = { add_core_of = ROOT }
+				19 = { add_core_of = ROOT }
+				20 = { add_core_of = ROOT }
+				21 = { add_core_of = ROOT }
+				22 = { add_core_of = ROOT }
+				23 = { add_core_of = ROOT }
+				24 = { add_core_of = ROOT }
+				25 = { add_core_of = ROOT }
+				26 = { add_core_of = ROOT }
+				27 = { add_core_of = ROOT }
+				28 = { add_core_of = ROOT }
+				29 = { add_core_of = ROOT }
+				30 = { add_core_of = ROOT }
+				31 = { add_core_of = ROOT }
+				32 = { add_core_of = ROOT }
+				33 = { add_core_of = ROOT }
+				34 = { add_core_of = ROOT }
+				35 = { add_core_of = ROOT }
+				36 = { add_core_of = ROOT }
+				37 = { add_core_of = ROOT }
+				38 = { add_core_of = ROOT }
+				39 = { add_core_of = ROOT }
+				40 = { add_core_of = ROOT }
+				41 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				43 = { add_core_of = ROOT }
+				44 = { add_core_of = ROOT }
+				45 = { add_core_of = ROOT }
+				46 = { add_core_of = ROOT }
+				47 = { add_core_of = ROOT }
+				48 = { add_core_of = ROOT }
+				49 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				51 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				58 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				63 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				69 = { add_core_of = ROOT }
+				70 = { add_core_of = ROOT }
+				71 = { add_core_of = ROOT }
+				72 = { add_core_of = ROOT }
+				73 = { add_core_of = ROOT }
+				74 = { add_core_of = ROOT }
+				75 = { add_core_of = ROOT }
+				76 = { add_core_of = ROOT }
+				77 = { add_core_of = ROOT }
+				78 = { add_core_of = ROOT }
+				79 = { add_core_of = ROOT }
+				80 = { add_core_of = ROOT }
+				81 = { add_core_of = ROOT }
+				82 = { add_core_of = ROOT }
+				83 = { add_core_of = ROOT }
+				84 = { add_core_of = ROOT }
+				85 = { add_core_of = ROOT }
+				86 = { add_core_of = ROOT }
+				87 = { add_core_of = ROOT }
+				88 = { add_core_of = ROOT }
+				89 = { add_core_of = ROOT }
+				90 = { add_core_of = ROOT }
+				91 = { add_core_of = ROOT }
+				92 = { add_core_of = ROOT }
+				93 = { add_core_of = ROOT }
+				94 = { add_core_of = ROOT }
+				95 = { add_core_of = ROOT }
+				96 = { add_core_of = ROOT }
+				97 = { add_core_of = ROOT }
+				98 = { add_core_of = ROOT }
+				99 = { add_core_of = ROOT }
+				100 = { add_core_of = ROOT }
+				101 = { add_core_of = ROOT }
+				102 = { add_core_of = ROOT }
+				103 = { add_core_of = ROOT }
+				104 = { add_core_of = ROOT }
+				105 = { add_core_of = ROOT }
+				106 = { add_core_of = ROOT }
+				107 = { add_core_of = ROOT }
+				108 = { add_core_of = ROOT }
+				109 = { add_core_of = ROOT }
+				110 = { add_core_of = ROOT }
+				111 = { add_core_of = ROOT }
+				112 = { add_core_of = ROOT }
+				113 = { add_core_of = ROOT }
+				114 = { add_core_of = ROOT }
+				115 = { add_core_of = ROOT }
+				116 = { add_core_of = ROOT }
+				117 = { add_core_of = ROOT }
+				118 = { add_core_of = ROOT }
+				119 = { add_core_of = ROOT }
+				120 = { add_core_of = ROOT }
+				121 = { add_core_of = ROOT }
+				122 = { add_core_of = ROOT }
+				123 = { add_core_of = ROOT }
+				124 = { add_core_of = ROOT }
+				125 = { add_core_of = ROOT }
+				126 = { add_core_of = ROOT }
+				127 = { add_core_of = ROOT }
+				128 = { add_core_of = ROOT }
+				129 = { add_core_of = ROOT }
+				130 = { add_core_of = ROOT }
+				131 = { add_core_of = ROOT }
+				132 = { add_core_of = ROOT }
+				133 = { add_core_of = ROOT }
+				134 = { add_core_of = ROOT }
+				135 = { add_core_of = ROOT }
+				136 = { add_core_of = ROOT }
+				137 = { add_core_of = ROOT }
+				138 = { add_core_of = ROOT }
+				139 = { add_core_of = ROOT }
+				140 = { add_core_of = ROOT }
+				141 = { add_core_of = ROOT }
+				142 = { add_core_of = ROOT }
+				143 = { add_core_of = ROOT }
+				144 = { add_core_of = ROOT }
+				145 = { add_core_of = ROOT }
+				146 = { add_core_of = ROOT }
+				147 = { add_core_of = ROOT }
+				148 = { add_core_of = ROOT }
+				149 = { add_core_of = ROOT }
+				150 = { add_core_of = ROOT }
+				151 = { add_core_of = ROOT }
+				152 = { add_core_of = ROOT }
+				153 = { add_core_of = ROOT }
+				154 = { add_core_of = ROOT }
+				155 = { add_core_of = ROOT }
+				156 = { add_core_of = ROOT }
+				157 = { add_core_of = ROOT }
+				158 = { add_core_of = ROOT }
+				159 = { add_core_of = ROOT }
+				160 = { add_core_of = ROOT }
+				161 = { add_core_of = ROOT }
+				162 = { add_core_of = ROOT }
+				163 = { add_core_of = ROOT }
+				164 = { add_core_of = ROOT }
+				165 = { add_core_of = ROOT }
+				166 = { add_core_of = ROOT }
+				167 = { add_core_of = ROOT }
+				168 = { add_core_of = ROOT }
+				169 = { add_core_of = ROOT }
+				170 = { add_core_of = ROOT }
+				171 = { add_core_of = ROOT }
+				172 = { add_core_of = ROOT }
+				173 = { add_core_of = ROOT }
+				174 = { add_core_of = ROOT }
+				175 = { add_core_of = ROOT }
+				176 = { add_core_of = ROOT }
+				177 = { add_core_of = ROOT }
+				178 = { add_core_of = ROOT }
+				179 = { add_core_of = ROOT }
+				180 = { add_core_of = ROOT }
+				181 = { add_core_of = ROOT }
+				182 = { add_core_of = ROOT }
+				183 = { add_core_of = ROOT }
+				184 = { add_core_of = ROOT }
+				185 = { add_core_of = ROOT }
+				186 = { add_core_of = ROOT }
+				187 = { add_core_of = ROOT }
+				188 = { add_core_of = ROOT }
+				189 = { add_core_of = ROOT }
+				190 = { add_core_of = ROOT }
+				191 = { add_core_of = ROOT }
+				192 = { add_core_of = ROOT }
+				193 = { add_core_of = ROOT }
+				194 = { add_core_of = ROOT }
+				195 = { add_core_of = ROOT }
+				196 = { add_core_of = ROOT }
+				197 = { add_core_of = ROOT }
+				198 = { add_core_of = ROOT }
+				199 = { add_core_of = ROOT }
+				200 = { add_core_of = ROOT }
+				201 = { add_core_of = ROOT }
+				202 = { add_core_of = ROOT }
+				203 = { add_core_of = ROOT }
+				204 = { add_core_of = ROOT }
+				205 = { add_core_of = ROOT }
+				206 = { add_core_of = ROOT }
+				207 = { add_core_of = ROOT }
+				208 = { add_core_of = ROOT }
+				209 = { add_core_of = ROOT }
+				210 = { add_core_of = ROOT }
+				211 = { add_core_of = ROOT }
+				212 = { add_core_of = ROOT }
+				213 = { add_core_of = ROOT }
+				214 = { add_core_of = ROOT }
+				215 = { add_core_of = ROOT }
+				216 = { add_core_of = ROOT }
+				217 = { add_core_of = ROOT }
+				218 = { add_core_of = ROOT }
+				219 = { add_core_of = ROOT }
+				220 = { add_core_of = ROOT }
+				221 = { add_core_of = ROOT }
+				222 = { add_core_of = ROOT }
+				223 = { add_core_of = ROOT }
+				224 = { add_core_of = ROOT }
+				225 = { add_core_of = ROOT }
+				226 = { add_core_of = ROOT }
+				227 = { add_core_of = ROOT }
+				228 = { add_core_of = ROOT }
+				229 = { add_core_of = ROOT }
+				230 = { add_core_of = ROOT }
+				231 = { add_core_of = ROOT }
+				232 = { add_core_of = ROOT }
+				233 = { add_core_of = ROOT }
+				234 = { add_core_of = ROOT }
+				235 = { add_core_of = ROOT }
+				236 = { add_core_of = ROOT }
+				237 = { add_core_of = ROOT }
+				238 = { add_core_of = ROOT }
+				239 = { add_core_of = ROOT }
+				240 = { add_core_of = ROOT }
+				241 = { add_core_of = ROOT }
+				242 = { add_core_of = ROOT }
+				243 = { add_core_of = ROOT }
+				244 = { add_core_of = ROOT }
+				245 = { add_core_of = ROOT }
+				246 = { add_core_of = ROOT }
+				247 = { add_core_of = ROOT }
+				248 = { add_core_of = ROOT }
+				249 = { add_core_of = ROOT }
+				250 = { add_core_of = ROOT }
+				251 = { add_core_of = ROOT }
+				252 = { add_core_of = ROOT }
+				253 = { add_core_of = ROOT }
+				254 = { add_core_of = ROOT }
+				255 = { add_core_of = ROOT }
+				256 = { add_core_of = ROOT }
+				257 = { add_core_of = ROOT }
+				258 = { add_core_of = ROOT }
+				259 = { add_core_of = ROOT }
+				260 = { add_core_of = ROOT }
+				261 = { add_core_of = ROOT }
+				262 = { add_core_of = ROOT }
+				263 = { add_core_of = ROOT }
+				264 = { add_core_of = ROOT }
+				265 = { add_core_of = ROOT }
+				266 = { add_core_of = ROOT }
+				267 = { add_core_of = ROOT }
+				268 = { add_core_of = ROOT }
+				269 = { add_core_of = ROOT }
+				270 = { add_core_of = ROOT }
+				271 = { add_core_of = ROOT }
+				272 = { add_core_of = ROOT }
+				273 = { add_core_of = ROOT }
+				274 = { add_core_of = ROOT }
+				275 = { add_core_of = ROOT }
+				276 = { add_core_of = ROOT }
+				277 = { add_core_of = ROOT }
+				278 = { add_core_of = ROOT }
+				279 = { add_core_of = ROOT }
+				280 = { add_core_of = ROOT }
+				281 = { add_core_of = ROOT }
+				282 = { add_core_of = ROOT }
+				283 = { add_core_of = ROOT }
+				284 = { add_core_of = ROOT }
+				285 = { add_core_of = ROOT }
+				286 = { add_core_of = ROOT }
+				287 = { add_core_of = ROOT }
+				288 = { add_core_of = ROOT }
+				289 = { add_core_of = ROOT }
+				290 = { add_core_of = ROOT }
+				291 = { add_core_of = ROOT }
+				292 = { add_core_of = ROOT }
+				293 = { add_core_of = ROOT }
+				294 = { add_core_of = ROOT }
+				295 = { add_core_of = ROOT }
+				296 = { add_core_of = ROOT }
+				297 = { add_core_of = ROOT }
+				298 = { add_core_of = ROOT }
+				299 = { add_core_of = ROOT }
+				300 = { add_core_of = ROOT }
+				301 = { add_core_of = ROOT }
+				302 = { add_core_of = ROOT }
+				303 = { add_core_of = ROOT }
+				304 = { add_core_of = ROOT }
+				305 = { add_core_of = ROOT }
+				306 = { add_core_of = ROOT }
+				307 = { add_core_of = ROOT }
+				308 = { add_core_of = ROOT }
+				309 = { add_core_of = ROOT }
+				310 = { add_core_of = ROOT }
+				311 = { add_core_of = ROOT }
+				312 = { add_core_of = ROOT }
+				313 = { add_core_of = ROOT }
+				314 = { add_core_of = ROOT }
+				315 = { add_core_of = ROOT }
+				316 = { add_core_of = ROOT }
+				317 = { add_core_of = ROOT }
+				318 = { add_core_of = ROOT }
+				319 = { add_core_of = ROOT }
+				320 = { add_core_of = ROOT }
+				321 = { add_core_of = ROOT }
+				322 = { add_core_of = ROOT }
+				323 = { add_core_of = ROOT }
+				324 = { add_core_of = ROOT }
+				325 = { add_core_of = ROOT }
+				326 = { add_core_of = ROOT }
+				327 = { add_core_of = ROOT }
+				328 = { add_core_of = ROOT }
+				329 = { add_core_of = ROOT }
+				330 = { add_core_of = ROOT }
+				331 = { add_core_of = ROOT }
+				332 = { add_core_of = ROOT }
+				333 = { add_core_of = ROOT }
+				334 = { add_core_of = ROOT }
+				335 = { add_core_of = ROOT }
+				336 = { add_core_of = ROOT }
+				337 = { add_core_of = ROOT }
+				338 = { add_core_of = ROOT }
+				339 = { add_core_of = ROOT }
+				340 = { add_core_of = ROOT }
+				341 = { add_core_of = ROOT }
+				342 = { add_core_of = ROOT }
+				343 = { add_core_of = ROOT }
+				344 = { add_core_of = ROOT }
+				345 = { add_core_of = ROOT }
+				346 = { add_core_of = ROOT }
+				347 = { add_core_of = ROOT }
+				348 = { add_core_of = ROOT }
+				349 = { add_core_of = ROOT }
+				350 = { add_core_of = ROOT }
+				352 = { add_core_of = ROOT }
+				353 = { add_core_of = ROOT }
+				354 = { add_core_of = ROOT }
+				355 = { add_core_of = ROOT }
+				356 = { add_core_of = ROOT }
+				357 = { add_core_of = ROOT }
+				363 = { add_core_of = ROOT }
+				364 = { add_core_of = ROOT }
+				365 = { add_core_of = ROOT }
+				366 = { add_core_of = ROOT }
+				367 = { add_core_of = ROOT }
+				368 = { add_core_of = ROOT }
+				369 = { add_core_of = ROOT }
+				370 = { add_core_of = ROOT }
+				371 = { add_core_of = ROOT }
+				372 = { add_core_of = ROOT }
+				373 = { add_core_of = ROOT }
+				374 = { add_core_of = ROOT }
+				375 = { add_core_of = ROOT }
+				376 = { add_core_of = ROOT }
+				377 = { add_core_of = ROOT }
+				378 = { add_core_of = ROOT }
+				379 = { add_core_of = ROOT }
+				380 = { add_core_of = ROOT }
+				381 = { add_core_of = ROOT }
+				382 = { add_core_of = ROOT }
+				383 = { add_core_of = ROOT }
+				384 = { add_core_of = ROOT }
+				set_country_flag = kii_form_kii_peninsula_done
+				set_country_flag = kii_formed_tier3_flag
+				set_global_flag = kii_form_kii_peninsula_flag
+			}
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_kai_saga_old_core = { # 旧海草郡の中核州化 追加1州（和歌山市を除く）
+		icon = generic_form_nation
+		allowed = {
+			NOT = { original_tag = WAK }
+		}
+		visible = {
+			has_country_flag = kii_form_kai_saga_done
+			NOT = { has_country_flag = kii_form_kai_saga_old_core_done }
+		}
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_kai_saga_old_core_required_states_tt
+				controls_state = 61 # 椒村
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = kii_form_kai_saga_old_core_coring_states_tt
+			hidden_effect = {
+				61 = { add_core_of = ROOT }
+				set_country_flag = kii_form_kai_saga_old_core_done
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_naga_saga_old_core = { # 旧那賀郡の中核州化 追加12州
+		icon = generic_form_nation
+		allowed = {
+			NOT = { original_tag = WAK }
+		}
+		visible = {
+			has_country_flag = kii_form_naga_saga_done
+			NOT = { has_country_flag = kii_form_naga_saga_old_core_done }
+		}
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_naga_saga_old_core_required_states_tt
+				controls_state = 35 # 南野上村
+				controls_state = 36 # 北野上村
+				controls_state = 44 # 中野上村
+				controls_state = 133 # 長谷毛原村
+				controls_state = 134 # 上神野村
+				controls_state = 135 # 小川村
+				controls_state = 136 # 猿川村
+				controls_state = 137 # 東野上村
+				controls_state = 138 # 真国村
+				controls_state = 139 # 下神野村
+				controls_state = 140 # 志賀野村
+				controls_state = 141 # 南細野村
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = kii_form_naga_saga_old_core_coring_states_tt
+			hidden_effect = {
+				35 = { add_core_of = ROOT }
+				36 = { add_core_of = ROOT }
+				44 = { add_core_of = ROOT }
+				133 = { add_core_of = ROOT }
+				134 = { add_core_of = ROOT }
+				135 = { add_core_of = ROOT }
+				136 = { add_core_of = ROOT }
+				137 = { add_core_of = ROOT }
+				138 = { add_core_of = ROOT }
+				139 = { add_core_of = ROOT }
+				140 = { add_core_of = ROOT }
+				141 = { add_core_of = ROOT }
+				set_country_flag = kii_form_naga_saga_old_core_done
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_nishimuro_old_core = { # 旧西牟婁郡の中核州化 追加6州
+		icon = generic_form_nation
+		allowed = {
+			NOT = { original_tag = WAK }
+		}
+		visible = {
+			has_country_flag = kii_form_nishimuro_done
+			NOT = { has_country_flag = kii_form_nishimuro_old_core_done }
+		}
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_nishimuro_old_core_required_states_tt
+				controls_state = 215 # 和深村
+				controls_state = 217 # 富二橋村
+				controls_state = 220 # 田並村
+				controls_state = 221 # 有田村
+				controls_state = 222 # 潮岬村
+				controls_state = 224 # 串本町
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = kii_form_nishimuro_old_core_coring_states_tt
+			hidden_effect = {
+				215 = { add_core_of = ROOT }
+				217 = { add_core_of = ROOT }
+				220 = { add_core_of = ROOT }
+				221 = { add_core_of = ROOT }
+				222 = { add_core_of = ROOT }
+				224 = { add_core_of = ROOT }
+				set_country_flag = kii_form_nishimuro_old_core_done
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_higashimuro_old_core = { # 旧東牟婁郡の中核州化 追加2州
+		icon = generic_form_nation
+		allowed = {
+			NOT = { original_tag = WAK }
+		}
+		visible = {
+			has_country_flag = kii_form_higashimuro_done
+			NOT = { has_country_flag = kii_form_higashimuro_old_core_done }
+		}
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_higashimuro_old_core_required_states_tt
+				controls_state = 94 # 本宮村
+				controls_state = 212 # 佐本村
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = kii_form_higashimuro_old_core_coring_states_tt
+			hidden_effect = {
+				94 = { add_core_of = ROOT }
+				212 = { add_core_of = ROOT }
+				set_country_flag = kii_form_higashimuro_old_core_done
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 200 }
+	}
+	kii_form_minamimuro_old_core = { # 旧南牟婁郡の中核州化 追加3州
+		icon = generic_form_nation
+		allowed = {
+			NOT = { original_tag = WAK }
+		}
+		visible = {
+			has_country_flag = kii_form_minamimuro_done
+			NOT = { has_country_flag = kii_form_minamimuro_old_core_done }
+		}
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = kii_form_minamimuro_old_core_required_states_tt
+				controls_state = 318 # 南輪内村
+				controls_state = 319 # 北輪内村
+				controls_state = 321 # 須賀利村
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = kii_form_minamimuro_old_core_coring_states_tt
+			hidden_effect = {
+				318 = { add_core_of = ROOT }
+				319 = { add_core_of = ROOT }
+				321 = { add_core_of = ROOT }
+				set_country_flag = kii_form_minamimuro_old_core_done
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 200 }
+	}
+
+	# 国名・国旗を元に戻す / 形成した名乗りに戻す (2026-12-16ユーザー指示)。
+	# 中核州はそのまま残る。形成自体は取り消されないため再形成はできない (done/globalフラグ維持)。
+	# 名乗りは後から何度でも付け外しできる。AIはどちらも使わない (ai_will_do factor 0)。
+	kii_form_revert_cosmetic = { # 国名と国旗を元に戻す
+		icon = generic_form_nation
+		allowed = { always = yes }
+		visible = {
+			has_country_flag = kii_cosmetic_active
+		}
+		available = { is_subject = no }
+		complete_effect = {
+			drop_cosmetic_tag = yes
+			hidden_effect = { clr_country_flag = kii_cosmetic_active }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	kii_form_reapply_cosmetic = { # 形成した国名と国旗に戻す
+		icon = generic_form_nation
+		allowed = { always = yes }
+		visible = {
+			NOT = { has_country_flag = kii_cosmetic_active }
+			OR = { has_country_flag = kii_cosmetic_choice_kai_saga has_country_flag = kii_cosmetic_choice_naga_saga has_country_flag = kii_cosmetic_choice_ito_saga has_country_flag = kii_cosmetic_choice_arida_saga has_country_flag = kii_cosmetic_choice_hidaka_saga has_country_flag = kii_cosmetic_choice_nishimuro has_country_flag = kii_cosmetic_choice_higashimuro has_country_flag = kii_cosmetic_choice_kitamuro has_country_flag = kii_cosmetic_choice_minamimuro has_country_flag = kii_cosmetic_choice_yoshino_saga has_country_flag = kii_cosmetic_choice_wakayama_pref has_country_flag = kii_cosmetic_choice_higashikishu has_country_flag = kii_cosmetic_choice_kii_peninsula }
+		}
+		available = { is_subject = no }
+		complete_effect = {
+			if = { limit = { has_country_flag = kii_cosmetic_choice_kai_saga } set_cosmetic_tag = KAI_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_naga_saga } set_cosmetic_tag = NAGA_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_ito_saga } set_cosmetic_tag = ITO_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_arida_saga } set_cosmetic_tag = ARIDA_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_hidaka_saga } set_cosmetic_tag = HIDAKA_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_nishimuro } set_cosmetic_tag = NISHIMURO }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_higashimuro } set_cosmetic_tag = HIGASHIMURO }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_kitamuro } set_cosmetic_tag = KITAMURO }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_minamimuro } set_cosmetic_tag = MINAMIMURO }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_yoshino_saga } set_cosmetic_tag = YOSHINO_SAGA }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_wakayama_pref } set_cosmetic_tag = WAKAYAMA_PREF }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_higashikishu } set_cosmetic_tag = HIGASHIKISHU }
+			if = { limit = { has_country_flag = kii_cosmetic_choice_kii_peninsula } set_cosmetic_tag = KII_PENINSULA }
+			hidden_effect = { set_country_flag = kii_cosmetic_active }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

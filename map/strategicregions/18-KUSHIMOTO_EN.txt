@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 18
+	name = "KUSHIMOTO_EN"
+	provinces = { 1836 1848 1853 1873 1876 1880 1894 1916 1921 1923 1925 1935 1937 1941 1956 1957 1973 1979 1990 1999 2002 2011 2014 2033 2042 }
+	weather = {
+		period = { between = { 0.0 30.2 } temperature = { -2.0 7.0 } }
+		period = { between = { 0.3 29.5 } temperature = { 8.0 20.0 } }
+		period = { between = { 0.6 29.8 } temperature = { 19.0 29.0 } }
+		period = { between = { 0.9 30.11 } temperature = { 6.0 17.0 } }
+	}
+}

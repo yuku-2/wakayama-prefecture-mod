@@ -1,0 +1,21 @@
+state = {
+	id = 2
+	name = "STATE_2"
+	manpower = 2805
+	state_category = town
+	resources = {
+		timber = 1
+		food = 2
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = WAK
+		add_core_of = WAK
+		victory_points = { 10 4 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 10 11 12 13 14 15 16 17 18 2129 2130 2131 2132 2133 2134 2135 2136 2137 2138 }
+	local_supplies = 0.0
+}

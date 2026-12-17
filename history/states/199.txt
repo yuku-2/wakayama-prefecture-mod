@@ -1,0 +1,25 @@
+state = {
+	id = 199
+	name = "STATE_199"
+	manpower = 1885
+	state_category = large_town
+	resources = {
+		timber = 3
+		coal = 1
+		food = 1
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_03 }
+		owner = SRH
+		add_core_of = SRH
+		add_core_of = HKW # crashfix6: 解放国家コア開始時付与
+		victory_points = { 978 3 }
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 3
+		}
+	}
+	provinces = { 978 979 980 981 982 983 984 985 986 987 3627 3628 3629 3630 3631 3632 3633 3634 3635 3636 3637 3638 3639 3640 3641 3642 3643 3644 }
+	local_supplies = 0.0
+}

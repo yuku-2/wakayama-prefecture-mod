@@ -1,0 +1,1120 @@
+# kii tech-tree cleanup (2026-12-13): definitions kept for crash isolation / references,
+# but folder+path removed and allow={always=no} so these non-design vanilla techs
+# do not appear in or pollute the research tree. Design techs are the 266 in A_tech.csv.
+# Crashfix5 diagnostic restore (2026-12-12): vanilla definitions missing from this MOD,
+# extracted verbatim from vanilla_ref (common/technologies/MTG_naval_Support.txt segment 1, 24 definitions). Missing-only, no duplicates.
+# If the game boots with this bundle, remove/reintroduce groups one by one to isolate the cause.
+technologies = {
+basic_light_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1936
+
+		
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+		enable_equipment_modules = {
+			ship_light_battery_2
+			ship_light_medium_battery_2
+			ship_secondaries_2			
+		}
+
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				always = no
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+basic_light_shell = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+		
+		research_cost = 0.5
+
+		start_year = 1936
+
+		
+
+
+		destroyer = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		light_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		heavy_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		battleship = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		battle_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		carrier = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				has_war = yes
+				factor = 10
+			}
+			
+			modifier = {
+				factor = 2
+				date > 1938.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1939.1.1
+			}
+			
+			modifier = {
+				factor = 5
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = JAP
+					tag = ITA
+				}
+			}
+			
+		}
+		
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_light_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1939
+
+		
+
+		
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+		enable_equipment_modules = {
+			ship_light_battery_3
+			ship_light_medium_battery_3
+		}
+
+
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				always = no
+				factor = 20
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1940.1.1
+			}
+			
+			modifier = {
+				factor = 3
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = ITA
+					tag = JAP
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_light_shell = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 0.5
+
+		start_year = 1942
+
+		
+
+		destroyer = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		light_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		heavy_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		battleship = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		battle_cruiser = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+		carrier = {
+			lg_attack = 0.05
+			lg_armor_piercing = 0.05
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_war = yes
+				factor = 10
+			}
+			
+			modifier = {
+				factor = 2
+				date > 1942.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1943.1.1
+			}
+			
+			modifier = {
+				factor = 5
+				OR = {
+					tag = USA
+					tag = ENG
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+advanced_light_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1944
+
+		enable_equipment_modules = {
+			ship_light_battery_4
+			ship_light_medium_battery_4
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = light_battery_advice_tt
+		}
+
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = advanced_ship_hull_light
+				factor = 20
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_light_battery
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+basic_heavy_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1936
+
+		
+
+		enable_equipment_modules = {
+			ship_heavy_battery_2
+			ship_super_heavy_battery_1
+			ship_medium_battery_2
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = heavy_battery_advice_tt
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = basic_ship_hull_heavy
+				factor = 20
+			}
+			modifier = {
+				OR = {
+					tag = GER
+					tag = JAP
+				}
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_heavy_battery
+			mio_cat_tech_all_capital_ship_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_heavy_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1939
+
+		
+
+		enable_equipment_modules = {
+			ship_heavy_battery_3
+			ship_medium_battery_3
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = heavy_battery_advice_tt
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = improved_ship_hull_heavy
+				factor = 20
+			}
+			modifier = {
+				OR = {
+					tag = GER
+					tag = JAP
+				}
+				factor = 2
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1940.1.1
+			}
+			
+			modifier = {
+				factor = 3
+				OR = {
+					tag = USA
+					tag = ENG
+				}
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_heavy_battery
+			mio_cat_tech_all_capital_ship_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+advanced_heavy_battery = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1
+
+		start_year = 1944
+
+		enable_equipment_modules = {
+			ship_heavy_battery_4
+			ship_medium_battery_4
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = heavy_battery_advice_tt
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_tech = advanced_ship_hull_heavy
+				factor = 20
+			}
+			modifier = {
+				OR = {
+					tag = GER
+					tag = JAP
+				}
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			ship_modules_tech
+			cat_ship_heavy_battery
+			mio_cat_tech_all_capital_ship_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+basic_heavy_shell = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 0.5
+
+		start_year = 1936
+
+		
+
+		battleship = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		battle_cruiser = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		heavy_cruiser = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				has_war = yes
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 2
+				date > 1938.1.1
+			}
+
+			modifier = {
+				factor = 2
+				date > 1939.1.1
+			}
+			
+			modifier = {
+				factor = 5
+				OR = {
+					tag = USA
+					tag = ENG
+					tag = JAP
+					tag = ITA
+				}
+			}
+
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			mio_cat_tech_all_capital_ship_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_heavy_shell = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 0.5
+
+		start_year = 1942
+
+		
+
+		battleship = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		battle_cruiser = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		heavy_cruiser = {
+			hg_attack = 0.05
+			hg_armor_piercing = 0.05
+		}
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				has_war = yes
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_artillery
+			naval_equipment
+			mio_cat_tech_all_capital_ship_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+magnetic_detonator = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		research_cost = 2.5
+
+		start_year = 1936
+
+		#path = {
+		#	leads_to_tech = homing_torpedo
+		#	research_cost_coeff = 1
+		#}
+
+		#path = {
+		#	leads_to_tech = electric_torpedo
+		#	research_cost_coeff = 1
+		#}
+
+		
+
+		destroyer = {
+			torpedo_attack = 0.2
+		}
+		submarine = {
+			torpedo_attack = 0.2
+		}
+		light_cruiser = {
+			torpedo_attack = 0.2
+		}
+		heavy_cruiser = {
+			torpedo_attack = 0.2
+		}
+
+
+
+		
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = JAP
+					tag = USA
+					tag = GER
+				}
+				factor = 5
+			}
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+			modifier = {
+				tag = JAP #Japan wants torpedoes EXTRA HARD
+				factor = 2
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+homing_torpedo = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 1.50
+		research_cost = 2.5
+		
+		start_year = 1942
+		destroyer = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		submarine = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		light_cruiser = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		heavy_cruiser = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		naval_torpedo_reveal_chance_factor = -0.25
+		
+		
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = JAP
+					tag = USA
+					tag = GER
+				}
+				factor = 5
+			}
+			modifier = {
+				has_war = yes
+				factor = 3
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_ship_torpedo_launcher = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1.5
+
+		start_year = 1936
+
+		
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_2
+			ship_torpedo_sub_2			
+		}
+		
+
+
+		
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			
+			modifier = {
+				factor = 1.5
+				date > 1937.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1938.1.1
+			}
+			modifier = {
+				factor = 1.5
+				date > 1939.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+advanced_ship_torpedo_launcher = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+
+		
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+		enable_equipment_modules = {
+			ship_torpedo_3
+			ship_torpedo_sub_3			
+		}
+		
+
+
+		
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+			modifier = {
+				factor = 1.5
+				date > 1941.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1942.1.1
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+modern_ship_torpedo_launcher = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 1.5
+
+		start_year = 1944
+
+		enable_equipment_modules = {
+			ship_torpedo_4
+			ship_torpedo_sub_4			
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = torpedo_advice_tt
+		}
+
+
+		
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+
+		categories = {
+			naval_equipment
+			ship_modules_tech
+			cat_torpedoes
+			mio_cat_tech_all_screen_ship_and_modules
+			mio_cat_tech_all_cruiser_and_modules
+			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+submarine_mine_laying = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 2
+
+		start_year = 1922
+
+		
+
+		enable_equipment_modules = {
+			ship_mine_layer_sub
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+					tag = SOV
+				}
+				factor = 6
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+improved_submarine_mine_laying = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+
+		research_cost = 2
+
+		start_year = 1940
+
+		submarine = {
+			mines_planting = 0.2
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+					tag = SOV
+				}
+				factor = 6
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+			ship_modules_tech
+			mio_cat_tech_all_submarine_and_modules
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+airdrop_mines = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+		allow_branch = {
+			NOT = { has_dlc = "By Blood Alone" }
+		}
+
+		research_cost = 2
+
+		start_year = 1942
+
+		category_nav_bomber = {
+			mines_planting = 0.05
+		}
+		category_tac_bomber = {
+			mines_planting = 0.08
+		}
+		category_strat_bomber = {
+			mines_planting = 0.13
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+				}
+				factor = 7
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+airdrop_mines_bba = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+		allow_branch = {
+			has_dlc = "By Blood Alone"
+		}
+
+
+		research_cost = 1
+
+		start_year = 1942
+
+		enable_equipment_modules = {
+			airdropped_mines
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				OR = {
+					tag = GER
+					tag = USA
+					tag = ENG
+				}
+				factor = 7
+			}
+		}
+
+		categories = {
+			naval_mines
+			naval_minelaying
+			naval_equipment
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+airsweep_mines = {
+		allow = { always = no } # kii: non-design vanilla restore, hidden from research tree (2026-12-13)
+		allow_branch = {
+			NOT = { has_dlc = "By Blood Alone" }
+		}
+
+		research_cost = 2
+
+		start_year = 1942
+
+		category_nav_bomber = {
+			mines_sweeping = 0.1
+		}
+
+		category_tac_bomber = {
+			mines_sweeping = 0.15
+		}
+
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			naval_mines
+			naval_minesweeping
+			naval_equipment
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+sp_multi_product_supply_ships = {
+
+		underway_replenishment_range = 0.25
+		underway_replenishment_convoy_cost = -0.2
+
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = { always = no }
+
+		
+		force_use_small_tech_layout = yes
+		is_special_project_tech = yes	
+		xp_research_type = navy
+		xp_boost_cost = 75
+		xp_research_bonus = 1.75
+		research_cost = 2.0
+		start_year = 1938
+		
+
+				
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+sp_standard_tenshioned_replenishment_alongside_method = {
+
+		allow = { always = no }
+
+		underway_replenishment_range = 0.25
+		underway_replenishment_convoy_cost = -0.2	
+		
+		force_use_small_tech_layout = yes
+		is_special_project_tech = yes		
+		xp_research_type = navy
+		xp_boost_cost = 75
+		xp_research_bonus = 1.5
+		research_cost = 2.5
+		start_year = 1943
+		
+
+				
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }	
+	}
+
+sp_improved_support_ship = {
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+
+		allow = { always = no }
+
+		enable_equipments = {
+			support_ship_2
+		}
+
+		is_special_project_tech = yes
+		xp_research_type = navy
+		xp_boost_cost = 75
+		xp_research_bonus = 1
+		research_cost = 2
+		start_year = 1942
+
+		
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	}
+
+sp_improved_repair_ship = {
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+
+		allow = { always = no }
+
+		enable_equipments = {
+			repair_ship_2
+		}
+
+		is_special_project_tech = yes
+		xp_research_type = navy
+		xp_boost_cost = 75
+		xp_research_bonus = 1
+		research_cost = 2
+		start_year = 1942
+
+		
+
+		categories = {
+			naval_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_naval }
+	}
+}

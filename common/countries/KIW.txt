@@ -1,0 +1,5 @@
+# 紀和町 (解放国家)。色は合併先 熊野市 の色の明暗違いの仮置き。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 79 131 14 }
+color_ui = { 79 131 14 }

@@ -1,0 +1,12 @@
+﻿l_japanese:
+ DOCTRINE_TRACK_KII_PATROL:0 "哨戒"
+ DOCTRINE_TRACK_KII_TORPEDO:0 "魚雷"
+ DOCTRINE_TRACK_KII_COASTAL:0 "沿岸防衛"
+ kii_naval_dominance_country_1:0 "制海権（段階1）"
+ kii_naval_dominance_state_1:0 "海上補給の補助（段階1）"
+ kii_naval_dominance_country_2:0 "制海権（段階2）"
+ kii_naval_dominance_state_2:0 "海上補給の補助（段階2）"
+ kii_naval_dominance_country_3:0 "制海権（段階3）"
+ kii_naval_dominance_state_3:0 "海上補給の補助（段階3）"
+ kii_naval_dominance_country_4:0 "制海権（段階4）"
+ kii_naval_dominance_state_4:0 "海上補給の補助（段階4）"

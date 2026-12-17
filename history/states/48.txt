@@ -1,0 +1,23 @@
+state = {
+	id = 48
+	name = "STATE_48"
+	manpower = 17407
+	state_category = city
+	resources = {
+		timber = 1
+		food = 6
+	}
+	history = {
+		add_dynamic_modifier = { modifier = kii_supply_floor_12 }
+		owner = HAS
+		add_core_of = HAS
+		victory_points = { 173 9 }
+		buildings = {
+			industrial_complex = 3
+			arms_factory = 2
+			infrastructure = 4
+		}
+	}
+	provinces = { 172 173 174 175 176 2321 2322 2323 2324 2325 2326 2327 2328 2329 2330 2331 2332 2333 }
+	local_supplies = 0.0
+}

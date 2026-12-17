@@ -1,0 +1,24 @@
+# 北山村 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# じゃばライダー（北山村 / 村公式なし（非公認ヒーロー））
+	KTY_pr_jaba_rider = {
+		name = KTY_pr_jaba_rider
+		portraits = {
+			army = {
+				large = GFX_portrait_KTY_pr_jaba_rider
+				small = GFX_portrait_KTY_pr_jaba_rider_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 104
+	name = "STATE_104"
+	manpower = 122
+	state_category = town
+	resources = {
+		timber = 2
+		coal = 10
+		oil = 15
+	}
+	history = {
+		owner = SGU
+		add_core_of = SGU
+		add_core_of = KMA # B3花井⇔九重（字分割州の整備まで州全体へ暫定）
+		add_core_of = KMG # crashfix6: 解放国家コア開始時付与
+		victory_points = { 463 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 462 463 464 465 466 2821 2822 2823 2824 2825 2826 2827 }
+	local_supplies = 0.0
+}

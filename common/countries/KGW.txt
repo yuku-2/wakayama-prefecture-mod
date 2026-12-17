@@ -1,0 +1,5 @@
+# 貴志川町 (解放国家)。色は町旗の紫地を明るく調整（2026-12-16、重複解消）。
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 170 95 200 }
+color_ui = { 170 95 200 }

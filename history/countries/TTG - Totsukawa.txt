@@ -1,0 +1,38 @@
+capital = 306
+oob = "TTG_1936"
+set_research_slots = 2
+set_stability = 0.60
+set_war_support = 0.30
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 60
+	democratic = 10
+	communism = 8
+	fascism = 22
+}
+# 第2巡: 消失から約6か月・武力衝突が始まりつつある段階の初期法。
+# 未設定だと民需経済 (消費財35%) + 輸出重視 (輸出控除50%) のバニラ既定になる
+add_ideas = {
+	partial_economic_mobilisation
+	limited_exports
+}
+add_ideas = kii_cohesion_s00_wp03
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	support_weapons = 1
+	gw_artillery = 1
+	basic_train = 1
+	tech_mountaineers = 1
+}
+recruit_character = TTG_pr_goushi_kun
+add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 20 producer = TTG }
+add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = TTG }
+add_manpower = 400
+# 補充プール下限保証（人口2%）: 初期部隊400人/人口2594人
+add_manpower = 52

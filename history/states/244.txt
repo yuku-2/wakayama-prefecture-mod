@@ -1,0 +1,21 @@
+state = {
+	id = 244
+	name = "STATE_244"
+	manpower = 76
+	state_category = pastoral
+	resources = {
+		food = 1
+		timber = 2
+	}
+	history = {
+		owner = GOJ
+		add_core_of = GOJ
+		add_core_of = OTY # crashfix6: 解放国家コア開始時付与
+		victory_points = { 1297 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1286 1289 1291 1294 1297 1298 4081 4085 4087 4088 4093 4098 }
+	local_supplies = 0.0
+}

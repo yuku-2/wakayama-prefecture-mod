@@ -1,0 +1,36 @@
+# Kii Wakayama MOD peace conference AI desires (integration round 1, 2026-12-12)
+# descriptor.mod の ai_peace replace_path は crashfix5 で解除済みのため、
+# バニラの欲求と併せて読み込まれる（本ファイルは解放・傀儡化の抑制分）。
+# 設計（担当E）: 解放国家31件は講和会議でも解放され得るが、AIが安易に
+# 解放・傀儡化して版図を細分化しないよう欲求を下げる。併合が基本線。
+
+peace_ai_desires = {
+
+	# 自国の中核州は強く取り戻す（バニラ take_our_cores 相当）
+	kii_take_our_cores = {
+		peace_action_type = { take_states }
+		enable = {
+			ROOT = { tag = ROOT.FROM }
+			ROOT.FROM.FROM.FROM = { is_core_of = ROOT.FROM }
+		}
+		ai_desire = 100
+	}
+
+	# 解放の抑制（担当E案 -75）
+	kii_suppress_liberate = {
+		peace_action_type = liberate
+		enable = {
+			always = yes
+		}
+		ai_desire = -75
+	}
+
+	# 傀儡化の抑制（担当E案 -50）
+	kii_suppress_puppet = {
+		peace_action_type = puppet
+		enable = {
+			always = yes
+		}
+		ai_desire = -50
+	}
+}

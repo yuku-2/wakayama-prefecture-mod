@@ -1,0 +1,15 @@
+state = {
+	id = 357
+	name = "STATE_357"
+	manpower = 0
+	state_category = town
+	history = {
+		owner = OWS
+		add_core_of = OWS
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1564 }
+	local_supplies = 0.0
+}

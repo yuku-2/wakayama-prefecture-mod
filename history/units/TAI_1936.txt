@@ -1,0 +1,66 @@
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防団2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "太地駐在所"
+		location = 1205
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第1分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第2分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第3分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第4分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第5分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "太地町消防団第6分団"
+		location = 1205
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+}

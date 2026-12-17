@@ -1,0 +1,24 @@
+# 紀北町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# きーほくん（紀北町 / 観光協会（紀北町PR隊長））
+	KHK_pr_kiihokun = {
+		name = KHK_pr_kiihokun
+		portraits = {
+			army = {
+				large = GFX_portrait_KHK_pr_kiihokun
+				small = GFX_portrait_KHK_pr_kiihokun_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

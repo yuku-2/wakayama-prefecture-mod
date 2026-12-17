@@ -1,0 +1,22 @@
+state = {
+	id = 117
+	name = "STATE_117"
+	manpower = 60
+	state_category = town
+	resources = {
+		timber = 1
+		coal = 3
+	}
+	history = {
+		owner = KNK
+		add_core_of = KNK
+		add_core_of = KMN
+		add_core_of = MYM # crashfix6: 解放国家コア開始時付与
+		victory_points = { 530 1 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 529 530 531 2918 }
+	local_supplies = 0.0
+}

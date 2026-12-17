@@ -1,0 +1,290 @@
+division_template = {
+	name = "警察師団4"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "警察隊2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "警察隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防隊1"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "消防団2"
+	division_names_group = KII_INF
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "五條警察署"
+		location = 1328
+		division_template = "警察師団4"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條北交番"
+		location = 1328
+		division_template = "警察隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條西交番"
+		location = 1328
+		division_template = "警察隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條南交番"
+		location = 1328
+		division_template = "警察隊2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "城戸駐在所"
+		location = 1328
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "十日市駐在所"
+		location = 1328
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "賀名生駐在所"
+		location = 1328
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "大塔駐在所"
+		location = 1328
+		division_template = "警察隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條消防署"
+		location = 1328
+		division_template = "消防隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條消防署大塔分署"
+		location = 1328
+		division_template = "消防隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條消防署西吉野救急出張所"
+		location = 1328
+		division_template = "消防隊1"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第1分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第2分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第3分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第4分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第5分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第6分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第7分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第8分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第9分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第10分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第11分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第12分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第13分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第14分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第15分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第16分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第17分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第18分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第19分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第20分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第21分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第22分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第23分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "五條市消防団第24分団"
+		location = 1328
+		division_template = "消防団2"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+}

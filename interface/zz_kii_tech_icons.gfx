@@ -1,0 +1,368 @@
+# kii tech-tree cleanup (2026-12-13): production/equipment icons for design-enabled equipment
+# that had no GFX_<equipment>_medium sprite. Textures are vanilla tech/archetype textures reused.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_anti_air_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_air_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_anti_air_equipment_2_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_air_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_anti_air_equipment_3_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_air_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_anti_tank_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_tank_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_anti_tank_equipment_2_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_tank_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_anti_tank_equipment_3_medium"
+		texturefile = "gfx/interface/archetypes/archetype_anti_tank_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_artillery_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/archetypes/archetype_artillery_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_artillery_equipment_3_medium"
+		texturefile = "gfx/interface/archetypes/archetype_artillery_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_standard_1_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_standard_2_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_heavy_tank_standard_3_medium"
+		texturefile = "gfx/interface/technologies/generic_heavy_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_helicopter_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_hull1_patrol_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull1_mine_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull1_torpedo_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull2_mine_medium"
+		texturefile = "gfx/interface/technologies/basic_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull2_patrol_medium"
+		texturefile = "gfx/interface/technologies/basic_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull2_torpedo_medium"
+		texturefile = "gfx/interface/technologies/basic_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull3_mine_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull3_patrol_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_hull3_torpedo_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_infantry_equipment_0_medium"
+		texturefile = "gfx/interface/archetypes/archetype_infantry_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_infantry_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_infantry_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_infantry_equipment_2_medium"
+		texturefile = "gfx/interface/archetypes/archetype_infantry_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_infantry_equipment_3_medium"
+		texturefile = "gfx/interface/archetypes/archetype_infantry_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_attack_drone_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_attack_drone_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_converted_armored_vehicle_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_engineer_vehicle_equipment_medium"
+		texturefile = "gfx/interface/technologies/engineers.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_recon_drone_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_recon_drone_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_standard_1_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_standard_2_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_standard_3_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_standard_4_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_large_plane_standard_5_medium"
+		texturefile = "gfx/interface/technologies/heavy_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_standard_1_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_standard_2_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_light_tank_standard_3_medium"
+		texturefile = "gfx/interface/technologies/generic_light_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_standard_1_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_standard_2_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_standard_3_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_standard_4_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_plane_standard_5_medium"
+		texturefile = "gfx/interface/technologies/medium_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_standard_1_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_standard_2_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_medium_tank_standard_3_medium"
+		texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+	}
+	spriteType = {
+		name = "GFX_motorized_rocket_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_motorized_rocket_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_rocket_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_rocket_artillery_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/archetypes/archetype_rocket_artillery_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ship_hull_light_1_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_airframe_0_medium"
+		texturefile = "gfx/interface/technologies/light_plane_4.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/light_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/light_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/light_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_airframe_4_medium"
+		texturefile = "gfx/interface/technologies/jet_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_standard_1_medium"
+		texturefile = "gfx/interface/technologies/light_plane_3.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_standard_2_medium"
+		texturefile = "gfx/interface/technologies/light_plane_2.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_standard_3_medium"
+		texturefile = "gfx/interface/technologies/light_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_standard_4_medium"
+		texturefile = "gfx/interface/technologies/jet_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_small_plane_standard_5_medium"
+		texturefile = "gfx/interface/technologies/jet_plane_1.dds"
+	}
+	spriteType = {
+		name = "GFX_support_equipment_1_medium"
+		texturefile = "gfx/interface/archetypes/archetype_support_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_transport_plane_standard_1_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_transport_plane_standard_2_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_transport_plane_standard_3_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_patrol_flotilla_1_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_patrol_flotilla_2_medium"
+		texturefile = "gfx/interface/technologies/basic_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_patrol_flotilla_3_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_torpedo_flotilla_1_medium"
+		texturefile = "gfx/interface/technologies/early_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_torpedo_flotilla_2_medium"
+		texturefile = "gfx/interface/technologies/basic_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_kii_torpedo_flotilla_3_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+}

@@ -1,0 +1,19 @@
+state = {
+	id = 364
+	name = "STATE_364"
+	manpower = 61
+	state_category = pastoral
+	resources = {
+		coal = 2
+		timber = 5
+	}
+	history = {
+		owner = TTG
+		add_core_of = TTG
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 1460 1463 1467 1470 1472 1480 4483 4487 4488 4493 4494 4500 4504 4505 4520 4521 }
+	local_supplies = 0.0
+}

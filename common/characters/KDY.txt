@@ -1,0 +1,24 @@
+# 九度山町 PRキャラクター将軍（担当G実装 2026-12-12。設計: G_pr-characters-generals.csv）
+# 肖像はバニラ汎用肖像で代替（interface/zz_kii_pr_portraits.gfx）。公式絵は不足一覧参照。
+characters = {
+	# ゆきむらさま（九度山町 / 町公式PRキャラ（広報担当宣伝部長））
+	KDY_pr_yukimura_sama = {
+		name = KDY_pr_yukimura_sama
+		portraits = {
+			army = {
+				large = GFX_portrait_KDY_pr_yukimura_sama
+				small = GFX_portrait_KDY_pr_yukimura_sama_small
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+}

@@ -1,0 +1,22 @@
+state = {
+	id = 78
+	name = "STATE_78"
+	manpower = 156
+	state_category = town
+	resources = {
+		timber = 6
+		coal = 5
+		oil = 3
+	}
+	history = {
+		owner = TNB
+		add_core_of = TNB
+		add_core_of = OTN # crashfix6: 解放国家コア開始時付与
+		victory_points = { 357 1 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = { 349 350 351 352 353 354 355 356 357 2579 2580 2581 2582 2583 2584 2585 2586 2587 2588 2589 2590 2591 2592 2593 2594 2595 2596 }
+	local_supplies = 0.0
+}

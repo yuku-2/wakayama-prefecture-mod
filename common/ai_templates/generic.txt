@@ -1,0 +1,274 @@
+# Kii Wakayama MOD generic AI templates (担当F実装 2026-12-12)
+# バニラ generic.txt を同名ファイルで上書きする。国別シャドー14件（空）はそのまま。
+# 方針: 大隊10人スケール。初期型は支援なし4大隊、年代で段階的に厚くする。
+# 空挺・レンジャー・超重戦車・陸上巡洋艦の目標編成は置かない（置かない決定）。
+# A案単価（歩兵43・支援40・砲兵42）でも初期型172IC/師団に対し後期型は約643IC/師団と
+# 約3.7倍のため、段階制を維持する。
+
+
+infantry_kii = {
+	role = infantry
+	upgrade_prio = {
+		base = 5
+	}
+
+	infantry_kii_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+				date < 1939.1.1
+			}
+		}
+		target_template = {
+			regiments = {
+				infantry = 4
+			}
+		}
+		replace_at_match = 0.9
+		replace_with = infantry_kii_improved
+		target_min_match = 0.5
+	}
+
+	infantry_kii_improved = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1939.1.1
+			}
+		}
+		target_template = {
+			support = {
+				artillery = 1
+			}
+			regiments = {
+				infantry = 6
+			}
+		}
+		replace_at_match = 0.9
+		replace_with = infantry_kii_late
+		target_min_match = 0.5
+	}
+
+	infantry_kii_late = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1942.1.1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_air = 1
+			}
+			regiments = {
+				infantry = 6
+				artillery_brigade = 1
+			}
+		}
+	}
+}
+
+mountaineers_kii = {
+	role = mountaineers
+	upgrade_prio = {
+		base = 3
+	}
+
+	mountaineers_kii_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+				date < 1939.1.1
+			}
+		}
+		target_template = {
+			regiments = {
+				mountaineers = 4
+			}
+		}
+		replace_at_match = 0.9
+		replace_with = mountaineers_kii_improved
+		target_min_match = 0.5
+	}
+
+	mountaineers_kii_improved = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1939.1.1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				mountaineers = 6
+			}
+		}
+	}
+}
+
+marines_kii = {
+	role = marines
+	upgrade_prio = {
+		base = 2
+	}
+
+	marines_kii_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+				date < 1939.1.1
+			}
+		}
+		target_template = {
+			regiments = {
+				marine = 4
+			}
+		}
+		replace_at_match = 0.9
+		replace_with = marines_kii_improved
+		target_min_match = 0.5
+	}
+
+	marines_kii_improved = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1939.1.1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				marine = 6
+			}
+		}
+	}
+}
+
+armor_kii = {
+	role = armor
+	upgrade_prio = {
+		base = 2
+	}
+
+	armor_kii_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+				date < 1939.1.1
+			}
+		}
+		target_template = {
+			support = {
+				recon = 1
+			}
+			regiments = {
+				light_armor = 1
+				motorized = 3
+			}
+		}
+		replace_at_match = 0.9
+		replace_with = armor_kii_improved
+		target_min_match = 0.5
+	}
+
+	armor_kii_improved = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1939.1.1
+			}
+		}
+		target_template = {
+			support = {
+				recon = 1
+				maintenance_company = 1
+			}
+			regiments = {
+				medium_armor = 2
+				motorized = 4
+			}
+		}
+	}
+}
+
+garrison_kii = {
+	role = garrison
+	upgrade_prio = {
+		base = 1
+	}
+
+	garrison_kii_template = {
+		reinforce_prio = 0
+		upgrade_prio = {
+			base = 1
+		}
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}
+
+suppression_kii = {
+	role = suppression
+	upgrade_prio = {
+		base = 1
+	}
+
+	suppression_kii_template = {
+		reinforce_prio = 0
+		upgrade_prio = {
+			base = 1
+		}
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}
+
+hq_kii = {
+	role = hq_role
+	upgrade_prio = {
+		base = 0
+	}
+
+	hq_kii_template = {
+		upgrade_prio = {
+			base = 0
+		}
+		target_template = {
+			support = {
+				hq_support_company = 1
+			}
+			regiments = {
+				infantry = 2
+			}
+		}
+	}
+}

@@ -1,0 +1,4 @@
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+color = { 230 93 10 }
+color_ui = { 230 93 10 }
