@@ -217,4 +217,10 @@ leader_traits = {
 		stability_factor = 0.03
 		ai_will_do = { factor = 1 }
 	}
+	SGU_ueda_trait = {
+		random = no
+		consumer_goods_factor = -0.05
+		drift_defence_factor = 0.25
+		ai_will_do = { factor = 1 }
+	}
 }
