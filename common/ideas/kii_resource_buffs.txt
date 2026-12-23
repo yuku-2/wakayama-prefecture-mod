@@ -1,0 +1,65 @@
+# 木材・食料の保有量に応じた国民精神 (2026-12-23 ユーザー指示)
+# 国が保有する木材・食料の量で段階が決まり、付与・差し替えは
+# common/on_actions/kii_resource_buffs.txt の on_startup / on_weekly。
+# 国全体の保有量で効く。州単位の動的修飾子は2026-12-23に削除した。ベースメタル・レアメタル・電力・石炭には付けない
+# (電力は燃料の代わりとして既存の消費のまま)。
+# 閾値の根拠 (開始時47か国の国別合計、2026-12-23実測):
+#   木材: 中央値10、>=15 が17か国 / >=30 が6か国 / >=60 が1か国 (田辺109) /
+#         >=90 が1か国 (田辺のみ)。
+#         新宮は開始26、方針で88〜100まで届く。
+#   食料: 中央値7、>=10 が16か国 / >=25 が7か国 / >=50 が0か国 (最大47) /
+#         >=65 が0か国。
+#         新宮は開始3、方針で69〜75まで届く。
+
+ideas = {
+	country = {
+		kii_timber_stock_1 = {
+			picture = GFX_modifiers_generic_construction
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { production_speed_buildings_factor = 0.05 }
+		}
+		kii_timber_stock_2 = {
+			picture = GFX_modifiers_generic_construction
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { production_speed_buildings_factor = 0.10 }
+		}
+		kii_timber_stock_3 = {
+			picture = GFX_modifiers_generic_construction
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { production_speed_buildings_factor = 0.15 }
+		}
+		kii_timber_stock_4 = {
+			picture = GFX_modifiers_generic_construction
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { production_speed_buildings_factor = 0.20 }
+		}
+		kii_food_stock_1 = {
+			picture = GFX_idea_generic_agrarian_society
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.03 monthly_population = 0.05 }
+		}
+		kii_food_stock_2 = {
+			picture = GFX_idea_generic_agrarian_society
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.06 monthly_population = 0.10 }
+		}
+		kii_food_stock_3 = {
+			picture = GFX_idea_generic_agrarian_society
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.10 monthly_population = 0.15 }
+		}
+		kii_food_stock_4 = {
+			picture = GFX_idea_generic_agrarian_society
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.13 monthly_population = 0.20 }
+		}
+	}
+}

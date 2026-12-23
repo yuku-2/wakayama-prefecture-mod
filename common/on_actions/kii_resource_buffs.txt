@@ -1,0 +1,98 @@
+# 木材・食料の保有量に応じた国民精神の付与 (2026-12-23 ユーザー指示)
+# 段階判定は has_resources_amount (バニラ common/decisions/GER.txt の書式)。
+# on_weekly は国ごとに発火するため、その国の保有量で判定する。
+# 資源が減れば段階も下がる (毎回全段階を外して付け直す)。
+
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+				if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
+				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
+				if = {
+					limit = { has_resources_amount = { resource = timber amount > 89 } }
+					add_ideas = kii_timber_stock_4
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = timber amount > 59 } }
+					add_ideas = kii_timber_stock_3
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = timber amount > 29 } }
+					add_ideas = kii_timber_stock_2
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = timber amount > 14 } }
+					add_ideas = kii_timber_stock_1
+				}
+				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+				if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
+				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
+				if = {
+					limit = { has_resources_amount = { resource = food amount > 64 } }
+					add_ideas = kii_food_stock_4
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 49 } }
+					add_ideas = kii_food_stock_3
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 24 } }
+					add_ideas = kii_food_stock_2
+				}
+				else_if = {
+					limit = { has_resources_amount = { resource = food amount > 9 } }
+					add_ideas = kii_food_stock_1
+				}
+			}
+		}
+	}
+
+	on_weekly = {
+		effect = {
+			if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+			if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+			if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
+			if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
+			if = {
+				limit = { has_resources_amount = { resource = timber amount > 89 } }
+				add_ideas = kii_timber_stock_4
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = timber amount > 59 } }
+				add_ideas = kii_timber_stock_3
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = timber amount > 29 } }
+				add_ideas = kii_timber_stock_2
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = timber amount > 14 } }
+				add_ideas = kii_timber_stock_1
+			}
+			if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+			if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+			if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
+			if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
+			if = {
+				limit = { has_resources_amount = { resource = food amount > 64 } }
+				add_ideas = kii_food_stock_4
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = food amount > 49 } }
+				add_ideas = kii_food_stock_3
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = food amount > 24 } }
+				add_ideas = kii_food_stock_2
+			}
+			else_if = {
+				limit = { has_resources_amount = { resource = food amount > 9 } }
+				add_ideas = kii_food_stock_1
+			}
+		}
+	}
+}

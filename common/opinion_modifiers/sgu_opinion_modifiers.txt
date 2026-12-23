@@ -1,0 +1,7 @@
+# 新宮市 統合NF 意見補正定義案（v2・本体未投入）
+opinion_modifiers = {
+	SGU_diplo_neighbor_trade = { value = 25 }
+	SGU_diplo_neighbor_cooperation = { value = 15 }
+	SGU_diplo_neighbor_rivalry = { value = -25 }
+	SGU_diplo_shrine_respect = { value = 20 }
+}

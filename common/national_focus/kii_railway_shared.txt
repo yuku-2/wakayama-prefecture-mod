@@ -1,0 +1,646 @@
+# 鉄道建設の共有方針（2026-12-21、案・未決定。2026-12-22に4路線9区間を追加し全19区間）
+# 複数市町村にわたる未成線・廃線の区間。連続方針パネルのすぐ上に路線ごと1行で並び、
+# focus_inlay_windows の枠（kii_railway_frame）で囲われる。領有している市町村だけが取れる。
+
+shared_focus = {
+	id = KII_rail_goshin_gojo_jodo
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 15
+	cost = 5
+	available = {
+			owns_state = 247
+			owns_state = 248
+		NOT = { has_global_flag = KII_rail_goshin_gojo_jodo_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_goshin_gojo_jodo_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 1314
+			target_province = 1317
+			path = { 1314 4127 4123 1313 4141 1317 }
+		}
+		set_global_flag = KII_rail_goshin_gojo_jodo_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_goshin_jodo_sakamoto
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 15
+	cost = 10
+	available = {
+			owns_state = 248
+			owns_state = 245
+			owns_state = 244
+			owns_state = 372
+		NOT = { has_global_flag = KII_rail_goshin_jodo_sakamoto_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_goshin_jodo_sakamoto_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 1317
+			target_province = 4095
+			path = { 1317 1309 4106 1289 1294 4097 4095 }
+		}
+		set_global_flag = KII_rail_goshin_jodo_sakamoto_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_goshin_sakamoto_oritate
+	icon = GFX_focus_generic_railroad
+	x = 4
+	y = 15
+	cost = 15
+	available = {
+			owns_state = 302
+			owns_state = 304
+			owns_state = 306
+			owns_state = 307
+			owns_state = 303
+		NOT = { has_global_flag = KII_rail_goshin_sakamoto_oritate_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_goshin_sakamoto_oritate_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 4506
+			target_province = 1533
+			path = { 4506 4510 4509 4516 1478 4570 1504 4571 1501 1522 4640 4639 4633 4632 4529 4645 1533 }
+		}
+		set_global_flag = KII_rail_goshin_sakamoto_oritate_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_goshin_oritate_hongu
+	icon = GFX_focus_generic_railroad
+	x = 6
+	y = 15
+	cost = 12
+	available = {
+			owns_state = 75
+			owns_state = 81
+			owns_state = 72
+		NOT = { has_global_flag = KII_rail_goshin_oritate_hongu_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_goshin_oritate_hongu_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 2526
+			target_province = 2487
+			path = { 2526 323 2537 2536 375 2624 2627 2621 2471 2469 282 2474 2487 }
+		}
+		set_global_flag = KII_rail_goshin_oritate_hongu_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_goshin_hongu_shingu
+	icon = GFX_focus_generic_railroad
+	x = 8
+	y = 15
+	cost = 12
+	available = {
+			owns_state = 102
+			owns_state = 101
+			owns_state = 107
+		NOT = { has_global_flag = KII_rail_goshin_hongu_shingu_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_goshin_hongu_shingu_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 451
+			target_province = 2842
+			path = { 451 2803 2798 2796 455 436 2782 438 2780 2779 437 2786 435 2850 2844 2843 2842 }
+		}
+		set_global_flag = KII_rail_goshin_hongu_shingu_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_hashishin_hashimoto
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 16
+	cost = 5
+	available = {
+			owns_state = 50
+			owns_state = 47
+		NOT = { has_global_flag = KII_rail_hashishin_hashimoto_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_hashishin_hashimoto_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 2355
+			target_province = 167
+			path = { 2355 2350 2316 167 }
+		}
+		set_global_flag = KII_rail_hashishin_hashimoto_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_hashishin_ano
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 16
+	cost = 7
+	available = {
+			owns_state = 247
+		NOT = { has_global_flag = KII_rail_hashishin_ano_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_hashishin_ano_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 4132
+			target_province = 4134
+			path = { 4132 4126 4124 4133 4134 }
+		}
+		set_global_flag = KII_rail_hashishin_ano_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_hashishin_fuki
+	icon = GFX_focus_generic_railroad
+	x = 4
+	y = 16
+	cost = 7
+	available = {
+			owns_state = 152
+		NOT = { has_global_flag = KII_rail_hashishin_fuki_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_hashishin_fuki_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 3137
+			target_province = 3134
+			path = { 3137 3134 }
+		}
+		set_global_flag = KII_rail_hashishin_fuki_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nakabeji_tanabe_kurisugawa
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 17
+	cost = 10
+	available = {
+			owns_state = 89
+			owns_state = 90
+			owns_state = 84
+			owns_state = 77
+		NOT = { has_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 401
+			target_province = 345
+			path = { 401 2701 2712 2710 403 2709 2662 390 345 }
+		}
+		set_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nakabeji_kurisugawa_hongu
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 17
+	cost = 12
+	available = {
+			owns_state = 77
+			owns_state = 73
+			owns_state = 76
+			owns_state = 81
+		NOT = { has_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 2570
+			target_province = 2627
+			path = { 2570 2572 2512 298 2500 2503 300 334 337 2547 2558 2630 330 373 2626 2627 }
+		}
+		set_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_kainan_wakayama
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 18
+	cost = 7
+	available = {
+			owns_state = 16
+			owns_state = 32
+			owns_state = 25
+			owns_state = 17
+			owns_state = 28
+			owns_state = 13
+		NOT = { has_global_flag = KII_rail_kainan_wakayama_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_kainan_wakayama_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 84
+			target_province = 75
+			path = { 84 2203 2207 120 2243 2244 88 114 74 72 75 }
+		}
+		set_global_flag = KII_rail_kainan_wakayama_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_kainan_kainan
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 18
+	cost = 5
+	available = {
+			owns_state = 43
+			owns_state = 45
+			owns_state = 41
+		NOT = { has_global_flag = KII_rail_kainan_kainan_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_kainan_kainan_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 160
+			target_province = 156
+			path = { 160 163 156 }
+		}
+		set_global_flag = KII_rail_kainan_kainan_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nogami_kainan
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 19
+	cost = 7
+	available = {
+			owns_state = 45
+			owns_state = 38
+			owns_state = 34
+			owns_state = 44
+		NOT = { has_global_flag = KII_rail_nogami_kainan_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nogami_kainan_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 163
+			target_province = 161
+			path = { 163 162 147 146 2292 128 2311 161 }
+		}
+		set_global_flag = KII_rail_nogami_kainan_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nogami_kimino
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 19
+	cost = 5
+	available = {
+			owns_state = 137
+		NOT = { has_global_flag = KII_rail_nogami_kimino_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nogami_kimino_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 3004
+			target_province = 3005
+			path = { 3004 3002 582 3005 }
+		}
+		set_global_flag = KII_rail_nogami_kimino_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nogami_ext_kimino
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 20
+	cost = 12
+	available = {
+			owns_state = 137
+			owns_state = 135
+			owns_state = 139
+			owns_state = 134
+			owns_state = 136
+			owns_state = 133
+		NOT = { has_global_flag = KII_rail_nogami_ext_kimino_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nogami_ext_kimino_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 3005
+			target_province = 2982
+			path = { 3005 577 589 3022 574 575 579 580 571 568 2982 }
+		}
+		set_global_flag = KII_rail_nogami_ext_kimino_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nogami_ext_katsuragi
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 20
+	cost = 8
+	available = {
+			owns_state = 142
+		NOT = { has_global_flag = KII_rail_nogami_ext_katsuragi_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nogami_ext_katsuragi_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 594
+			target_province = 599
+			path = { 594 601 599 }
+		}
+		set_global_flag = KII_rail_nogami_ext_katsuragi_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_nogami_ext_koya
+	icon = GFX_focus_generic_railroad
+	x = 4
+	y = 20
+	cost = 10
+	available = {
+			owns_state = 381
+			owns_state = 151
+		NOT = { has_global_flag = KII_rail_nogami_ext_koya_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_nogami_ext_koya_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 633
+			target_province = 641
+			path = { 633 640 3129 3108 3107 3106 641 }
+		}
+		set_global_flag = KII_rail_nogami_ext_koya_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_arida_yuasa
+	icon = GFX_focus_generic_railroad
+	x = 0
+	y = 21
+	cost = 5
+	available = {
+			owns_state = 153
+		NOT = { has_global_flag = KII_rail_arida_yuasa_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_arida_yuasa_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 3145
+			target_province = 3144
+			path = { 3145 646 647 649 3144 }
+		}
+		set_global_flag = KII_rail_arida_yuasa_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+shared_focus = {
+	id = KII_rail_arida_aridagawa
+	icon = GFX_focus_generic_railroad
+	x = 2
+	y = 21
+	cost = 5
+	available = {
+			owns_state = 168
+		NOT = { has_global_flag = KII_rail_arida_aridagawa_built }
+	}
+	bypass = {
+		has_global_flag = KII_rail_arida_aridagawa_built
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		build_railway = {
+			level = 1
+			fallback = yes
+			start_province = 3295
+			target_province = 737
+			path = { 3295 737 }
+		}
+		set_global_flag = KII_rail_arida_aridagawa_built
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}

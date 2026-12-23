@@ -22,6 +22,14 @@ add_ideas = {
 	limited_exports
 }
 add_ideas = kii_cohesion_sp03_w00
+# 開始時デバフ（2026-12-23ユーザー指示、案・未決定）。新宮市のみ。
+# 新宮特有3件のみ。共通分3件は2026-12-23ユーザー指示で外した。解除はNF側
+# （共有の工業ツリーと各ルートの方針）で全7ルート可能。
+add_ideas = {
+	SGU_start_border_spirit
+	SGU_start_dam_spirit
+	SGU_start_shrine_spirit
+}
 set_technology = {
 	infantry_weapons = 1
 	tech_trucks = 1
@@ -38,7 +46,38 @@ set_technology = {
 	radio = 1
 	engines_1 = 1
 }
+recruit_character = SGU_katsuyuki_ueda
 recruit_character = SGU_pr_mehari_san
+recruit_character = SGU_tankaku_hime
+recruit_character = SGU_pr_shoppii_chan
+recruit_character = SGU_pr_mamefuku
+recruit_character = SGU_pr_kiwan_kinako
+recruit_character = SGU_pr_yata_chan
+recruit_character = SGU_hiroshige_seko
+recruit_character = SGU_seinosuke_oishi
+recruit_character = SGU_ujiyoshi_horinouchi
+# 新宮市NF v4 政治顧問（案・未決定。解放は方針のフラグ/完了で制御）
+recruit_character = SGU_isaku_nishimura
+recruit_character = SGU_haruo_sato
+recruit_character = SGU_iwazaburo_okino
+recruit_character = SGU_kenji_nakagami
+recruit_character = SGU_michitoshi_taoka
+recruit_character = SGU_akifumi_mokuri
+recruit_character = SGU_akira_ueno
+recruit_character = SGU_yoriyoshi_matsuda
+recruit_character = SGU_taishi_hamaguchi
+recruit_character = SGU_toshiki_shimokawa
+recruit_character = SGU_masayuki_sugawa
+recruit_character = SGU_shinya_higashihara
+recruit_character = SGU_tetsuya_enomoto
+recruit_character = SGU_motonori_oishi
+recruit_character = SGU_tomoko_enomoto
+recruit_character = SGU_kume_higashi
+recruit_character = SGU_takeo_hatanaka
+recruit_character = SGU_saian_mouri
+# 隠しルート首長（案・未決定。元首ロールは政権交代時に動的付与）
+recruit_character = SGU_kenmei_takaki
+recruit_character = SGU_monica_mizuno
 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 24 producer = SGU }
 add_equipment_to_stockpile = { type = support_equipment_1 amount = 1 producer = SGU }
 add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = SGU }

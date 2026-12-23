@@ -62,7 +62,6 @@ equipments = {
 	
 		resources = {
 			steel = 2
-			food = 1
 		}
 
 	}
@@ -92,7 +91,6 @@ equipments = {
 	
 		resources = {
 			steel = 2
-			food = 1
 		}
 
 	}
@@ -124,7 +122,6 @@ equipments = {
 	
 		resources = {
 			steel = 3
-			food = 1
 		}
 
 	}
@@ -154,7 +151,6 @@ equipments = {
 	
 		resources = {
 			steel = 4
-			food = 1
 		}
 
 	}

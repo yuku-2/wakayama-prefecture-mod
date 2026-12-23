@@ -999,9 +999,6 @@
  SOV_purged_junior_navy_officers_3:0 "Purged Junior Navy Officers"
  MTG_TEST_NAVAL_IDEA:0 "Naval Test"
  bus:0 "Bus"
- kii_timber_state_1:0 "Timber Utilization (Stage 1)"
- kii_timber_state_2:0 "Timber Utilization (Stage 2)"
- kii_timber_state_3:0 "Timber Utilization (Stage 3)"
  # bugfix integration: idea stub loc (never granted, display safety)
  CZE_industrialists_veto_2:0 "CZE_industrialists_veto_2"
  HUN_treaty_of_triannon_aat:0 "HUN_treaty_of_triannon_aat"

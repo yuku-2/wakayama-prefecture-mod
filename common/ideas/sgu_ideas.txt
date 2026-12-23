@@ -1,0 +1,665 @@
+# 新宮市 統合NF 国民精神定義案（v2・本体未投入）
+ideas = {
+	country = {
+		SGU_bud_drift_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { communism_drift = 0.05 political_power_factor = -0.10 }
+		}
+		SGU_bud_education_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { research_speed_factor = 0.10 }
+		}
+		SGU_bud_sangha_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.017 monthly_population = 0.05 }
+		}
+		SGU_bud_sangha_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 monthly_population = 0.10 consumer_goods_factor = 0.05 }
+		}
+		SGU_bud_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 political_power_factor = 0.10 consumer_goods_factor = 0.05 }
+		}
+		SGU_bud_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.052 political_power_factor = 0.10 monthly_population = 0.10 consumer_goods_factor = 0.05 }
+		}
+		SGU_bud_spirit_3 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.07 political_power_factor = 0.15 monthly_population = 0.10 consumer_goods_factor = 0.10 }
+		}
+		SGU_bud_jodo_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 }
+		}
+		SGU_com_ana_autogestion_2_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.10 trade_cost_for_target_factor = -0.10 }
+		}
+		SGU_com_ana_autogestion_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.10 }
+		}
+		SGU_com_ana_defense_council_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_org_factor = 0.10 }
+		}
+		SGU_com_ana_no_borders_call_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { war_support_factor = 0.10 justify_war_goal_time = -0.50 compliance_gain = 0.05 resistance_target = -0.10 }
+		}
+		SGU_com_ana_no_borders_communes_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { war_support_factor = 0.10 justify_war_goal_time = -0.50 compliance_gain = 0.05 resistance_target = -0.10 stability_factor = 0.055 }
+		}
+		SGU_com_ana_no_borders_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { war_support_factor = 0.10 justify_war_goal_time = -0.50 }
+		}
+		SGU_com_ana_no_ranks_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { conscription = 0.02 army_org_factor = -0.15 }
+		}
+		SGU_com_anarchist_society_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_weekly = -0.01 join_faction_tension = 1.0 }
+		}
+		SGU_com_anarchist_society_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_weekly = -0.01 production_speed_industrial_complex_factor = 0.1 production_speed_arms_factory_factor = 0.1 join_faction_tension = 1.0 }
+		}
+		SGU_com_anarchist_society_3 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_weekly = -0.01 production_speed_industrial_complex_factor = 0.1 production_speed_arms_factory_factor = 0.1 industrial_capacity_factory = 0.10 join_faction_tension = 1.0 }
+		}
+		SGU_com_anarchist_society_4 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_weekly = -0.01 production_speed_industrial_complex_factor = 0.1 production_speed_arms_factory_factor = 0.1 industrial_capacity_factory = 0.1 consumer_goods_factor = -0.10 join_faction_tension = 1.0 }
+		}
+		# 最終段階（東牟婁コミューン連合で到達。2026-12-23ユーザー指示、案・未決定）。
+		# 第4段階のプラス補正は維持し、stability_weekly だけを外す。
+		SGU_com_anarchist_society_5 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_industrial_complex_factor = 0.1 production_speed_arms_factory_factor = 0.1 industrial_capacity_factory = 0.1 consumer_goods_factor = -0.10 join_faction_tension = 1.0 }
+		}
+		SGU_com_cooperative_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.10 }
+		}
+		SGU_com_federation_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { trade_opinion_factor = 0.10 }
+		}
+		SGU_com_militia_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { conscription = 0.02 army_org_factor = -0.10 }
+		}
+		SGU_com_newspaper_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_advisor_cost_factor = -0.25 }
+		}
+		SGU_com_police_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { compliance_gain = 0.05 resistance_target = -0.10 }
+		}
+		SGU_com_public_welfare_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.083 monthly_population = 0.10 consumer_goods_factor = 0.10 }
+		}
+		SGU_com_regime_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.055 political_power_factor = 0.10 }
+		}
+		SGU_com_return_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { communism_drift = 0.05 political_power_factor = -0.10 }
+		}
+		SGU_com_soc_education_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { research_speed_factor = 0.15 }
+		}
+		SGU_com_socialist_society_cooperative_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.10 political_power_factor = 0.10 }
+		}
+		SGU_com_socialist_society_public_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.083 monthly_population = 0.10 consumer_goods_factor = 0.10 political_power_factor = 0.10 }
+		}
+		SGU_com_youth_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { research_speed_factor = 0.10 }
+		}
+		SGU_con_s_conference_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.083 compliance_gain = 0.05 resistance_target = -0.10 political_power_factor = 0.10 trade_opinion_factor = 0.10 }
+		}
+		SGU_con_s_external_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { trade_opinion_factor = 0.10 trade_cost_for_target_factor = -0.05 }
+		}
+		SGU_con_s_external_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { trade_opinion_factor = 0.15 trade_cost_for_target_factor = -0.10 political_power_factor = 0.05 }
+		}
+		SGU_con_seko_late_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.15 }
+		}
+		SGU_con_seko_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.10 }
+		}
+		SGU_con_u_conference_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.083 political_power_factor = 0.10 trade_opinion_factor = 0.10 }
+		}
+		SGU_con_u_union_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.017 political_power_factor = 0.05 trade_opinion_factor = 0.10 }
+		}
+		SGU_con_u_union_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 political_power_factor = 0.10 research_speed_factor = 0.03 consumer_goods_factor = -0.03 trade_opinion_factor = 0.10 }
+		}
+		SGU_con_u_union_spirit_3 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 political_power_factor = 0.10 research_speed_factor = 0.05 consumer_goods_factor = -0.05 trade_opinion_factor = 0.15 }
+		}
+		SGU_con_u_fiscal_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.05 consumer_goods_factor = -0.05 }
+		}
+		SGU_con_u_fiscal_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.10 consumer_goods_factor = -0.10 stability_factor = 0.028 }
+		}
+		SGU_con_ueda_late_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.083 }
+		}
+		SGU_con_ueda_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.055 }
+		}
+		SGU_ind2_capstone_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_factory = 0.10 production_speed_buildings_factor = 0.10 stability_factor = 0.028 }
+		}
+		SGU_ind2_construction_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_buildings_factor = 0.10 }
+		}
+		SGU_ind2_food_reserve_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.055 non_core_manpower = 0.10 }
+		}
+		SGU_ind_base_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.10 }
+		}
+		SGU_ind_focus_energy_late_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_factory = 0.15 state_resources_factor = 0.15 }
+		}
+		SGU_ind_focus_energy_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_factory = 0.10 state_resources_factor = 0.10 }
+		}
+		SGU_ind_focus_port_late_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_dockyard = 0.15 trade_cost_for_target_factor = -0.15 }
+		}
+		SGU_ind_focus_port_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { industrial_capacity_dockyard = 0.10 trade_cost_for_target_factor = -0.10 }
+		}
+		SGU_ind_focus_timber_late_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_industrial_complex_factor = 0.15 state_resources_factor = 0.10 stability_factor = 0.028 }
+		}
+		SGU_ind_focus_timber_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_industrial_complex_factor = 0.10 state_resources_factor = 0.10 stability_factor = 0.028 }
+		}
+		SGU_mil2_capstone_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_attack_factor = 0.10 army_defence_factor = 0.10 production_speed_bunker_factor = 0.10 production_speed_coastal_bunker_factor = 0.10 }
+		}
+		SGU_mil2_coast_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { navy_org_factor = 0.05 production_speed_coastal_bunker_factor = 0.10 }
+		}
+		SGU_mil2_comms_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_org_factor = 0.05 command_power_gain_mult = 0.10 }
+		}
+		SGU_mil2_mountain_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { modifier_army_sub_unit_mountaineers_attack_factor = 0.10 modifier_army_sub_unit_mountaineers_defence_factor = 0.10 }
+		}
+		SGU_mil_coast_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { navy_org_factor = 0.10 }
+		}
+		SGU_mil_defense_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_attack_factor = 0.10 army_org_factor = 0.05 production_speed_bunker_factor = 0.10 production_speed_coastal_bunker_factor = 0.10 }
+		}
+		SGU_mil_district_mass_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_org_factor = 0.05 conscription = 0.02 }
+		}
+		SGU_mil_district_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_org_factor = 0.05 }
+		}
+		SGU_miz_admin_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.05 stability_factor = 0.028 }
+		}
+		SGU_miz_admin_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = 0.10 stability_factor = 0.028 }
+		}
+		SGU_miz_school_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { research_speed_factor = 0.10 }
+		}
+		SGU_miz_university_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { research_speed_factor = 0.10 political_power_factor = 0.10 }
+		}
+		SGU_miz_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 political_power_factor = 0.10 }
+		}
+		SGU_miz_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.052 political_power_factor = 0.15 }
+		}
+		SGU_miz_spirit_3 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.07 political_power_factor = 0.15 }
+		}
+		SGU_miz_order_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.035 political_power_factor = 0.10 }
+		}
+		SGU_timed_crisis_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { war_support_factor = 0.10 stability_factor = 0.028 }
+		}
+		SGU_timed_culture_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 monthly_population = 0.05 }
+		}
+		SGU_timed_oath_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { army_org_factor = 0.05 war_support_factor = 0.05 }
+		}
+		SGU_uni_shrine_spirit_1 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 war_support_factor = 0.05 }
+		}
+		SGU_uni_shrine_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.055 war_support_factor = 0.10 compliance_gain = 0.05 }
+		}
+		SGU_uni_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.028 war_support_factor = 0.10 resistance_target = -0.10 }
+		}
+		SGU_uni_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { stability_factor = 0.055 war_support_factor = 0.15 resistance_target = -0.15 navy_org_factor = 0.10 }
+		}
+		# 判断不要の修正（2026-12-23）: フラグのみ方針へ付けた実効果
+		SGU_u_overtime_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { consumer_goods_factor = -0.03 }
+		}
+		SGU_s_attract_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { trade_opinion_factor = 0.10 }
+		}
+		SGU_com_admin_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_advisor_cost_factor = -0.10 }
+		}
+		SGU_bud_josenji_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { monthly_population = 0.05 }
+		}
+		SGU_miz_ando_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { resistance_target = -0.05 }
+		}
+		# 開始時デバフ（2026-12-23ユーザー指示、案・未決定）。新宮市のみ。
+		# 新宮特有3件のみ。共通分3件は2026-12-23ユーザー指示で外した。
+		# 解除は共有の工業ツリーと各ルートの政権樹立・節目に紐付け、
+		# 全7ルートで解除できる。段階解除は弱い段階（_2）へ差し替えてから削除する。
+		SGU_start_border_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { monthly_population = -0.20 industrial_capacity_factory = -0.10 stability_factor = -0.10 trade_opinion_factor = -0.10 }
+		}
+		SGU_start_border_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { monthly_population = -0.10 industrial_capacity_factory = -0.05 stability_factor = -0.05 trade_opinion_factor = -0.05 }
+		}
+		SGU_start_dam_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_buildings_factor = -0.10 production_speed_infrastructure_factor = -0.10 }
+		}
+		SGU_start_dam_spirit_2 = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { production_speed_buildings_factor = -0.05 production_speed_infrastructure_factor = -0.05 }
+		}
+		SGU_start_shrine_spirit = {
+			allowed = { original_tag = SGU }
+			allowed_civil_war = { always = yes }
+			modifier = { political_power_factor = -0.10 }
+		}
+	}
+
+	# 新宮市 生産（工業会社）（2026-12-22 MIOを除く5分類への振り分け）
+	industrial_concern = {
+		# 2026-12-22 最近のアプデ国家（独・墺・洪・白・剛・ペルシア・イラク・アフガン・日・中・比・南米・北欧）の
+		# 工業会社を勉強して付け替え。特性は業種に合わせ、石炭の付く industrial_concern 特性の流用をやめた。
+		# 研究ボーナスは単独0.15か0.10+0.05の分割、銀行は消費財需要-0.10前後、費用は50〜150でばらつくのが水準。
+		SGU_shingu_shinkin = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_small_business }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+			}
+			traits = { SGU_shinkin_trait }
+			modifier = { consumer_goods_factor = -0.05 }
+		}
+		SGU_tomoegawa_paper = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_pulp }
+			cost = 150
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+				cat_production = 0.05
+			}
+			traits = { SGU_pulp_paper_trait }
+		}
+		SGU_honshu_paper = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_energy_chem }
+			cost = 150
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.10
+				industry = 0.05
+			}
+			traits = { SGU_honshu_paper_trait }
+		}
+		SGU_kinan = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_machine_shop }
+			cost = 150
+			removal_cost = 10
+			research_bonus = {
+				construction_tech = 0.10
+				industry = 0.05
+			}
+			traits = { SGU_kinan_trait }
+			modifier = { production_factory_efficiency_gain_factor = 0.05 }
+		}
+		SGU_yamaichi_mokuzai = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind_sawmill }
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+			}
+			traits = { SGU_yamaichi_trait }
+			modifier = { production_speed_industrial_complex_factor = 0.05 }
+		}
+		SGU_shokuen = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_fish_processing }
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_food_processing_trait }
+			modifier = { consumer_goods_factor = -0.05 }
+		}
+		SGU_shingu_forestry_coop = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_thinning }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_forestry_coop_trait }
+		}
+		SGU_miwasaki_fishery_coop = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind_fishery }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				naval_equipment = 0.05
+			}
+			traits = { SGU_miwasaki_trait }
+		}
+		SGU_shingu_timber_coop = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind_coop }
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+				cat_production = 0.05
+			}
+			traits = { SGU_timber_coop_trait }
+			modifier = { local_resources_factor = 0.05 }
+		}
+		# 2026-12-22 工業会社の追加調査で追加
+		# 夏山組: 新宮市三輪崎本社、建築・港湾・土木、起重機船による浚渫・防波堤工事
+		SGU_natsuyama_gumi = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_dredge }
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				construction_tech = 0.10
+			}
+			traits = { SGU_natsuyama_trait }
+		}
+		# 海邊組: 新宮市三輪崎本社、土木・鋼構造物・舗装・浚渫の総合建設業
+		SGU_kaiben_gumi = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_construction_corps }
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				construction_tech = 0.05
+				industry = 0.05
+			}
+			traits = { SGU_kaiben_trait }
+		}
+		# 新宮港埠頭: 新宮市三輪崎本店、市の第三セクター、港湾運送と新宮港指定管理
+		SGU_shingu_port_wharf = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_trade_office }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				naval_equipment = 0.05
+			}
+			traits = { SGU_port_wharf_trait }
+		}
+		# 新宮運送: 新宮市五新本社、一般貨物運送と冷凍・冷蔵・常温の3温度帯配送
+		SGU_shingu_transport = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_ind2_road168 has_completed_focus = SGU_ind_road } }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_shingu_transport_trait }
+		}
+		# 新宮ガス: 新宮市あけぼの本社、都市ガス事業と液化石油ガス製造・販売、LNG貯槽
+		SGU_shingu_gas = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_grid }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_shingu_gas_trait }
+		}
+		# 関三吉商店: 新宮市橋本本店、建設管工資材（鋼管・鉄鋼・配管設備）の販売と防護柵設置工事
+		SGU_seki_sankichi = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_cement }
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_seki_sankichi_trait }
+		}
+		# 新宮漁業協同組合: 新宮市王子町、三輪崎漁協とは別の漁協、船びき網・まき網・一本釣り
+		SGU_shingu_fishery_coop = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind_fishery }
+			cost = 50
+			removal_cost = 10
+			research_bonus = {
+				naval_equipment = 0.05
+			}
+			traits = { SGU_shingu_fishery_trait }
+		}
+		# 尾﨑酒造: 新宮市船町本店、清酒・焼酎・リキュール製造、代表銘柄「太平洋」、木の酒の商品化
+		SGU_ozaki_sake = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_food_reserve }
+			cost = 50
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { SGU_ozaki_sake_trait }
+		}
+	}
+}

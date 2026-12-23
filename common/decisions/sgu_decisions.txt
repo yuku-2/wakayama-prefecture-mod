@@ -1,0 +1,871 @@
+# 新宮市NF v5 ディシジョン上田=生活機能連携と自治連合加盟、世耕=政治工作
+# make_decisions.py で生成。手で編集しないこと。
+sgu_focus_category = {
+
+	sgu_u_agreement_NCK = { # 生活機能連携協定の申し入れ（那智勝浦町）所要180日・連携度+20（上限100）。連携度40以上で加盟勧誘の受諾率が上がる
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_wide_decisions NCK = { exists = yes is_subject = no } }
+		available = { NCK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NCK } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_NCK_tt }
+		remove_effect = { if = { limit = { NCK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NCK } } add_to_variable = { SGU_coop_NCK = 20 } if = { limit = { check_variable = { SGU_coop_NCK > 100 } } set_variable = { SGU_coop_NCK = 100 } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { check_variable = { SGU_coop_NCK > 39 } } NCK = { set_country_flag = SGU_u_life_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_agreement_TAI = { # 生活機能連携協定の申し入れ（太地町）所要180日・連携度+20（上限100）。連携度40以上で加盟勧誘の受諾率が上がる
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_wide_decisions TAI = { exists = yes is_subject = no } }
+		available = { TAI = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TAI } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_TAI_tt }
+		remove_effect = { if = { limit = { TAI = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TAI } } add_to_variable = { SGU_coop_TAI = 20 } if = { limit = { check_variable = { SGU_coop_TAI > 100 } } set_variable = { SGU_coop_TAI = 100 } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { check_variable = { SGU_coop_TAI > 39 } } TAI = { set_country_flag = SGU_u_life_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_agreement_KZG = { # 生活機能連携協定の申し入れ（古座川町）所要180日・連携度+20（上限100）。連携度40以上で加盟勧誘の受諾率が上がる
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_wide_decisions KZG = { exists = yes is_subject = no } }
+		available = { KZG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KZG } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_KZG_tt }
+		remove_effect = { if = { limit = { KZG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KZG } } add_to_variable = { SGU_coop_KZG = 20 } if = { limit = { check_variable = { SGU_coop_KZG > 100 } } set_variable = { SGU_coop_KZG = 100 } } KZG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { check_variable = { SGU_coop_KZG > 39 } } KZG = { set_country_flag = SGU_u_life_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_agreement_KSM = { # 生活機能連携協定の申し入れ（串本町）所要180日・連携度+20（上限100）。連携度40以上で加盟勧誘の受諾率が上がる
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_wide_decisions KSM = { exists = yes is_subject = no } }
+		available = { KSM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KSM } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_KSM_tt }
+		remove_effect = { if = { limit = { KSM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KSM } } add_to_variable = { SGU_coop_KSM = 20 } if = { limit = { check_variable = { SGU_coop_KSM > 100 } } set_variable = { SGU_coop_KSM = 100 } } KSM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { check_variable = { SGU_coop_KSM > 39 } } KSM = { set_country_flag = SGU_u_life_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_agreement_KTY = { # 生活機能連携協定の申し入れ（北山村）所要180日・連携度+20（上限100）。連携度40以上で加盟勧誘の受諾率が上がる
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_wide_decisions KTY = { exists = yes is_subject = no } }
+		available = { KTY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KTY } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_KTY_tt }
+		remove_effect = { if = { limit = { KTY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KTY } } add_to_variable = { SGU_coop_KTY = 20 } if = { limit = { check_variable = { SGU_coop_KTY > 100 } } set_variable = { SGU_coop_KTY = 100 } } KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { check_variable = { SGU_coop_KTY > 39 } } KTY = { set_country_flag = SGU_u_life_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_NCK = { # 政治工作（那智勝浦町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_political_work NCK = { exists = yes is_subject = no } }
+		available = { NCK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NCK } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_NCK_tt }
+		remove_effect = { if = { limit = { NCK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NCK } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_NCK = 25 } } else = { add_to_variable = { SGU_inf_NCK = 20 } } if = { limit = { check_variable = { SGU_inf_NCK > 100 } } set_variable = { SGU_inf_NCK = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_NCK = { # 従属の受け入れ交渉（那智勝浦町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_political_work NCK = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_NCK > 59 } NCK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NCK } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_NCK > 99 } } random_list = { 95 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_NCK > 79 } } random_list = { 80 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_NCK > 99 } } random_list = { 90 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_NCK > 79 } } random_list = { 70 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { NCK = { set_politics = { ruling_party = neutrality } } puppet = NCK country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_NCK = 2 } create_wargoal = { type = puppet_wargoal_focus target = NCK } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_TAI = { # 政治工作（太地町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_coastal_open TAI = { exists = yes is_subject = no } }
+		available = { TAI = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TAI } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_TAI_tt }
+		remove_effect = { if = { limit = { TAI = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TAI } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_TAI = 25 } } else = { add_to_variable = { SGU_inf_TAI = 20 } } if = { limit = { check_variable = { SGU_inf_TAI > 100 } } set_variable = { SGU_inf_TAI = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_TAI = { # 従属の受け入れ交渉（太地町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_coastal_open TAI = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_TAI > 59 } TAI = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TAI } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TAI > 99 } } random_list = { 95 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TAI > 79 } } random_list = { 80 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_TAI > 99 } } random_list = { 90 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_TAI > 79 } } random_list = { 70 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { TAI = { set_politics = { ruling_party = neutrality } } puppet = TAI country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_TAI = 2 } create_wargoal = { type = puppet_wargoal_focus target = TAI } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KSM = { # 政治工作（串本町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_coastal_open KSM = { exists = yes is_subject = no } }
+		available = { KSM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KSM } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KSM_tt }
+		remove_effect = { if = { limit = { KSM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KSM } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KSM = 25 } } else = { add_to_variable = { SGU_inf_KSM = 20 } } if = { limit = { check_variable = { SGU_inf_KSM > 100 } } set_variable = { SGU_inf_KSM = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KSM = { # 従属の受け入れ交渉（串本町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_coastal_open KSM = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KSM > 59 } KSM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KSM } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KSM > 99 } } random_list = { 95 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KSM > 79 } } random_list = { 80 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KSM > 99 } } random_list = { 90 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KSM > 79 } } random_list = { 70 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { KSM = { set_politics = { ruling_party = neutrality } } puppet = KSM country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KSM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KSM } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KIH = { # 政治工作（紀宝町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_coastal_open KIH = { exists = yes is_subject = no } }
+		available = { KIH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KIH } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KIH_tt }
+		remove_effect = { if = { limit = { KIH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KIH } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KIH = 25 } } else = { add_to_variable = { SGU_inf_KIH = 20 } } if = { limit = { check_variable = { SGU_inf_KIH > 100 } } set_variable = { SGU_inf_KIH = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KIH = { # 従属の受け入れ交渉（紀宝町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_coastal_open KIH = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KIH > 59 } KIH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KIH } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KIH > 99 } } random_list = { 95 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KIH > 79 } } random_list = { 80 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KIH > 99 } } random_list = { 90 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KIH > 79 } } random_list = { 70 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { KIH = { set_politics = { ruling_party = neutrality } } puppet = KIH country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KIH = 2 } create_wargoal = { type = puppet_wargoal_focus target = KIH } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KZG = { # 政治工作（古座川町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_completed_focus = SGU_s_yoshino KZG = { exists = yes is_subject = no } }
+		available = { KZG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KZG } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KZG_tt }
+		remove_effect = { if = { limit = { KZG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KZG } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KZG = 25 } } else = { add_to_variable = { SGU_inf_KZG = 20 } } if = { limit = { check_variable = { SGU_inf_KZG > 100 } } set_variable = { SGU_inf_KZG = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KZG = { # 従属の受け入れ交渉（古座川町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_completed_focus = SGU_s_yoshino KZG = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KZG > 59 } KZG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KZG } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KZG > 99 } } random_list = { 95 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KZG > 79 } } random_list = { 80 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KZG > 99 } } random_list = { 90 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KZG > 79 } } random_list = { 70 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { KZG = { set_politics = { ruling_party = neutrality } } puppet = KZG country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KZG = 2 } create_wargoal = { type = puppet_wargoal_focus target = KZG } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KTY = { # 政治工作（北山村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_completed_focus = SGU_s_yoshino KTY = { exists = yes is_subject = no } }
+		available = { KTY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KTY } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KTY_tt }
+		remove_effect = { if = { limit = { KTY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KTY } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KTY = 25 } } else = { add_to_variable = { SGU_inf_KTY = 20 } } if = { limit = { check_variable = { SGU_inf_KTY > 100 } } set_variable = { SGU_inf_KTY = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KTY = { # 従属の受け入れ交渉（北山村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_completed_focus = SGU_s_yoshino KTY = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KTY > 59 } KTY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KTY } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KTY > 99 } } random_list = { 95 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 5 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KTY > 79 } } random_list = { 80 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 20 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 60 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KTY > 99 } } random_list = { 90 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 10 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KTY > 79 } } random_list = { 70 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 50 = { KTY = { set_politics = { ruling_party = neutrality } } puppet = KTY country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KTY = 2 } create_wargoal = { type = puppet_wargoal_focus target = KTY } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_MHM = { # 政治工作（御浜町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_south_open MHM = { exists = yes is_subject = no } }
+		available = { MHM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = MHM } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_MHM_tt }
+		remove_effect = { if = { limit = { MHM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = MHM } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_MHM = 25 } } else = { add_to_variable = { SGU_inf_MHM = 20 } } if = { limit = { check_variable = { SGU_inf_MHM > 100 } } set_variable = { SGU_inf_MHM = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_MHM = { # 従属の受け入れ交渉（御浜町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_south_open MHM = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_MHM > 59 } MHM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = MHM } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_MHM > 99 } } random_list = { 85 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 15 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_MHM > 79 } } random_list = { 65 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 35 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 45 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 55 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_MHM > 99 } } random_list = { 75 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 25 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_MHM > 79 } } random_list = { 55 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 45 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 35 = { MHM = { set_politics = { ruling_party = neutrality } } puppet = MHM country_event = { id = sgu_v4.3 } } 65 = { divide_variable = { SGU_inf_MHM = 2 } create_wargoal = { type = puppet_wargoal_focus target = MHM } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KMA = { # 政治工作（熊野市）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_kumano_open KMA = { exists = yes is_subject = no } }
+		available = { KMA = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KMA } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KMA_tt }
+		remove_effect = { if = { limit = { KMA = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KMA } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KMA = 25 } } else = { add_to_variable = { SGU_inf_KMA = 20 } } if = { limit = { check_variable = { SGU_inf_KMA > 100 } } set_variable = { SGU_inf_KMA = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KMA = { # 従属の受け入れ交渉（熊野市）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_kumano_open KMA = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KMA > 59 } KMA = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KMA } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KMA > 99 } } random_list = { 85 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 15 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KMA > 79 } } random_list = { 65 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 35 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 45 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 55 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KMA > 99 } } random_list = { 75 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 25 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KMA > 79 } } random_list = { 55 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 45 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 35 = { KMA = { set_politics = { ruling_party = neutrality } } puppet = KMA country_event = { id = sgu_v4.3 } } 65 = { divide_variable = { SGU_inf_KMA = 2 } create_wargoal = { type = puppet_wargoal_focus target = KMA } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_TNB = { # 政治工作（田辺市）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_tanabe_open TNB = { exists = yes is_subject = no } }
+		available = { TNB = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNB } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_TNB_tt }
+		remove_effect = { if = { limit = { TNB = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNB } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_TNB = 25 } } else = { add_to_variable = { SGU_inf_TNB = 20 } } if = { limit = { check_variable = { SGU_inf_TNB > 100 } } set_variable = { SGU_inf_TNB = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_TNB = { # 従属の受け入れ交渉（田辺市）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_tanabe_open TNB = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_TNB > 59 } TNB = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNB } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TNB > 99 } } random_list = { 85 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 15 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TNB > 79 } } random_list = { 65 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 35 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 45 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 55 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_TNB > 99 } } random_list = { 75 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 25 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_TNB > 79 } } random_list = { 55 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 45 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 35 = { TNB = { set_politics = { ruling_party = neutrality } } puppet = TNB country_event = { id = sgu_v4.3 } } 65 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_SKY = { # 政治工作（下北山村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_open SKY = { exists = yes is_subject = no } }
+		available = { SKY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SKY } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_SKY_tt }
+		remove_effect = { if = { limit = { SKY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SKY } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_SKY = 25 } } else = { add_to_variable = { SGU_inf_SKY = 20 } } if = { limit = { check_variable = { SGU_inf_SKY > 100 } } set_variable = { SGU_inf_SKY = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_SKY = { # 従属の受け入れ交渉（下北山村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_open SKY = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_SKY > 59 } SKY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SKY } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SKY > 99 } } random_list = { 70 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SKY > 79 } } random_list = { 50 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_SKY > 99 } } random_list = { 60 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_SKY > 79 } } random_list = { 40 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { SKY = { set_politics = { ruling_party = neutrality } } puppet = SKY country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_SKY = 2 } create_wargoal = { type = puppet_wargoal_focus target = SKY } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_TTG = { # 政治工作（十津川村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_open TTG = { exists = yes is_subject = no } }
+		available = { TTG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TTG } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_TTG_tt }
+		remove_effect = { if = { limit = { TTG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TTG } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_TTG = 25 } } else = { add_to_variable = { SGU_inf_TTG = 20 } } if = { limit = { check_variable = { SGU_inf_TTG > 100 } } set_variable = { SGU_inf_TTG = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_TTG = { # 従属の受け入れ交渉（十津川村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_open TTG = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_TTG > 59 } TTG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TTG } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TTG > 99 } } random_list = { 70 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TTG > 79 } } random_list = { 50 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_TTG > 99 } } random_list = { 60 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_TTG > 79 } } random_list = { 40 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { TTG = { set_politics = { ruling_party = neutrality } } puppet = TTG country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_TTG = 2 } create_wargoal = { type = puppet_wargoal_focus target = TTG } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KKM = { # 政治工作（上北山村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open KKM = { exists = yes is_subject = no } }
+		available = { KKM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KKM } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KKM_tt }
+		remove_effect = { if = { limit = { KKM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KKM } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KKM = 25 } } else = { add_to_variable = { SGU_inf_KKM = 20 } } if = { limit = { check_variable = { SGU_inf_KKM > 100 } } set_variable = { SGU_inf_KKM = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KKM = { # 従属の受け入れ交渉（上北山村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open KKM = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KKM > 59 } KKM = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KKM } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KKM > 99 } } random_list = { 70 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KKM > 79 } } random_list = { 50 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KKM > 99 } } random_list = { 60 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KKM > 79 } } random_list = { 40 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { KKM = { set_politics = { ruling_party = neutrality } } puppet = KKM country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_KKM = 2 } create_wargoal = { type = puppet_wargoal_focus target = KKM } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KWK = { # 政治工作（川上村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open KWK = { exists = yes is_subject = no } }
+		available = { KWK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KWK } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KWK_tt }
+		remove_effect = { if = { limit = { KWK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KWK } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KWK = 25 } } else = { add_to_variable = { SGU_inf_KWK = 20 } } if = { limit = { check_variable = { SGU_inf_KWK > 100 } } set_variable = { SGU_inf_KWK = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KWK = { # 従属の受け入れ交渉（川上村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open KWK = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KWK > 59 } KWK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KWK } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KWK > 99 } } random_list = { 70 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KWK > 79 } } random_list = { 50 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KWK > 99 } } random_list = { 60 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KWK > 79 } } random_list = { 40 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { KWK = { set_politics = { ruling_party = neutrality } } puppet = KWK country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_KWK = 2 } create_wargoal = { type = puppet_wargoal_focus target = KWK } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_TNK = { # 政治工作（天川村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open TNK = { exists = yes is_subject = no } }
+		available = { TNK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNK } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_TNK_tt }
+		remove_effect = { if = { limit = { TNK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNK } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_TNK = 25 } } else = { add_to_variable = { SGU_inf_TNK = 20 } } if = { limit = { check_variable = { SGU_inf_TNK > 100 } } set_variable = { SGU_inf_TNK = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_TNK = { # 従属の受け入れ交渉（天川村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open TNK = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_TNK > 59 } TNK = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNK } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TNK > 99 } } random_list = { 70 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_TNK > 79 } } random_list = { 50 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_TNK > 99 } } random_list = { 60 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_TNK > 79 } } random_list = { 40 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { TNK = { set_politics = { ruling_party = neutrality } } puppet = TNK country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_TNK = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNK } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_NSG = { # 政治工作（野迫川村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open NSG = { exists = yes is_subject = no } }
+		available = { NSG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NSG } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_NSG_tt }
+		remove_effect = { if = { limit = { NSG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NSG } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_NSG = 25 } } else = { add_to_variable = { SGU_inf_NSG = 20 } } if = { limit = { check_variable = { SGU_inf_NSG > 100 } } set_variable = { SGU_inf_NSG = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_NSG = { # 従属の受け入れ交渉（野迫川村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open NSG = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_NSG > 59 } NSG = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = NSG } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_NSG > 99 } } random_list = { 70 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_NSG > 79 } } random_list = { 50 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_NSG > 99 } } random_list = { 60 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_NSG > 79 } } random_list = { 40 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { NSG = { set_politics = { ruling_party = neutrality } } puppet = NSG country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_NSG = 2 } create_wargoal = { type = puppet_wargoal_focus target = NSG } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_GOJ = { # 政治工作（五條市）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_open GOJ = { exists = yes is_subject = no } }
+		available = { GOJ = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = GOJ } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_GOJ_tt }
+		remove_effect = { if = { limit = { GOJ = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = GOJ } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_GOJ = 25 } } else = { add_to_variable = { SGU_inf_GOJ = 20 } } if = { limit = { check_variable = { SGU_inf_GOJ > 100 } } set_variable = { SGU_inf_GOJ = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_GOJ = { # 従属の受け入れ交渉（五條市）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_open GOJ = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_GOJ > 59 } GOJ = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = GOJ } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_GOJ > 99 } } random_list = { 70 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_GOJ > 79 } } random_list = { 50 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_GOJ > 99 } } random_list = { 60 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_GOJ > 79 } } random_list = { 40 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { GOJ = { set_politics = { ruling_party = neutrality } } puppet = GOJ country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_GOJ = 2 } create_wargoal = { type = puppet_wargoal_focus target = GOJ } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_YSN = { # 政治工作（吉野町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_open YSN = { exists = yes is_subject = no } }
+		available = { YSN = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = YSN } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_YSN_tt }
+		remove_effect = { if = { limit = { YSN = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = YSN } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_YSN = 25 } } else = { add_to_variable = { SGU_inf_YSN = 20 } } if = { limit = { check_variable = { SGU_inf_YSN > 100 } } set_variable = { SGU_inf_YSN = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_YSN = { # 従属の受け入れ交渉（吉野町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_open YSN = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_YSN > 59 } YSN = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = YSN } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_YSN > 99 } } random_list = { 70 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_YSN > 79 } } random_list = { 50 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_YSN > 99 } } random_list = { 60 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_YSN > 79 } } random_list = { 40 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { YSN = { set_politics = { ruling_party = neutrality } } puppet = YSN country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_YSN = 2 } create_wargoal = { type = puppet_wargoal_focus target = YSN } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_OYD = { # 政治工作（大淀町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_open OYD = { exists = yes is_subject = no } }
+		available = { OYD = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OYD } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_OYD_tt }
+		remove_effect = { if = { limit = { OYD = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OYD } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_OYD = 25 } } else = { add_to_variable = { SGU_inf_OYD = 20 } } if = { limit = { check_variable = { SGU_inf_OYD > 100 } } set_variable = { SGU_inf_OYD = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_OYD = { # 従属の受け入れ交渉（大淀町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_open OYD = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_OYD > 59 } OYD = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OYD } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_OYD > 99 } } random_list = { 70 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_OYD > 79 } } random_list = { 50 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_OYD > 99 } } random_list = { 60 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_OYD > 79 } } random_list = { 40 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { OYD = { set_politics = { ruling_party = neutrality } } puppet = OYD country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_OYD = 2 } create_wargoal = { type = puppet_wargoal_focus target = OYD } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_SMC = { # 政治工作（下市町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open SMC = { exists = yes is_subject = no } }
+		available = { SMC = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SMC } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_SMC_tt }
+		remove_effect = { if = { limit = { SMC = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SMC } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_SMC = 25 } } else = { add_to_variable = { SGU_inf_SMC = 20 } } if = { limit = { check_variable = { SGU_inf_SMC > 100 } } set_variable = { SGU_inf_SMC = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_SMC = { # 従属の受け入れ交渉（下市町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open SMC = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_SMC > 59 } SMC = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SMC } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SMC > 99 } } random_list = { 70 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SMC > 79 } } random_list = { 50 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_SMC > 99 } } random_list = { 60 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_SMC > 79 } } random_list = { 40 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { SMC = { set_politics = { ruling_party = neutrality } } puppet = SMC country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_SMC = 2 } create_wargoal = { type = puppet_wargoal_focus target = SMC } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_KRT = { # 政治工作（黒滝村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open KRT = { exists = yes is_subject = no } }
+		available = { KRT = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KRT } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_KRT_tt }
+		remove_effect = { if = { limit = { KRT = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KRT } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_KRT = 25 } } else = { add_to_variable = { SGU_inf_KRT = 20 } } if = { limit = { check_variable = { SGU_inf_KRT > 100 } } set_variable = { SGU_inf_KRT = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_KRT = { # 従属の受け入れ交渉（黒滝村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open KRT = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_KRT > 59 } KRT = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = KRT } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KRT > 99 } } random_list = { 70 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_KRT > 79 } } random_list = { 50 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_KRT > 99 } } random_list = { 60 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_KRT > 79 } } random_list = { 40 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { KRT = { set_politics = { ruling_party = neutrality } } puppet = KRT country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_KRT = 2 } create_wargoal = { type = puppet_wargoal_focus target = KRT } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_HGY = { # 政治工作（東吉野村）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_yoshino_deep_open HGY = { exists = yes is_subject = no } }
+		available = { HGY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = HGY } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_HGY_tt }
+		remove_effect = { if = { limit = { HGY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = HGY } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_HGY = 25 } } else = { add_to_variable = { SGU_inf_HGY = 20 } } if = { limit = { check_variable = { SGU_inf_HGY > 100 } } set_variable = { SGU_inf_HGY = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_HGY = { # 従属の受け入れ交渉（東吉野村）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_yoshino_deep_open HGY = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_HGY > 59 } HGY = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = HGY } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_HGY > 99 } } random_list = { 70 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_HGY > 79 } } random_list = { 50 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_HGY > 99 } } random_list = { 60 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_HGY > 79 } } random_list = { 40 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { HGY = { set_politics = { ruling_party = neutrality } } puppet = HGY country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_HGY = 2 } create_wargoal = { type = puppet_wargoal_focus target = HGY } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_SRH = { # 政治工作（白浜町）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_wide_open SRH = { exists = yes is_subject = no } }
+		available = { SRH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SRH } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_SRH_tt }
+		remove_effect = { if = { limit = { SRH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SRH } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_SRH = 25 } } else = { add_to_variable = { SGU_inf_SRH = 20 } } if = { limit = { check_variable = { SGU_inf_SRH > 100 } } set_variable = { SGU_inf_SRH = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_SRH = { # 従属の受け入れ交渉（白浜町）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_wide_open SRH = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_SRH > 59 } SRH = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = SRH } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SRH > 99 } } random_list = { 70 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_SRH > 79 } } random_list = { 50 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_SRH > 99 } } random_list = { 60 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_SRH > 79 } } random_list = { 40 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { SRH = { set_politics = { ruling_party = neutrality } } puppet = SRH country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_SRH = 2 } create_wargoal = { type = puppet_wargoal_focus target = SRH } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_s_work_OWS = { # 政治工作（尾鷲市）所要90日・浸透度+20（政治工作の浸透の後は+25、上限100）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_wide_open OWS = { exists = yes is_subject = no } }
+		available = { OWS = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OWS } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_inf_OWS_tt }
+		remove_effect = { if = { limit = { OWS = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OWS } } if = { limit = { has_country_flag = SGU_s_infiltration_strong } add_to_variable = { SGU_inf_OWS = 25 } } else = { add_to_variable = { SGU_inf_OWS = 20 } } if = { limit = { check_variable = { SGU_inf_OWS > 100 } } set_variable = { SGU_inf_OWS = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_subord_OWS = { # 従属の受け入れ交渉（尾鷲市）浸透度60以上。受諾率は浸透度と距離で変わり、拒否時は傀儡化の宣戦事由を獲得する
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_s_subordination_ready has_country_flag = SGU_s_wide_open OWS = { exists = yes is_subject = no } }
+		available = { check_variable = { SGU_inf_OWS > 59 } OWS = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = OWS } }
+		cost = 25
+		days_re_enable = 365
+		complete_effect = {
+			if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_OWS > 99 } } random_list = { 70 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 30 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong check_variable = { SGU_inf_OWS > 79 } } random_list = { 50 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 50 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { has_country_flag = SGU_s_subordination_strong } random_list = { 30 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 70 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { NOT = { has_country_flag = SGU_s_subordination_strong } check_variable = { SGU_inf_OWS > 99 } } random_list = { 60 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 40 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } } else_if = { limit = { check_variable = { SGU_inf_OWS > 79 } } random_list = { 40 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 60 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } } else = { random_list = { 20 = { OWS = { set_politics = { ruling_party = neutrality } } puppet = OWS country_event = { id = sgu_v4.3 } } 80 = { divide_variable = { SGU_inf_OWS = 2 } create_wargoal = { type = puppet_wargoal_focus target = OWS } country_event = { id = sgu_v4.4 } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_hng_liberate = { # 本宮町の分離と自治連合への加盟。田辺市から切り離し、自治を保った加盟国にする
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_u_hng_liberate_ready HNG = { exists = no } }
+		available = { check_variable = { SGU_coop_TNB > 59 } TNB = { exists = yes has_war = no is_subject = no is_ai = yes controls_state = 72 controls_state = 75 controls_state = 81 controls_state = 93 controls_state = 94 } NOT = { has_war_with = TNB } }
+		cost = 100
+		days_re_enable = 365
+		complete_effect = {
+			add_stability = -0.02
+			random_list = {
+				80 = { 72 = { transfer_state_to = HNG } 75 = { transfer_state_to = HNG } 81 = { transfer_state_to = HNG } 93 = { transfer_state_to = HNG } 94 = { transfer_state_to = HNG } HNG = { set_politics = { ruling_party = democratic elections_allowed = yes } set_country_flag = SGU_u_life_cooperation add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } give_guarantee = HNG if = { limit = { has_country_flag = SGU_u_union_unlocked } add_to_faction = HNG } country_event = { id = sgu_v4.1 } }
+				20 = { divide_variable = { SGU_coop_TNB = 2 } country_event = { id = sgu_v4.2 } }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_s_hng_puppet = { # 本宮町の切り離しと傀儡化。田辺市から切り離して傀儡化する。拒否時は田辺市への傀儡化の宣戦事由を獲得する
+		icon = border_war
+		visible = { original_tag = SGU has_country_flag = SGU_s_hng_puppet_ready HNG = { exists = no } }
+		available = { check_variable = { SGU_inf_TNB > 59 } TNB = { exists = yes has_war = no is_subject = no is_ai = yes controls_state = 72 controls_state = 75 controls_state = 81 controls_state = 93 controls_state = 94 } NOT = { has_war_with = TNB } }
+		cost = 100
+		days_re_enable = 365
+		complete_effect = {
+			add_stability = -0.02
+			random_list = {
+				60 = { 72 = { transfer_state_to = HNG } 75 = { transfer_state_to = HNG } 81 = { transfer_state_to = HNG } 93 = { transfer_state_to = HNG } 94 = { transfer_state_to = HNG } HNG = { set_politics = { ruling_party = neutrality } } puppet = HNG country_event = { id = sgu_v4.3 } }
+				40 = { divide_variable = { SGU_inf_TNB = 2 } create_wargoal = { type = puppet_wargoal_focus target = TNB } country_event = { id = sgu_v4.4 } }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_u_tanabe_link = { # 田辺市との行政連携（所要180日・連携度+20。本宮分離の前提）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_u_tanabe_open TNB = { exists = yes is_subject = no } }
+		available = { TNB = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNB } }
+		cost = 50
+		days_remove = 180
+		modifier = { consumer_goods_factor = 0.05 }
+		complete_effect = { custom_effect_tooltip = sgu_coop_TNB_tt }
+		remove_effect = { if = { limit = { TNB = { has_war = no is_subject = no is_ai = yes } NOT = { has_war_with = TNB } } add_to_variable = { SGU_coop_TNB = 20 } if = { limit = { check_variable = { SGU_coop_TNB > 100 } } set_variable = { SGU_coop_TNB = 100 } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } } }
+		ai_will_do = { base = 5 }
+	}
+
+
+	sgu_ana_commune_integration = { # コミューンの統合（無政府主義）支配地を評議会の中核にする
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_commune_integration_unlocked }
+		available = { has_country_flag = SGU_regime_ana }
+		cost = 50
+		days_remove = 180
+		remove_effect = {
+			if = { limit = { has_country_flag = SGU_commune_wide_unlocked } every_state = { limit = { is_controlled_by = ROOT } add_core_of = ROOT } }
+			else = { if = { limit = { controls_state = 100 } 100 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 101 } 101 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 102 } 102 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 103 } 103 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 104 } 104 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 105 } 105 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 106 } 106 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 107 } 107 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 225 } 225 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 226 } 226 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 227 } 227 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 228 } 228 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 229 } 229 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 230 } 230 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 231 } 231 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 232 } 232 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 233 } 233 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 234 } 234 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 235 } 235 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 236 } 236 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 237 } 237 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 238 } 238 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 376 } 376 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 377 } 377 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 215 } 215 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 216 } 216 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 217 } 217 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 218 } 218 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 219 } 219 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 220 } 220 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 221 } 221 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 222 } 222 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 223 } 223 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 224 } 224 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 239 } 239 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 240 } 240 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 241 } 241 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 242 } 242 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 243 } 243 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 346 } 346 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 347 } 347 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 348 } 348 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 349 } 349 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 72 } 72 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 75 } 75 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 81 } 81 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 93 } 93 = { add_core_of = SGU } }
+			if = { limit = { controls_state = 94 } 94 = { add_core_of = SGU } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_bud_invite = { # 僧伽共同体への勧誘（隣接自治体のみ。受諾で併合+即中核化）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_bud_invite_unlocked FROM = { is_neighbor_of = ROOT is_subject = no } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_bud_invite_unlocked }
+		target_trigger = { FROM = { is_neighbor_of = ROOT is_subject = no } }
+		available = {
+			NOT = { has_war_with = FROM }
+			OR = { FROM = { num_of_controlled_states < 25 } AND = { has_country_flag = SGU_bud_invite_stage4 FROM = { num_of_controlled_states < 40 } } }
+			FROM = { is_neighbor_of = ROOT has_war = no is_subject = no is_in_faction = no is_ai = yes
+				NOT = { has_country_flag = SGU_bud_invite_refused } }
+		}
+		cost = 100
+		days_remove = 90
+		remove_effect = {
+			if = { limit = { NOT = { has_war_with = FROM } FROM = { is_neighbor_of = ROOT has_war = no is_subject = no is_ai = yes } } if = { limit = { has_country_flag = SGU_bud_invite_stage_kumano FROM = { communism > 0.2 } } random_list = { 60 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 40 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage_kumano } random_list = { 55 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 45 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage_south } random_list = { 50 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 50 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage_wide FROM = { communism > 0.2 } } random_list = { 50 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 50 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage_wide } random_list = { 45 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 55 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage_yoshino } random_list = { 40 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 60 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage4 } random_list = { 30 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 70 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage3 } random_list = { 20 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 80 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { has_country_flag = SGU_bud_invite_stage2 } random_list = { 15 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 85 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else_if = { limit = { FROM = { communism > 0.2 } } random_list = { 10 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 90 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } else = { random_list = { 10 = { every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT } annex_country = { target = FROM transfer_troops = yes } country_event = { id = sgu_v4.8 } } 90 = { FROM = { set_country_flag = { flag = SGU_bud_invite_refused days = 365 } } country_event = { id = sgu_v4.9 } } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_miz_ando = { # 自治を保証する安堵の申し入れ（隣接自治体のみ。受諾で傀儡化し自治領として残す。拒否時は傀儡化の宣戦事由を獲得する）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_miz_ando_unlocked FROM = { is_neighbor_of = ROOT is_subject = no } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_miz_ando_unlocked }
+		target_trigger = { FROM = { is_neighbor_of = ROOT is_subject = no } }
+		available = {
+			NOT = { has_war_with = FROM }
+			OR = { FROM = { num_of_controlled_states < 25 } AND = { has_country_flag = SGU_miz_ando_stage4 FROM = { num_of_controlled_states < 40 } } }
+			FROM = { is_neighbor_of = ROOT has_war = no is_subject = no is_in_faction = no is_ai = yes
+				NOT = { has_country_flag = SGU_miz_ando_refused } }
+		}
+		cost = 50
+		days_remove = 90
+		remove_effect = {
+			if = { limit = { NOT = { has_war_with = FROM } FROM = { is_neighbor_of = ROOT has_war = no is_subject = no is_ai = yes } } if = { limit = { has_country_flag = SGU_miz_ando_stage_wide FROM = { has_stability < 0.6 } } random_list = { 70 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 30 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage_wide } random_list = { 65 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 35 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage_yoshino } random_list = { 60 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 40 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage4 } random_list = { 60 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 40 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage_south } random_list = { 55 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 45 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage3 } random_list = { 45 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 55 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { has_country_flag = SGU_miz_ando_stage2 } random_list = { 35 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 65 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else_if = { limit = { FROM = { has_stability < 0.5 } } random_list = { 25 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 75 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } else = { random_list = { 15 = { FROM = { set_politics = { ruling_party = neutrality } } puppet = FROM country_event = { id = sgu_v4.10 } } 85 = { FROM = { set_country_flag = { flag = SGU_miz_ando_refused days = 365 } } create_wargoal = { type = puppet_wargoal_focus target = FROM } country_event = { id = sgu_v4.11 } } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+
+	sgu_u_union_invite = { # 自治連合への加盟勧誘（固定範囲: 熊野地方＋十津川村。1回判定型、2026-12-23ユーザー指示）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_u_union_unlocked FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = KIH tag = MHM tag = KMA tag = HNG tag = TNB tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK tag = TTG } is_subject = no } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_u_union_unlocked }
+		target_trigger = { FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = KIH tag = MHM tag = KMA tag = HNG tag = TNB tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK tag = TTG } is_subject = no } }
+		available = {
+			NOT = { has_war_with = FROM }
+			FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = KIH tag = MHM tag = KMA tag = HNG tag = TNB tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK tag = TTG } has_war = no is_subject = no is_in_faction = no is_ai = yes
+				NOT = { has_country_flag = SGU_u_union_refused } }
+		}
+		cost = 25
+		complete_effect = {
+			if = { limit = { NOT = { has_war_with = FROM } FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = KIH tag = MHM tag = KMA tag = HNG tag = TNB tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK tag = TTG } has_war = no is_subject = no is_ai = yes } } if = { limit = { has_country_flag = SGU_u_conference FROM = { has_country_flag = SGU_u_life_cooperation } OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 85 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 15 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { has_country_flag = SGU_u_conference OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 75 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 25 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 4 FROM = { has_country_flag = SGU_u_life_cooperation } OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 75 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 25 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 4 OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 65 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 35 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 2 FROM = { has_country_flag = SGU_u_life_cooperation } OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 65 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 35 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { FROM = { has_country_flag = SGU_u_life_cooperation } OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 60 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 40 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 2 OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 55 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 45 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { has_country_flag = SGU_u_conference FROM = { has_country_flag = SGU_u_life_cooperation } } random_list = { 80 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 20 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { has_country_flag = SGU_u_conference } random_list = { 70 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 30 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 4 FROM = { has_country_flag = SGU_u_life_cooperation } } random_list = { 70 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 30 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 4 } random_list = { 60 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 40 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 2 FROM = { has_country_flag = SGU_u_life_cooperation } } random_list = { 60 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 40 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { FROM = { has_country_flag = SGU_u_life_cooperation } } random_list = { 55 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 45 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { num_faction_members > 2 } random_list = { 50 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 50 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else_if = { limit = { OR = { AND = { has_country_flag = SGU_u_union_south_open FROM = { OR = { tag = KIH tag = MHM tag = KMA } } } AND = { has_country_flag = SGU_u_union_west_open FROM = { OR = { tag = SRH tag = SSM tag = KMT tag = OWS tag = KHK } } } AND = { has_country_flag = SGU_u_union_yoshino FROM = { OR = { tag = TTG } } } AND = { has_country_flag = SGU_u_union_kumano_link FROM = { OR = { tag = NCK tag = TAI tag = KZG tag = KSM tag = KTY tag = TNB tag = HNG } } } } } random_list = { 45 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 55 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } else = { random_list = { 40 = { add_to_faction = FROM give_guarantee = FROM FROM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } country_event = { id = sgu_v4.1 } } 60 = { FROM = { set_country_flag = { flag = SGU_u_union_refused days = 365 } } country_event = { id = sgu_v4.2 } } } } }
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_u_union_cohesion = { # 自治連合の結束（加盟国4か国以上で第二段階へ。共同防衛と研究協力・物資融通。90日ミッション）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_u_union_unlocked has_idea = SGU_con_u_union_spirit_1 }
+		available = { num_faction_members > 3 has_idea = SGU_con_u_union_spirit_1 }
+		cost = 50
+		days_remove = 90
+		modifier = { consumer_goods_factor = 0.03 }
+		complete_effect = { custom_effect_tooltip = sgu_u_union_cohesion_tt }
+		remove_effect = {
+			if = { limit = { num_faction_members > 3 has_idea = SGU_con_u_union_spirit_1 }
+				swap_ideas = { remove_idea = SGU_con_u_union_spirit_1 add_idea = SGU_con_u_union_spirit_2 }
+				every_faction_member = { limit = { NOT = { tag = SGU } } add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_u_union_support = { # 加盟国への生活機能支援（医療・防災・食料。自治を守る共同体の実績。90日ミッション）
+		icon = generic_civil_support
+		visible = { original_tag = SGU has_country_flag = SGU_u_union_unlocked FROM = { is_in_faction_with = ROOT } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_u_union_unlocked }
+		target_trigger = { FROM = { is_in_faction_with = ROOT } }
+		available = {
+			NOT = { has_war_with = FROM }
+			FROM = { is_in_faction_with = ROOT has_war = no is_subject = no is_ai = yes }
+		}
+		cost = 25
+		days_remove = 90
+		days_re_enable = 180
+		modifier = { consumer_goods_factor = 0.03 }
+		complete_effect = { custom_effect_tooltip = sgu_u_union_support_tt }
+		remove_effect = {
+			if = { limit = { FROM = { is_in_faction_with = ROOT has_war = no } }
+				FROM = { add_stability = 0.02 add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_miz_direct = { # 自治領の直轄化（直轄化した土地は中核になる）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_miz_direct_unlocked FROM = { is_subject_of = ROOT } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_miz_direct_unlocked }
+		target_trigger = { FROM = { is_subject_of = ROOT } }
+		available = { FROM = { is_subject_of = ROOT has_war = no is_ai = yes } }
+		cost = 100
+		days_remove = 180
+		remove_effect = {
+			if = { limit = { FROM = { is_subject_of = ROOT has_war = no } }
+				every_state = { limit = { is_controlled_by = FROM } add_core_of = ROOT }
+				annex_country = { target = FROM transfer_troops = yes }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_com_work = { # 大衆運動の工作（射程: 那智勝浦・太地・紀宝・御浜・熊野市・北山村。90日ミッション、複数対象へ同時実行可）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_com_work_unlocked FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY } is_subject = no } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_com_work_unlocked }
+		target_trigger = { FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY } is_subject = no } }
+		available = {
+			NOT = { has_war_with = FROM }
+			FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY } has_war = no is_subject = no is_in_faction = no is_ai = yes
+				NOT = { has_government = communism } }
+		}
+		cost = 50
+		days_remove = 90
+		remove_effect = {
+			if = { limit = { NOT = { has_war_with = FROM } FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY } has_war = no is_subject = no is_ai = yes } }
+				# 労働組織のある港・漁場・鉱山の土地ほど効きやすく、山間部は効きにくい。
+				# 対象ごとの労働組織の段階方針を取ると、その対象では上昇量が増える
+				# （労働組織のある土地+8→+12、北山村+3→+5。2026-12-23修正）
+				if = { limit = { has_country_flag = SGU_com_work_stage_tai_kih FROM = { OR = { tag = TAI tag = KIH } } } FROM = { add_popularity = { ideology = communism popularity = 0.12 } add_stability = -0.03 } }
+				else_if = { limit = { has_country_flag = SGU_com_work_stage_nck FROM = { tag = NCK } } FROM = { add_popularity = { ideology = communism popularity = 0.12 } add_stability = -0.03 } }
+				else_if = { limit = { has_country_flag = SGU_com_work_stage_mhm FROM = { tag = MHM } } FROM = { add_popularity = { ideology = communism popularity = 0.12 } add_stability = -0.03 } }
+				else_if = { limit = { has_country_flag = SGU_com_work_stage_kma FROM = { tag = KMA } } FROM = { add_popularity = { ideology = communism popularity = 0.12 } add_stability = -0.03 } }
+				else_if = { limit = { FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA } } } FROM = { add_popularity = { ideology = communism popularity = 0.08 } add_stability = -0.03 } }
+				else_if = { limit = { has_country_flag = SGU_com_work_stage_kty FROM = { tag = KTY } } FROM = { add_popularity = { ideology = communism popularity = 0.05 } add_stability = -0.03 } }
+				else_if = { limit = { FROM = { OR = { tag = KTY } } } FROM = { add_popularity = { ideology = communism popularity = 0.03 } add_stability = -0.03 } }
+				else = { FROM = { add_popularity = { ideology = communism popularity = 0.05 } add_stability = -0.03 } }
+				# 閾値（共産主義支持率35%超）を超えたら政権転覆。連邦結成済みならそのまま招待して加盟する
+				if = { limit = { FROM = { communism > 0.35 NOT = { has_government = communism } } }
+					FROM = { set_politics = { ruling_party = communism } add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+					country_event = { id = sgu_v4.12 }
+					if = { limit = { has_country_flag = SGU_com_federation_formed } add_to_faction = FROM }
+				}
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+	sgu_com_federation_invite = { # 熊野連邦への招待（射程6市町村＋本宮町・共産主義支持率35%超。90日ミッション。拒否時は解放戦争として併合の宣戦事由を獲得する）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_com_federation_invite_unlocked FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY tag = HNG } is_subject = no } }
+		target_root_trigger = { original_tag = SGU has_country_flag = SGU_com_federation_invite_unlocked }
+		target_trigger = { FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY tag = HNG } is_subject = no } }
+		available = {
+			NOT = { has_war_with = FROM }
+			FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY tag = HNG } has_war = no is_subject = no is_in_faction = no is_ai = yes communism > 0.35
+				NOT = { has_country_flag = SGU_com_federation_refused } }
+		}
+		cost = 50
+		days_remove = 90
+		remove_effect = {
+			if = { limit = { NOT = { has_war_with = FROM } FROM = { OR = { tag = NCK tag = TAI tag = KIH tag = MHM tag = KMA tag = KTY tag = HNG } has_war = no is_subject = no is_ai = yes } }
+				if = { limit = { FROM = { communism > 0.5 } }
+					random_list = {
+						90 = { add_to_faction = FROM country_event = { id = sgu_v4.13 } }
+						10 = { FROM = { set_country_flag = { flag = SGU_com_federation_refused days = 365 } } create_wargoal = { type = annex_everything target = FROM } country_event = { id = sgu_v4.2 } }
+					} }
+				else = {
+					random_list = {
+						70 = { add_to_faction = FROM country_event = { id = sgu_v4.13 } }
+						30 = { FROM = { set_country_flag = { flag = SGU_com_federation_refused days = 365 } } create_wargoal = { type = annex_everything target = FROM } country_event = { id = sgu_v4.2 } }
+					} }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+
+
+	sgu_com_tanabe_work = { # 田辺市への働きかけ（所要90日・分離要求の蓄積+20。本宮分離の前提）
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_com_hongu_open TNB = { exists = yes is_subject = no } }
+		available = { TNB = { has_war = no is_subject = no is_in_faction = no is_ai = yes } NOT = { has_war_with = TNB } }
+		cost = 50
+		days_remove = 90
+		complete_effect = { custom_effect_tooltip = sgu_com_hng_pressure_tt }
+		remove_effect = { if = { limit = { TNB = { has_war = no is_subject = no is_ai = yes } NOT = { has_war_with = TNB } } add_to_variable = { SGU_com_hng_pressure = 20 } if = { limit = { check_variable = { SGU_com_hng_pressure > 100 } } set_variable = { SGU_com_hng_pressure = 100 } } } }
+		ai_will_do = { base = 5 }
+	}
+	sgu_com_hng_separate = { # 本宮町の分離工作。田辺市から切り離して共産政権として連邦へ組み込む
+		icon = generic_political_discourse
+		visible = { original_tag = SGU has_country_flag = SGU_com_hongu_open HNG = { exists = no } }
+		available = { check_variable = { SGU_com_hng_pressure > 79 } TNB = { exists = yes has_war = no is_subject = no is_ai = yes controls_state = 72 controls_state = 75 controls_state = 81 controls_state = 93 controls_state = 94 } NOT = { has_war_with = TNB } }
+		cost = 100
+		days_re_enable = 365
+		complete_effect = {
+			add_stability = -0.02
+			random_list = {
+				70 = { 72 = { transfer_state_to = HNG } 75 = { transfer_state_to = HNG } 81 = { transfer_state_to = HNG } 93 = { transfer_state_to = HNG } 94 = { transfer_state_to = HNG } HNG = { set_politics = { ruling_party = communism elections_allowed = yes } add_popularity = { ideology = communism popularity = 0.4 } add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } if = { limit = { has_country_flag = SGU_com_federation_formed } add_to_faction = HNG } country_event = { id = sgu_v4.14 } }
+				30 = { divide_variable = { SGU_com_hng_pressure = 2 } country_event = { id = sgu_v4.15 } }
+			}
+		}
+		ai_will_do = { base = 5 }
+	}
+
+}

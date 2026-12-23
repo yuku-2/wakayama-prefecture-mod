@@ -1,0 +1,260 @@
+# 新宮市NF v5 イベント（）make_decisions.py で生成
+add_namespace = sgu_v4
+
+country_event = { # 加盟・分離の受諾（上田）
+	id = sgu_v4.1
+	title = sgu_v4.1.t
+	desc = sgu_v4.1.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.1.a }
+}
+country_event = { # 加盟・分離の拒否（上田）
+	id = sgu_v4.2
+	title = sgu_v4.2.t
+	desc = sgu_v4.2.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.2.a }
+}
+country_event = { # 従属の受諾
+	id = sgu_v4.3
+	title = sgu_v4.3.t
+	desc = sgu_v4.3.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.3.a }
+}
+country_event = { # 従属の拒否
+	id = sgu_v4.4
+	title = sgu_v4.4.t
+	desc = sgu_v4.4.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.4.a }
+}
+country_event = { # 浄泉寺の遺稿（仏教社会主義の出現。）
+	id = sgu_v4.5
+	title = sgu_v4.5.t
+	desc = sgu_v4.5.d
+	picture = GFX_report_event_generic_conference
+	fire_only_once = yes
+	trigger = { # 3条件が揃った時点で発生する（順序は問わない。2026-12-23修正）
+		original_tag = SGU
+		has_completed_focus = SGU_com_religion_compromise
+		has_completed_focus = SGU_com_socialism
+		SGU_saian_mouri = { is_hired_as_advisor = yes }
+		NOT = { has_completed_focus = SGU_com_party }
+		NOT = { has_country_flag = SGU_bud_revealed }
+		NOT = { has_country_flag = SGU_bud_declined }
+	}
+	mean_time_to_happen = { days = 1 }
+	option = { # 仏教社会主義へ移行する（『余が社会主義』を綱領に掲げる）
+		name = sgu_v4.5.a
+		ai_chance = { factor = 10 }
+		set_country_flag = SGU_bud_revealed
+		mark_focus_tree_layout_dirty = yes
+	}
+	option = { # 社会主義の道を続ける（通常の社会主義ルートがそのまま進む）
+		name = sgu_v4.5.b
+		ai_chance = { factor = 90 }
+		set_country_flag = SGU_bud_declined
+	}
+}
+country_event = { # 城下町の声（水野の出現。滞在中の子孫を抵抗側が担ぐ。）
+	id = sgu_v4.6
+	title = sgu_v4.6.t
+	desc = sgu_v4.6.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	trigger = { # 発火時点で堀内氏善の政権樹立が済んでいたら発生しない
+		NOT = { has_completed_focus = SGU_uni_regime }
+		NOT = { has_country_flag = SGU_miz_revealed }
+		NOT = { has_country_flag = SGU_miz_declined }
+	}
+	option = { # モニカ・水野を迎える
+		name = sgu_v4.6.a
+		ai_chance = { factor = 10 }
+		set_country_flag = SGU_miz_revealed
+		mark_focus_tree_layout_dirty = yes
+	}
+	option = { # 迎えない（堀内氏善の政権樹立へ）
+		name = sgu_v4.6.b
+		ai_chance = { factor = 90 }
+		set_country_flag = SGU_miz_declined
+	}
+}
+country_event = { # 神域の拡張を巡る争い（水野出現条件の片側。文面に水野は出さない。）
+	id = sgu_v4.7
+	title = sgu_v4.7.t
+	desc = sgu_v4.7.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { # 補償する
+		name = sgu_v4.7.a
+		ai_chance = { factor = 50 }
+		add_stability = 0.05
+		add_political_power = -50
+		set_country_flag = SGU_uni_land_compensated
+	}
+	option = { # 押し切る
+		name = sgu_v4.7.b
+		ai_chance = { factor = 50 }
+		add_stability = -0.05
+		add_political_power = 50
+		set_country_flag = SGU_uni_land_pushed
+		IF = {
+			limit = {
+				has_completed_focus = SGU_uni_mass_conscription
+				NOT = { has_completed_focus = SGU_uni_regime }
+				NOT = { has_country_flag = SGU_miz_revealed }
+				NOT = { has_country_flag = SGU_miz_declined }
+			}
+			country_event = { id = sgu_v4.6 days = 60 }
+		}
+	}
+}
+country_event = { # 勧誘の受諾（仏教社会主義。）
+	id = sgu_v4.8
+	title = sgu_v4.8.t
+	desc = sgu_v4.8.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.8.a }
+}
+country_event = { # 勧誘の拒否（仏教社会主義。）
+	id = sgu_v4.9
+	title = sgu_v4.9.t
+	desc = sgu_v4.9.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.9.a }
+}
+country_event = { # 安堵の受諾（水野。）
+	id = sgu_v4.10
+	title = sgu_v4.10.t
+	desc = sgu_v4.10.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.10.a }
+}
+country_event = { # 安堵の拒否（水野。）
+	id = sgu_v4.11
+	title = sgu_v4.11.t
+	desc = sgu_v4.11.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.11.a }
+}
+country_event = { # 政権転覆（社会主義の工作。）
+	id = sgu_v4.12
+	title = sgu_v4.12.t
+	desc = sgu_v4.12.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.12.a }
+}
+country_event = { # 熊野連邦への加盟（社会主義。）
+	id = sgu_v4.13
+	title = sgu_v4.13.t
+	desc = sgu_v4.13.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.13.a }
+}
+country_event = { # 本宮町の分離（社会主義の分離工作。）
+	id = sgu_v4.14
+	title = sgu_v4.14.t
+	desc = sgu_v4.14.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.14.a }
+}
+country_event = { # 本宮分離の拒否（社会主義の分離工作。）
+	id = sgu_v4.15
+	title = sgu_v4.15.t
+	desc = sgu_v4.15.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.15.a }
+}
+country_event = { # 併合要求（堀内統一ルート。那智勝浦町へ送る。FROMは新宮市）
+	id = sgu_v4.16
+	title = sgu_v4.16.t
+	desc = sgu_v4.16.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { # 編入を受け入れる（併合され、新宮の中核になる）
+		name = sgu_v4.16.a
+		ai_chance = {
+			factor = 20
+			modifier = { add = 20 fascism > 0.2 }
+			modifier = { add = 20 FROM = { fascism > 0.5 } }
+			modifier = { add = 20 stability < 0.5 }
+			modifier = { add = 20 FROM = { has_army_manpower = { size > 999 } } }
+			modifier = { add = 20 FROM = { has_army_manpower = { size > 1999 } } }
+		}
+		every_state = { limit = { is_controlled_by = ROOT } add_core_of = FROM }
+		FROM = {
+			annex_country = { target = ROOT transfer_troops = yes }
+			country_event = { id = sgu_v4.18 }
+		}
+	}
+	option = { # 要求を拒む（新宮は併合の開戦事由を得る）
+		name = sgu_v4.16.b
+		ai_chance = { factor = 80 }
+		add_opinion_modifier = { target = FROM modifier = SGU_diplo_neighbor_rivalry }
+		FROM = {
+			create_wargoal = { type = annex_everything target = ROOT }
+			country_event = { id = sgu_v4.19 }
+		}
+	}
+}
+country_event = { # 併合要求（堀内統一ルート。紀宝町へ送る。FROMは新宮市）
+	id = sgu_v4.17
+	title = sgu_v4.17.t
+	desc = sgu_v4.17.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { # 編入を受け入れる（併合され、新宮の中核になる）
+		name = sgu_v4.17.a
+		ai_chance = {
+			factor = 20
+			modifier = { add = 20 fascism > 0.2 }
+			modifier = { add = 20 FROM = { fascism > 0.5 } }
+			modifier = { add = 20 stability < 0.5 }
+			modifier = { add = 20 FROM = { has_army_manpower = { size > 999 } } }
+			modifier = { add = 20 FROM = { has_army_manpower = { size > 1999 } } }
+		}
+		every_state = { limit = { is_controlled_by = ROOT } add_core_of = FROM }
+		FROM = {
+			annex_country = { target = ROOT transfer_troops = yes }
+			country_event = { id = sgu_v4.18 }
+		}
+	}
+	option = { # 要求を拒む（新宮は併合の開戦事由を得る）
+		name = sgu_v4.17.b
+		ai_chance = { factor = 80 }
+		add_opinion_modifier = { target = FROM modifier = SGU_diplo_neighbor_rivalry }
+		FROM = {
+			create_wargoal = { type = annex_everything target = ROOT }
+			country_event = { id = sgu_v4.19 }
+		}
+	}
+}
+country_event = { # 併合要求の受諾（新宮市への報告）
+	id = sgu_v4.18
+	title = sgu_v4.18.t
+	desc = sgu_v4.18.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.18.a }
+}
+country_event = { # 併合要求の拒否（新宮市への報告）
+	id = sgu_v4.19
+	title = sgu_v4.19.t
+	desc = sgu_v4.19.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = { name = sgu_v4.19.a }
+}

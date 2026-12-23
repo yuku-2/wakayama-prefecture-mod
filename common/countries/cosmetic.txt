@@ -79,3 +79,35 @@ KII_PENINSULA = { # 紀伊半島
 	color = rgb { 70 100 140 }
 	color_ui = rgb { 70 100 140 }
 }
+KUMANO_JODO = { # 熊野浄土連邦（仏教社会主義・隠し。案・未決定）
+	color = rgb { 120 60 140 }
+	color_ui = rgb { 120 60 140 }
+}
+KUMANO_HAN = { # 熊野藩（水野・隠し。案・未決定）
+	color = rgb { 180 70 50 }
+	color_ui = rgb { 180 70 50 }
+}
+KUMANO_FEDERATION_UNIFIED = { # 統一熊野連邦（社会主義・連邦統合の第二段階完了時。案・未決定、色は仮置き）
+	color = rgb { 165 30 35 }
+	color_ui = rgb { 165 30 35 }
+}
+SHINGU_JICHI = { # 新宮自治市（世耕政権の発足時。案・未決定、色は仮置き）
+	color = rgb { 70 110 160 }
+	color_ui = rgb { 70 110 160 }
+}
+SHINGU_JINMIN = { # 新宮人民市（社会主義政権の樹立時。案・未決定、色は仮置き）
+	color = rgb { 190 40 40 }
+	color_ui = rgb { 190 40 40 }
+}
+KUMANO_FREE_COUNCIL = { # 熊野自由評議会（無政府主義の評議会への移行時。案・未決定、色は仮置き）
+	color = rgb { 30 30 30 }
+	color_ui = rgb { 30 30 30 }
+}
+TANKAKU_GOVERNMENT = { # 丹鶴城政府（堀内氏善の政権樹立時。案・未決定、色は仮置き）
+	color = rgb { 120 85 45 }
+	color_ui = rgb { 120 85 45 }
+}
+SHINGU_JODO = { # 新宮浄土共同体（高木顕明の政権樹立時。案・未決定、色は仮置き）
+	color = rgb { 150 110 170 }
+	color_ui = rgb { 150 110 170 }
+}

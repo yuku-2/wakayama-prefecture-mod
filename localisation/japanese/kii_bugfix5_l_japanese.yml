@@ -999,9 +999,6 @@
  SOV_purged_junior_navy_officers_3:0 "海軍将校の粛清"
  MTG_TEST_NAVAL_IDEA:0 "海軍テスト"
  bus:0 "バス"
- kii_timber_state_1:0 "木材の活用（段階1）"
- kii_timber_state_2:0 "木材の活用（段階2）"
- kii_timber_state_3:0 "木材の活用（段階3）"
  # bugfix integration: idea stub loc (never granted, display safety)
  CZE_industrialists_veto_2:0 "CZE_industrialists_veto_2"
  HUN_treaty_of_triannon_aat:0 "HUN_treaty_of_triannon_aat"
