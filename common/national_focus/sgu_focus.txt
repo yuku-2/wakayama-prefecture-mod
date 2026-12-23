@@ -47,7 +47,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_report }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -74,7 +74,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_report }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -102,7 +102,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_report }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -127,7 +127,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_return }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -252,7 +252,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_ueda_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -275,7 +275,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_ueda_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -298,7 +298,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_ueda_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -321,7 +321,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_ueda_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -345,7 +345,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_ueda_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -369,7 +369,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_s_intel }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -393,7 +393,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_s_publicity }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -416,7 +416,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_seko_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -439,7 +439,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_seko_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -462,7 +462,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_seko_entrance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -486,7 +486,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_return }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -510,7 +510,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_report }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -534,10 +534,10 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_mountain }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -564,10 +564,10 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_suigun }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -814,7 +814,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -837,7 +837,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -860,7 +860,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_senior focus = SGU_u_childcare }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -883,7 +883,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_wide_union focus = SGU_u_medical }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -906,7 +906,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_wide_union }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -929,7 +929,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_wide_union focus = SGU_u_crisis }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -951,7 +951,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_digital }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -974,7 +974,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_digital focus = SGU_u_transparency }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -997,7 +997,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_childcare }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1019,7 +1019,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_publicity focus = SGU_s_intel }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1043,7 +1043,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_s_innovation }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1066,7 +1066,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_s_connected }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1090,7 +1090,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_intel focus = SGU_s_publicity }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1112,7 +1112,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_diplomacy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1138,7 +1138,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_supporters }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1161,7 +1161,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_publicity }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1184,7 +1184,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_meti }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1208,7 +1208,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_canteen }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1231,7 +1231,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_canteen }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1253,7 +1253,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_welcome }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -1276,10 +1276,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_suigun }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -1306,10 +1306,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_mountain focus = SGU_uni_shipwrights }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -1335,10 +1335,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_mountain focus = SGU_uni_trail_supply }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -1854,7 +1854,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_transparency }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1878,7 +1878,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_transparency }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1901,7 +1901,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_medical focus = SGU_u_senior }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1924,7 +1924,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_medical_link focus = SGU_u_tourism focus = SGU_u_disaster_link }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1958,7 +1958,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_overtime }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -1981,7 +1981,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_citizen_voice }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2004,7 +2004,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_telecom }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2027,7 +2027,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_connected focus = SGU_s_innovation focus = SGU_s_energy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2050,7 +2050,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_connected focus = SGU_s_innovation }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2074,7 +2074,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_cabinet }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2097,7 +2097,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_party_branch focus = SGU_s_media }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2122,7 +2122,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_clinic }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2146,7 +2146,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_youth_circles }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2170,7 +2170,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_clinic focus = SGU_com_antiwar }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2193,7 +2193,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_shrine_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -2216,10 +2216,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_shipwrights focus = SGU_uni_forts }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -2244,10 +2244,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_shipwrights }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -2779,7 +2779,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_referendum focus = SGU_u_election_system }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2805,7 +2805,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_u_small_business }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2829,7 +2829,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_u_asset }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2853,7 +2853,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_u_fund }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2879,7 +2879,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_local_autonomy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2902,7 +2902,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_culture focus = SGU_u_vacant }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2925,7 +2925,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_crisis_pr }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2949,7 +2949,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_attract focus = SGU_s_energy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2972,7 +2972,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_puppet_wargoal }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -2996,7 +2996,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_education focus = SGU_s_party_branch focus = SGU_s_trade }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3019,7 +3019,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_antiwar }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3044,7 +3044,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_antidiscrimination }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3066,13 +3066,12 @@ focus_tree = {
 		relative_position_id = SGU_uni_oath
 		cost = 10
 		prerequisite = { focus = SGU_uni_oath }
-		mutually_exclusive = { focus = SGU_miz_regime }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3101,10 +3100,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_oath }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3587,7 +3586,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_newspaper_liaison }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3646,7 +3645,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_oath }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -3670,7 +3669,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_oath }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 
 		completion_reward = {
@@ -3695,7 +3694,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_u_shelter }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3717,7 +3716,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_trade focus = SGU_s_party_branch }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -3741,7 +3740,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_anarchism }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -3765,11 +3764,15 @@ focus_tree = {
 		cost = 3
 		prerequisite = { focus = SGU_com_rally }
 		mutually_exclusive = { focus = SGU_com_socialism }
-		mutually_exclusive = { focus = SGU_bud_declaration }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
+		available = {
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } }
+		}
+
+		cancel_if_invalid = yes
 
 		completion_reward = {
 			add_stability = -0.05
@@ -3794,10 +3797,10 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_ikki }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3826,10 +3829,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_suigun focus = SGU_uni_mountain }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3855,10 +3858,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_regime }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3883,10 +3886,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_betto focus = SGU_uni_sano }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3911,10 +3914,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_betto focus = SGU_uni_pilgrimage_economy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -3940,10 +3943,10 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_uni_shrine_admin }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -4354,7 +4357,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_integration_vote }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4381,7 +4384,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_subordination }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4406,7 +4409,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_found }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4430,7 +4433,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_found }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4453,7 +4456,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_south_work }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4475,7 +4478,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_south_work }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -4498,10 +4501,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_socialism }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_bud_declaration }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } }
 		}
 
 		cancel_if_invalid = yes
@@ -4527,7 +4530,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_anarchism }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -4550,10 +4553,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_shrine_admin focus = SGU_uni_ikki }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -4578,10 +4581,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_shrine_admin focus = SGU_uni_ikki }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -4607,10 +4610,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_declaration }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -4755,10 +4758,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_sano focus = SGU_uni_pilgrimage_economy }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -5166,7 +5169,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_found }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -5191,7 +5194,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_found }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		cancel_if_invalid = yes
@@ -5220,7 +5223,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_found }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -5243,7 +5246,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_union_south focus = SGU_u_yoshino focus = SGU_u_tanabe_link focus = SGU_u_union_west }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 		available = {
 			num_faction_members > 5
@@ -5276,7 +5279,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_party }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -5299,7 +5302,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_party }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -5323,7 +5326,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_council_prep }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -5346,10 +5349,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_claims_higashimuro }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -5375,10 +5378,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_claims_higashimuro }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -5404,7 +5407,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_tanabe }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
 			controls_state = 100 controls_state = 101 controls_state = 102 controls_state = 103 controls_state = 104 controls_state = 105 controls_state = 106 controls_state = 107 controls_state = 225 controls_state = 226 controls_state = 227 controls_state = 228 controls_state = 229 controls_state = 230 controls_state = 231 controls_state = 232 controls_state = 233 controls_state = 234 controls_state = 235 controls_state = 236 controls_state = 237 controls_state = 238 controls_state = 376 controls_state = 377 controls_state = 215 controls_state = 216 controls_state = 217 controls_state = 218 controls_state = 219 controls_state = 220 controls_state = 221 controls_state = 222 controls_state = 223 controls_state = 224 controls_state = 239 controls_state = 240 controls_state = 241 controls_state = 242 controls_state = 243 controls_state = 346 controls_state = 347 controls_state = 348 controls_state = 349 controls_state = 342 controls_state = 343 controls_state = 344 controls_state = 345 controls_state = 322 controls_state = 323 controls_state = 324 controls_state = 325 controls_state = 326 controls_state = 327 controls_state = 328 controls_state = 329 controls_state = 330 controls_state = 331 controls_state = 332 controls_state = 333 controls_state = 317 controls_state = 318 controls_state = 319 controls_state = 320 controls_state = 321 controls_state = 357 controls_state = 374 controls_state = 375 controls_state = 334 controls_state = 335 controls_state = 336 controls_state = 337 controls_state = 338 controls_state = 339 controls_state = 340 controls_state = 341 controls_state = 370 controls_state = 371 controls_state = 70 controls_state = 71 controls_state = 72 controls_state = 73 controls_state = 74 controls_state = 75 controls_state = 76 controls_state = 77 controls_state = 78 controls_state = 79 controls_state = 80 controls_state = 81 controls_state = 82 controls_state = 83 controls_state = 84 controls_state = 85 controls_state = 86 controls_state = 87 controls_state = 88 controls_state = 89 controls_state = 90 controls_state = 91 controls_state = 92 controls_state = 93 controls_state = 94 controls_state = 95 controls_state = 96 controls_state = 97 controls_state = 98 controls_state = 99 controls_state = 368 controls_state = 369 controls_state = 382 controls_state = 383 controls_state = 197 controls_state = 198 controls_state = 199 controls_state = 200 controls_state = 201 controls_state = 202 controls_state = 203 controls_state = 204 controls_state = 210 controls_state = 211 controls_state = 212 controls_state = 213 controls_state = 214 controls_state = 205 controls_state = 206 controls_state = 207 controls_state = 208 controls_state = 209
@@ -5836,7 +5839,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_tanabe_link }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -5859,7 +5862,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_u_yoshino }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -5889,7 +5892,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_council_advance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			communism > 0.5
@@ -5917,7 +5920,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_district_councils }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -5940,10 +5943,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_advance_river }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 			has_completed_focus = SGU_uni_sano
 		}
 
@@ -5972,10 +5975,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_kumano_kuni }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -6282,7 +6285,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_kumano_puppet }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -6308,7 +6311,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_majority }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			communism > 0.6
@@ -6344,7 +6347,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_autonomy_org }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			communism > 0.45
@@ -6505,10 +6508,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_tanabe }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -6534,7 +6537,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_yoshino }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 
 		completion_reward = {
@@ -6566,10 +6569,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_peninsula }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 		}
 
 		cancel_if_invalid = yes
@@ -6595,7 +6598,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_s_yoshino_deep }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_uni_report }  }
 		}
 		available = {
 			OR = { num_subjects > 2 num_of_controlled_states > 55 }
@@ -6629,7 +6632,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_majority }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			communism > 0.55
@@ -6666,7 +6669,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_rationing }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -6689,7 +6692,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_soc_medical }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -6712,7 +6715,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_transition }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -6850,10 +6853,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_south }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime } OR = { NOT = { KIH = { exists = yes } } controls_state = 346 }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } OR = { NOT = { KIH = { exists = yes } } controls_state = 346 }
 		}
 
 		cancel_if_invalid = yes
@@ -6879,10 +6882,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_yoshino }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime } num_of_controlled_states > 70
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } num_of_controlled_states > 70
 		}
 
 		cancel_if_invalid = yes
@@ -6914,10 +6917,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_south }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 			NOT = { has_war_with = NCK }
 		}
 		bypass = {
@@ -6946,10 +6949,10 @@ focus_tree = {
 		prerequisite = { focus = SGU_uni_south }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return has_completed_focus = SGU_miz_regime } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
 		}
 		available = {
-			NOT = { has_completed_focus = SGU_miz_regime }
+			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
 			NOT = { has_war_with = KIH }
 		}
 		bypass = {
@@ -6978,7 +6981,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_medical focus = SGU_com_rationing }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7001,7 +7004,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_rationing focus = SGU_com_admin_inherit }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7023,7 +7026,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_admin_inherit }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7045,7 +7048,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_transition }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7070,7 +7073,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_transition }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7093,7 +7096,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_transition }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7256,7 +7259,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_canteen focus = SGU_com_soc_medical }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7279,7 +7282,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_canteen focus = SGU_com_soc_insurance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7302,7 +7305,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_rail }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7326,7 +7329,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_port_public }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7348,7 +7351,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_timber }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7371,7 +7374,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_police_reform }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7394,7 +7397,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_disband_city focus = SGU_com_ana_militia }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7416,7 +7419,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_disband_city }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7440,7 +7443,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_ana_coast_militia }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7472,7 +7475,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_ana_mountain_militia }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7496,7 +7499,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_no_borders }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7615,7 +7618,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_insurance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7640,7 +7643,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_soc_cooperative }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7663,7 +7666,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_soc_public_welfare }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7685,7 +7688,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_port_public focus = SGU_com_rail }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7708,7 +7711,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_port_public focus = SGU_com_rail }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7730,7 +7733,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_fire_coast }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7753,7 +7756,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_fire_coast }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		bypass = {
 			controls_state = 349
@@ -7783,7 +7786,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_appropriate focus = SGU_com_ana_disperse_police }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7805,7 +7808,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_mountain_militia focus = SGU_com_ana_coast_militia focus = SGU_com_ana_advance_kih }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7828,7 +7831,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_call }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			OR = { TAI = { exists = yes } KZG = { exists = yes } KTY = { exists = yes } }
@@ -7907,7 +7910,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_public_welfare focus = SGU_com_soc_cooperative }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -7931,7 +7934,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_outreach }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		bypass = {
 			controls_state = 349
@@ -7961,7 +7964,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_mountain }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		bypass = {
 			controls_state = 231
@@ -7990,7 +7993,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_ana_port_rail_self }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8013,7 +8016,7 @@ focus_tree = {
 		mutually_exclusive = { focus = SGU_com_ana_agrarian_forestry }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8035,7 +8038,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_abolish_ranks }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8058,7 +8061,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_advance_kih }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			OR = { NCK = { exists = yes } KSM = { exists = yes } }
@@ -8090,7 +8093,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_advance_kih focus = SGU_com_ana_advance_nck focus = SGU_com_ana_mountain_militia focus = SGU_com_ana_coast_militia }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			OR = { has_war_with = KIH has_war_with = NCK controls_state = 349 controls_state = 231 }
@@ -8171,7 +8174,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_agrarian_forestry focus = SGU_com_ana_port_rail_self }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8194,7 +8197,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_voluntary }
 		search_filters = { FOCUS_FILTER_MILITARY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8216,7 +8219,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_communes }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			controls_state = 100 controls_state = 101 controls_state = 102 controls_state = 103 controls_state = 104 controls_state = 105 controls_state = 106 controls_state = 107 controls_state = 225 controls_state = 226 controls_state = 227 controls_state = 228 controls_state = 229 controls_state = 230 controls_state = 231 controls_state = 232 controls_state = 233 controls_state = 234 controls_state = 235 controls_state = 236 controls_state = 237 controls_state = 238 controls_state = 376 controls_state = 377 controls_state = 215 controls_state = 216 controls_state = 217 controls_state = 218 controls_state = 219 controls_state = 220 controls_state = 221 controls_state = 222 controls_state = 223 controls_state = 224 controls_state = 239 controls_state = 240 controls_state = 241 controls_state = 242 controls_state = 243
@@ -8298,7 +8301,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_communes }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8374,7 +8377,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_advance_kih focus = SGU_com_advance_nck }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		cancel_if_invalid = yes
@@ -8399,7 +8402,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_society }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8425,7 +8428,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_global_council focus = SGU_com_ana_mutual_aid }
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8449,7 +8452,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_kumano_hongu }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			num_of_controlled_states > 55
@@ -8528,7 +8531,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_south }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8551,7 +8554,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_mutual_aid focus = SGU_com_ana_global_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8573,7 +8576,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_higashimuro_coring }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8654,7 +8657,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_kumano_hongu }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8677,7 +8680,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_yoshino }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8781,7 +8784,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_yoshino_deep }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8828,7 +8831,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_yoshino }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -8916,7 +8919,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_yoshino_deep }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			has_completed_focus = SGU_com_soc_federation_invite
@@ -8973,7 +8976,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_ana_south }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_socialism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 
 		completion_reward = {
@@ -9026,7 +9029,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_yoshino_deep }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			any_neighbor_country = { OR = { has_government = fascism has_government = neutrality } }
@@ -9082,7 +9085,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_kumano_federation }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			any_allied_country = { NOT = { tag = SGU } has_government = communism communism > 0.5 is_ai = yes }
@@ -9110,7 +9113,7 @@ focus_tree = {
 		prerequisite = { focus = SGU_com_soc_federation_integration }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism has_completed_focus = SGU_bud_declaration } }
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
 		}
 		available = {
 			any_allied_country = { NOT = { tag = SGU } has_government = communism is_ai = yes }
