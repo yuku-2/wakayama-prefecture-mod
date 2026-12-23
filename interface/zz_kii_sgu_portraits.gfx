@@ -1,0 +1,206 @@
+# 新宮市首長・政治顧問肖像（案・未決定。2026-12-22制作）
+# 上田勝之: 実写真（選挙ドットコム掲載プロフィール写真）を切り抜き背景置換。生成が通らなかったため写真使用。
+# 世耕弘成: 共同通信国会議員写真を参照に生成。大石誠之助: OHSU所蔵写真（CC BY）を参照に生成。
+# 堀内氏善: 肖像画の存在を確認できず、戦国期の装束から生成。
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_SGU_katsuyuki_ueda"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_katsuyuki_ueda.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_katsuyuki_ueda_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_katsuyuki_ueda_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_hiroshige_seko"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_hiroshige_seko.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_hiroshige_seko_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_hiroshige_seko_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_seinosuke_oishi"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_seinosuke_oishi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_seinosuke_oishi_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_seinosuke_oishi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_ujiyoshi_horinouchi"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_ujiyoshi_horinouchi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_ujiyoshi_horinouchi_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_ujiyoshi_horinouchi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_isaku_nishimura"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_isaku_nishimura.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_isaku_nishimura_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_isaku_nishimura_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_haruo_sato"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_haruo_sato.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_haruo_sato_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_haruo_sato_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_iwazaburo_okino"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_iwazaburo_okino.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_iwazaburo_okino_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_iwazaburo_okino_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kenji_nakagami"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kenji_nakagami.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kenji_nakagami_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kenji_nakagami_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_michitoshi_taoka"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_michitoshi_taoka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_michitoshi_taoka_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_michitoshi_taoka_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_akifumi_mokuri"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_akifumi_mokuri.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_akifumi_mokuri_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_akifumi_mokuri_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_koichi_seko"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_koichi_seko.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_koichi_seko_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_koichi_seko_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_akira_ueno"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_akira_ueno.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_akira_ueno_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_akira_ueno_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_yoriyoshi_matsuda"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_yoriyoshi_matsuda.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_yoriyoshi_matsuda_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_yoriyoshi_matsuda_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_taishi_hamaguchi"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_taishi_hamaguchi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_taishi_hamaguchi_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_taishi_hamaguchi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_toshiki_shimokawa"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_toshiki_shimokawa.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_toshiki_shimokawa_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_toshiki_shimokawa_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_masayuki_sugawa"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_masayuki_sugawa.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_masayuki_sugawa_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_masayuki_sugawa_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_shinya_higashihara"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_shinya_higashihara.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_shinya_higashihara_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_shinya_higashihara_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_tetsuya_enomoto"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tetsuya_enomoto.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_tetsuya_enomoto_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tetsuya_enomoto_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_motonori_oishi"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_motonori_oishi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_motonori_oishi_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_motonori_oishi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_tomoko_enomoto"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tomoko_enomoto.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_tomoko_enomoto_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tomoko_enomoto_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kume_higashi"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kume_higashi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kume_higashi_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kume_higashi_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_takeo_hatanaka"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_takeo_hatanaka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_takeo_hatanaka_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_takeo_hatanaka_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_saian_mouri"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_saian_mouri.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_saian_mouri_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_saian_mouri_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kenmei_takaki"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kenmei_takaki.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_kenmei_takaki_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_kenmei_takaki_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_monica_mizuno"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_monica_mizuno.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_monica_mizuno_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_monica_mizuno_small.dds"
+	}
+}

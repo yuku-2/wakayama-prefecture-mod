@@ -4,6 +4,32 @@
 
 focus_tree = {
 	id = kan_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -42,6 +68,32 @@ focus_tree = {
 
 focus_tree = {
 	id = iwd_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -80,6 +132,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kmn_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -118,6 +196,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ktg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -156,6 +260,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kdy_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -194,6 +324,32 @@ focus_tree = {
 
 focus_tree = {
 	id = koy_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -232,6 +388,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ard_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -270,6 +452,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ark_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -308,6 +516,32 @@ focus_tree = {
 
 focus_tree = {
 	id = yua_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -346,6 +580,32 @@ focus_tree = {
 
 focus_tree = {
 	id = hrg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -384,6 +644,32 @@ focus_tree = {
 
 focus_tree = {
 	id = mih_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -422,6 +708,32 @@ focus_tree = {
 
 focus_tree = {
 	id = hdk_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -460,6 +772,32 @@ focus_tree = {
 
 focus_tree = {
 	id = yur_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -498,6 +836,32 @@ focus_tree = {
 
 focus_tree = {
 	id = inm_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -536,6 +900,32 @@ focus_tree = {
 
 focus_tree = {
 	id = hdg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -574,6 +964,32 @@ focus_tree = {
 
 focus_tree = {
 	id = mnb_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -612,6 +1028,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kmt_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -650,6 +1092,32 @@ focus_tree = {
 
 focus_tree = {
 	id = srh_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -688,6 +1156,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ssm_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -726,6 +1220,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ksm_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -764,6 +1284,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kzg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -802,6 +1348,32 @@ focus_tree = {
 
 focus_tree = {
 	id = nck_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -840,6 +1412,32 @@ focus_tree = {
 
 focus_tree = {
 	id = tai_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -878,6 +1476,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kty_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -916,6 +1540,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kma_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -954,6 +1604,32 @@ focus_tree = {
 
 focus_tree = {
 	id = mhm_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -992,6 +1668,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kih_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1030,6 +1732,32 @@ focus_tree = {
 
 focus_tree = {
 	id = khk_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1068,6 +1796,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ysn_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1106,6 +1860,32 @@ focus_tree = {
 
 focus_tree = {
 	id = oyd_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1144,6 +1924,32 @@ focus_tree = {
 
 focus_tree = {
 	id = smc_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1182,6 +1988,32 @@ focus_tree = {
 
 focus_tree = {
 	id = hgy_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1220,6 +2052,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kwk_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1258,6 +2116,32 @@ focus_tree = {
 
 focus_tree = {
 	id = krt_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1296,6 +2180,32 @@ focus_tree = {
 
 focus_tree = {
 	id = tnk_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1334,6 +2244,32 @@ focus_tree = {
 
 focus_tree = {
 	id = nsg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1372,6 +2308,32 @@ focus_tree = {
 
 focus_tree = {
 	id = ttg_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1410,6 +2372,32 @@ focus_tree = {
 
 focus_tree = {
 	id = kkm_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {
@@ -1448,6 +2436,32 @@ focus_tree = {
 
 focus_tree = {
 	id = sky_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	country = {
 		factor = 0
 		modifier = {

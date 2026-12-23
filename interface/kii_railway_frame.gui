@@ -1,0 +1,32 @@
+guiTypes = {
+	containerWindowType = {
+		name = "kii_railway_frame_window"
+		orientation = upper_left
+		position = { x = 0 y = 0 }
+		size = { width = 1140 height = 1060 }
+		clipping = no
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_kii_railway_frame"
+			alwaystransparent = yes
+		}
+		instantTextboxType = {
+			name = "kii_railway_frame_title"
+			position = { x = 20 y = 8 }
+			font = "hoi_36header"
+			text = "KII_RAILWAY_FRAME_TITLE"
+			maxWidth = 600
+			maxHeight = 20
+			format = left
+		}
+		instantTextboxType = {
+			name = "kii_railway_frame_desc"
+			position = { x = 23 y = 56 }
+			font = "hoi_16mbs"
+			text = "KII_RAILWAY_FRAME_DESC"
+			maxWidth = 900
+			maxHeight = 20
+			format = left
+		}
+	}
+}

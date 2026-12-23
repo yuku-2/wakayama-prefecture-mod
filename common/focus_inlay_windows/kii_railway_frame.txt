@@ -1,0 +1,6 @@
+# 鉄道建設の枠（2026-12-21、案・未決定）
+# 連続方針パネルと同じ背景（GFX_tiled_window_thin_border2）で共有方針を囲う。
+kii_railway_frame = {
+	window_name = kii_railway_frame_window
+	internal = no
+}

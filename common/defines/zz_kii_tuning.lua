@@ -59,6 +59,12 @@ NDefines.NSupply.SUPPLY_HUB_FULL_MOTORIZATION_TRUCK_COST = 6.0
 NDefines.NAI.DIPLOMACY_FACTION_NEUTRALITY_PENALTY = 80
 NDefines.NAI.DIPLOMACY_CREATE_FACTION_FACTOR = 0.5
 
+-- ===== 戦闘による陸軍経験値（2026-12-22ユーザー指示）=====
+-- バニラ係数0.0008は師団1万人級の人的資源規模前提。1大隊10人の本MODでは
+-- 交戦人的資源が約1/100となり戦闘でほぼ入らないため100倍にする（上限1.2/日は据え置き）
+NDefines.NMilitary.FIELD_EXPERIENCE_SCALE = 0.08
+
 -- ===== ドクトリン熟練度の下限（担当B申し送り。バニラ NDoctrines に実在、既定0.0）=====
 -- 小規模部隊でも熟練度が最低限貯まるようにする
 NDefines.NDoctrines.MIN_MASTERY_GAIN_PER_DAY = 0.02
+

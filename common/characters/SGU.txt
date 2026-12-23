@@ -15,10 +15,426 @@ characters = {
 			skill = 2
 			attack_skill = 1
 			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 4
+			legacy_id = -1
+			visible = { }
+		}
+	}
+
+	# 丹鶴姫（新宮市 / 丹鶴商店街のゆるキャラ。ユーザー情報2026-12-22。
+	# 肖像はユーザーが渡した公式絵から作成。商店街キャラとして補給3・media_personality）
+	SGU_tankaku_hime = {
+		name = SGU_tankaku_hime
+		portraits = {
+			army = {
+				large = GFX_portrait_SGU_tankaku_hime
+				small = GFX_portrait_SGU_tankaku_hime_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
 			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+
+	# しょっぴーちゃん（新宮市 / 新宮市商店街振興組合連合会のゆるキャラ。ユーザー情報2026-12-22。
+	# 肖像はユーザーが渡した公式絵から作成。商店街キャラとして補給3・media_personality）
+	SGU_pr_shoppii_chan = {
+		name = SGU_pr_shoppii_chan
+		portraits = {
+			army = {
+				large = GFX_portrait_SGU_pr_shoppii_chan
+				small = GFX_portrait_SGU_pr_shoppii_chan_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
 			logistics_skill = 3
 			legacy_id = -1
 			visible = { }
 		}
+	}
+
+	# まめ福（新宮市 / 新宮駅公式キャラクター。駅前の徐福公園で豆を食べていた鳩が由来。
+	# 公式絵は駅構内パネルの写真のみ確認できたため肖像は汎用代替。補給3・media_personality）
+	SGU_pr_mamefuku = {
+		name = SGU_pr_mamefuku
+		portraits = {
+			army = {
+				large = GFX_portrait_SGU_pr_mamefuku
+				small = GFX_portrait_SGU_pr_mamefuku_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = { }
+		}
+	}
+
+	# ヤタちゃん（新宮市 / 新宮市の八咫烏キャラクター。2012年イベント資料と県ブログで確認。所属の詳細は未確認。ユーザーが渡した着ぐるみ画像から肖像作成。元画像が小さく拡大で粗い）
+	SGU_pr_yata_chan = {
+		name = SGU_pr_yata_chan
+		portraits = { army = { large = GFX_portrait_SGU_pr_yata_chan small = GFX_portrait_SGU_pr_yata_chan_small } }
+		corps_commander = {
+			traits = { adaptable }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+			visible = { }
+		}
+	}
+	# キワン兄とキナコ（新宮市 / 株式会社キナン公式キャラクターのコンビ。本社は新宮市。ユーザーの指示で2人を1人の将軍に統合。肖像はユーザーが渡した着ぐるみ2体が並んだ画像から作成。左・青い作業服がキワン兄、右・白い作業服をキナコに割り当て。右がキナコであることの公式確認は未了）
+	SGU_pr_kiwan_kinako = {
+		name = SGU_pr_kiwan_kinako
+		portraits = { army = { large = GFX_portrait_SGU_pr_kiwan_kinako small = GFX_portrait_SGU_pr_kiwan_kinako_small } }
+		corps_commander = {
+			traits = { engineer_officer trait_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = -1
+			visible = { }
+		}
+	}
+
+# 新宮市NF統合案v3用キャラクター仮置き（2026-12-20。肖像・特性は未決定）
+	SGU_seinosuke_oishi = {
+		name = SGU_seinosuke_oishi
+		portraits = { civilian = { large = GFX_portrait_SGU_seinosuke_oishi small = GFX_portrait_SGU_seinosuke_oishi_small } }
+		country_leader = {
+			ideology = anarchist_communism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { idealist_revolutionary }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { idealist_revolutionary }
+		}
+	}
+	SGU_ujiyoshi_horinouchi = {
+		name = SGU_ujiyoshi_horinouchi
+		portraits = { civilian = { large = GFX_portrait_SGU_ujiyoshi_horinouchi small = GFX_portrait_SGU_ujiyoshi_horinouchi_small } }
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { warrior_code expert_unifier }
+		}
+		portraits = { army = { large = GFX_portrait_SGU_ujiyoshi_horinouchi small = GFX_portrait_SGU_ujiyoshi_horinouchi_small } }
+		corps_commander = { traits = { } skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 2 logistics_skill = 2 legacy_id = -1 visible = { has_completed_focus = SGU_uni_report is_country_leader = no } }
+	}
+
+# 新宮市NF v4 首長定義（案・未決定。肖像は仮置き、特性は案）
+	SGU_katsuyuki_ueda = {
+		name = SGU_katsuyuki_ueda
+		portraits = { civilian = { large = GFX_portrait_SGU_katsuyuki_ueda small = GFX_portrait_SGU_katsuyuki_ueda_small } }
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { humble staunch_constitutionalist }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { humble staunch_constitutionalist }
+		}
+	}
+	SGU_hiroshige_seko = {
+		name = SGU_hiroshige_seko
+		portraits = { civilian = { large = GFX_portrait_SGU_hiroshige_seko small = GFX_portrait_SGU_hiroshige_seko_small } }
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { socialite_connections dealbroker }
+		}
+	}
+
+# 新宮市NF v4 政治顧問（案・未決定。肖像は実写、特性は案）
+# 2026-12-22 組織を顧問として並べる形をやめ人物中心に直した。組織8件を外し、
+# 担い手として松田頼義（近畿大学附属新宮校長）を追加。横田勝之（新宮信用金庫理事長）・
+# 浦木睦雄（新宮商工会議所会頭）・里中陽互（新宮市観光協会会長）・天野浩暢（紀南新聞社代表取締役）・
+# 田中伊作（新宮教会牧師）・笠松大樹（連合和歌山紀州熊野地域協議会議長）は
+# 本人と確定できる実写写真が得られなかったため入れていない。熊野速玉大社は上野顕が担い手として残る。
+# 解放は方針に紐付け、最初から全員使える形にしない。費用は150中心で地元の政治家・校長は100。
+# 2026-12-22 最近のアプデ国家の顧問を勉強し、安定度+15%が3人・研究速度+5%が3人の重複を分けた。
+# 2026-12-22 元首との重なり整理: 世耕弘一は家督の現当主（世耕弘成）と重なるため顧問から外した。
+# 上野顕は元首本人ではなく熊野速玉大社宮司として残し、統一ルートの別当由緒でも解放する。
+# 堀内氏善は統一の報告後・元首就任前だけ将軍として出る（visibleにis_country_leader = no）。
+# 大石誠之助・上田勝之・世耕弘成は元首のみで顧問・将軍を兼ねない。
+# 西村伊作: 市議会との協調（SGU_u_council）で解放。佐藤春夫: 市民の声を聞く市政（SGU_u_citizen_voice）で解放。
+# 沖野岩三郎: 青年と読書会・新聞雑誌縦覧所（SGU_com_youth_circles）で解放。
+# 中上健次: 教育と新聞雑誌縦覧所の拡充（SGU_com_soc_education）で解放。
+	SGU_isaku_nishimura = {
+		name = SGU_isaku_nishimura
+		portraits = { civilian = { large = GFX_portrait_SGU_isaku_nishimura small = GFX_portrait_SGU_isaku_nishimura_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_isaku_nishimura
+			allowed = { original_tag = SGU }
+			available = { has_country_flag = SGU_advisor_council }
+			traits = { SGU_nishimura_trait }
+		}
+	}
+	SGU_haruo_sato = {
+		name = SGU_haruo_sato
+		portraits = { civilian = { large = GFX_portrait_SGU_haruo_sato small = GFX_portrait_SGU_haruo_sato_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_haruo_sato
+			allowed = { original_tag = SGU }
+			available = { has_country_flag = SGU_advisor_citizen }
+			traits = { SGU_sato_trait }
+		}
+	}
+	SGU_iwazaburo_okino = {
+		name = SGU_iwazaburo_okino
+		portraits = { civilian = { large = GFX_portrait_SGU_iwazaburo_okino small = GFX_portrait_SGU_iwazaburo_okino_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_iwazaburo_okino
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_com_youth_circles }
+			traits = { SGU_okino_trait }
+		}
+	}
+	SGU_kenji_nakagami = {
+		name = SGU_kenji_nakagami
+		portraits = { civilian = { large = GFX_portrait_SGU_kenji_nakagami small = GFX_portrait_SGU_kenji_nakagami_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_kenji_nakagami
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_com_soc_education }
+			traits = { SGU_nakagami_trait }
+		}
+	}
+	# 田岡実千年: 前新宮市長4期（2009-2025）。政治家顧問。解放は市民の声を聞く市政の完了。肖像は紀伊民報デジタル掲載写真（利用条件未確認）
+	SGU_michitoshi_taoka = {
+		name = SGU_michitoshi_taoka
+		portraits = { civilian = { large = GFX_portrait_SGU_michitoshi_taoka small = GFX_portrait_SGU_michitoshi_taoka_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_michitoshi_taoka
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_citizen_voice }
+			traits = { SGU_taoka_trait }
+		}
+	}
+	# 三栗章史: 新宮市議・前議長（候補材料）。政治家顧問。解放は市議会との協調の完了。肖像は新宮市公式サイト議員写真
+	SGU_akifumi_mokuri = {
+		name = SGU_akifumi_mokuri
+		portraits = { civilian = { large = GFX_portrait_SGU_akifumi_mokuri small = GFX_portrait_SGU_akifumi_mokuri_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_akifumi_mokuri
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_council }
+			traits = { SGU_mokuri_trait }
+		}
+	}
+	# 上野顕: 熊野速玉大社宮司（2000年就任、候補材料）。宗教関係者顧問。解放は四市町村の広域観光連携／新宮港クルーズ・定期航路の開設のいずれか完了。肖像は紀伊民報デジタル掲載写真（利用条件未確認）
+	SGU_akira_ueno = {
+		name = SGU_akira_ueno
+		portraits = { civilian = { large = GFX_portrait_SGU_akira_ueno small = GFX_portrait_SGU_akira_ueno_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_akira_ueno
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_u_tourism has_completed_focus = SGU_ind2_ferry has_completed_focus = SGU_uni_betto } }
+			traits = { SGU_ueno_trait }
+		}
+	}
+	# 松田頼義: 近畿大学附属新宮高等学校・中学校 第14代校長（2026年就任、理科教諭・教務部長等を歴任）。教育者顧問。解放は教育機関の経営手腕／工業学校と実習工場のいずれか完了。肖像は学校法人近畿大学プレスリリース掲載写真（利用条件未確認）
+	SGU_yoriyoshi_matsuda = {
+		name = SGU_yoriyoshi_matsuda
+		portraits = { civilian = { large = GFX_portrait_SGU_yoriyoshi_matsuda small = GFX_portrait_SGU_yoriyoshi_matsuda_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_yoriyoshi_matsuda
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_s_university_network has_completed_focus = SGU_ind2_tech_school } }
+			traits = { SGU_matsuda_trait }
+		}
+	}
+
+# 2026-12-22 政治顧問の追加調査で追加（案・未決定。肖像は実写、特性は専用特性）
+	# 濱口太史: 県議4回・2023年県議会議長。肖像は県議会公式写真
+	SGU_taishi_hamaguchi = {
+		name = SGU_taishi_hamaguchi
+		portraits = { civilian = { large = GFX_portrait_SGU_taishi_hamaguchi small = GFX_portrait_SGU_taishi_hamaguchi_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_taishi_hamaguchi
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_wide_union }
+			traits = { SGU_hamaguchi_trait }
+		}
+	}
+	# 下川俊樹: 県議7期・県議会議長歴。肖像は県議会広報2009年議員紹介写真
+	SGU_toshiki_shimokawa = {
+		name = SGU_toshiki_shimokawa
+		portraits = { civilian = { large = GFX_portrait_SGU_toshiki_shimokawa small = GFX_portrait_SGU_toshiki_shimokawa_small } }
+		advisor = {
+			cost = 125
+			slot = political_advisor
+			idea_token = SGU_toshiki_shimokawa
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_u_wide_union has_completed_focus = SGU_s_diplomacy } }
+			traits = { SGU_shimokawa_trait }
+		}
+	}
+	# 須川倍行: 元県議2期、県議会で新宮港整備を訴えた。肖像は県議会広報2009年議員紹介写真
+	SGU_masayuki_sugawa = {
+		name = SGU_masayuki_sugawa
+		portraits = { civilian = { large = GFX_portrait_SGU_masayuki_sugawa small = GFX_portrait_SGU_masayuki_sugawa_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_masayuki_sugawa
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind_port }
+			traits = { SGU_sugawa_trait }
+		}
+	}
+	# 東原伸也: 市議会議長。肖像は新宮市公式議員名簿写真
+	SGU_shinya_higashihara = {
+		name = SGU_shinya_higashihara
+		portraits = { civilian = { large = GFX_portrait_SGU_shinya_higashihara small = GFX_portrait_SGU_shinya_higashihara_small } }
+		advisor = {
+			cost = 125
+			slot = political_advisor
+			idea_token = SGU_shinya_higashihara
+			allowed = { original_tag = SGU }
+			available = { has_country_flag = SGU_advisor_council }
+			traits = { SGU_higashihara_trait }
+		}
+	}
+	# 榎本鉄也: 市議7期、医療介護検討特別委員長歴。肖像は新宮市公式議員名簿写真
+	SGU_tetsuya_enomoto = {
+		name = SGU_tetsuya_enomoto
+		portraits = { civilian = { large = GFX_portrait_SGU_tetsuya_enomoto small = GFX_portrait_SGU_tetsuya_enomoto_small } }
+		advisor = {
+			cost = 125
+			slot = political_advisor
+			idea_token = SGU_tetsuya_enomoto
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_u_medical has_completed_focus = SGU_u_preventive } }
+			traits = { SGU_enomoto_tetsuya_trait }
+		}
+	}
+	# 大石元則: 2023年市議選トップ当選、教育民生委員長歴。肖像は新宮市公式議員名簿写真
+	SGU_motonori_oishi = {
+		name = SGU_motonori_oishi
+		portraits = { civilian = { large = GFX_portrait_SGU_motonori_oishi small = GFX_portrait_SGU_motonori_oishi_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_motonori_oishi
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_citizen_voice }
+			traits = { SGU_oishi_motonori_trait }
+		}
+	}
+	# 榎本友子: 市議、子育て支援を訴えて初当選。肖像は新宮市公式議員名簿写真
+	SGU_tomoko_enomoto = {
+		name = SGU_tomoko_enomoto
+		portraits = { civilian = { large = GFX_portrait_SGU_tomoko_enomoto small = GFX_portrait_SGU_tomoko_enomoto_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_tomoko_enomoto
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_u_childcare }
+			traits = { SGU_enomoto_tomoko_trait }
+		}
+	}
+	# 東くめ: 新宮市生まれ、名誉市民。「鳩ぽっぽ」等口語童謡。肖像は県文化情報アーカイブ
+	SGU_kume_higashi = {
+		name = SGU_kume_higashi
+		portraits = { civilian = { large = GFX_portrait_SGU_kume_higashi small = GFX_portrait_SGU_kume_higashi_small } }
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = SGU_kume_higashi
+			allowed = { original_tag = SGU }
+			available = { OR = { has_completed_focus = SGU_u_childcare has_completed_focus = SGU_u_culture } }
+			traits = { SGU_higashi_kume_trait }
+		}
+	}
+	# 畑中武夫: 田辺市生まれ幼少期に新宮の畑中家を継ぎ新宮中学校で学んだ。名誉市民、電波天文学の開拓者。肖像は県文化情報アーカイブ
+	SGU_takeo_hatanaka = {
+		name = SGU_takeo_hatanaka
+		portraits = { civilian = { large = GFX_portrait_SGU_takeo_hatanaka small = GFX_portrait_SGU_takeo_hatanaka_small } }
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SGU_takeo_hatanaka
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_ind2_research_institute }
+			traits = { SGU_hatanaka_trait }
+		}
+	}
+	# 毛利柴庵: 新宮市生まれ、田辺・高山寺住職、『牟婁新報』主筆、新仏教運動・県議。肖像はユーザーが渡した実写写真
+	SGU_saian_mouri = {
+		name = SGU_saian_mouri
+		portraits = { civilian = { large = GFX_portrait_SGU_saian_mouri small = GFX_portrait_SGU_saian_mouri_small } }
+		advisor = {
+			cost = 125
+			slot = political_advisor
+			idea_token = SGU_saian_mouri
+			allowed = { original_tag = SGU }
+			available = { has_completed_focus = SGU_com_newspaper_liaison }
+			traits = { SGU_mouri_trait }
+		}
+	}
+	# 隠しルート首長（2026-12-22、案・未決定）。最初から元首ロールを持たせず、
+	# 政権交代の方針で add_country_leader_role により動的付与する。肖像は生成・代替。
+	# 高木顕明: 真宗大谷派僧侶、浄泉寺12代住職（1899-1910）。被差別部落問題・廃娼・非戦論。
+	SGU_kenmei_takaki = {
+		name = SGU_kenmei_takaki
+		portraits = { civilian = { large = GFX_portrait_SGU_kenmei_takaki small = GFX_portrait_SGU_kenmei_takaki_small } }
+	}
+	# モニカ・水野・ベロイター: ハンブルク在住、独日フォーラム・エルベ創立者、医療通訳。
+	# 新宮水野家直系子孫とされる。本家当主ではない。政治的思想は未確認。
+	SGU_monica_mizuno = {
+		name = SGU_monica_mizuno
+		portraits = { civilian = { large = GFX_portrait_SGU_monica_mizuno small = GFX_portrait_SGU_monica_mizuno_small } }
 	}
 }

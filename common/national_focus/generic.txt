@@ -1,5 +1,31 @@
 focus_tree = {
 	id = generic_focus
+	continuous_focus_position = { x = 0 y = 2900 }
+
+	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
+	shared_focus = KII_rail_goshin_gojo_jodo
+	shared_focus = KII_rail_goshin_jodo_sakamoto
+	shared_focus = KII_rail_goshin_sakamoto_oritate
+	shared_focus = KII_rail_goshin_oritate_hongu
+	shared_focus = KII_rail_goshin_hongu_shingu
+	shared_focus = KII_rail_hashishin_hashimoto
+	shared_focus = KII_rail_hashishin_ano
+	shared_focus = KII_rail_hashishin_fuki
+	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
+	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
+	shared_focus = KII_rail_kainan_wakayama
+	shared_focus = KII_rail_kainan_kainan
+	shared_focus = KII_rail_nogami_kainan
+	shared_focus = KII_rail_nogami_kimino
+	shared_focus = KII_rail_nogami_ext_kimino
+	shared_focus = KII_rail_nogami_ext_katsuragi
+	shared_focus = KII_rail_nogami_ext_koya
+	shared_focus = KII_rail_arida_yuasa
+	shared_focus = KII_rail_arida_aridagawa
+	inlay_window = {
+		id = kii_railway_frame
+		position = { x = -100 y = 1840 }
+	}
 	default = yes
 	country = {
 		factor = 1

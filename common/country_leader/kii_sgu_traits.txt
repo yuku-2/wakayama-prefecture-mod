@@ -1,0 +1,220 @@
+# 新宮市 政治顧問・工業会社の専用特性（案・未決定。2026-12-22）
+# バニラの最近のアプデ国家が人物・企業ごとの特性を作る形（PHI_san_miguel_trait、GER_philipp_holzmann_trait等）に合わせ、
+# 実績から理由が説明できる効果だけを付けた。同じ効果の繰り返しを避ける。
+leader_traits = {
+	SGU_nishimura_trait = {
+		random = no
+		research_speed_factor = 0.05
+		consumer_goods_factor = -0.05
+		stability_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_sato_trait = {
+		random = no
+		stability_factor = 0.1
+		political_advisor_cost_factor = -0.15
+		opinion_gain_monthly_factor = 0.25
+		ai_will_do = { factor = 1 }
+	}
+	SGU_okino_trait = {
+		random = no
+		political_power_factor = 0.05
+		resistance_target = -0.05
+		monthly_population = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_nakagami_trait = {
+		random = no
+		compliance_gain = 0.05
+		non_core_manpower = 0.1
+		stability_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_taoka_trait = {
+		random = no
+		political_power_factor = 0.1
+		consumer_goods_factor = -0.05
+		production_speed_infrastructure_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_mokuri_trait = {
+		random = no
+		political_power_factor = 0.15
+		political_advisor_cost_factor = -0.1
+		ai_will_do = { factor = 1 }
+	}
+	SGU_ueno_trait = {
+		random = no
+		stability_factor = 0.1
+		trade_opinion_factor = 0.1
+		war_support_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_matsuda_trait = {
+		random = no
+		research_speed_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_shinkin_trait = {
+		random = no
+		consumer_goods_factor = -0.05
+		production_speed_industrial_complex_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_pulp_paper_trait = {
+		random = no
+		production_factory_efficiency_gain_factor = 0.05
+		industrial_capacity_factory = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_honshu_paper_trait = {
+		random = no
+		factory_energy_consumption = -0.1
+		industrial_capacity_factory = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_kinan_trait = {
+		random = no
+		production_speed_infrastructure_factor = 0.1
+		production_speed_rail_way_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_yamaichi_trait = {
+		random = no
+		global_building_slots_factor = 0.1
+		production_speed_industrial_complex_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_food_processing_trait = {
+		random = no
+		stability_factor = 0.05
+		monthly_population = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_forestry_coop_trait = {
+		random = no
+		local_resources_factor = 0.1
+		production_lack_of_resource_penalty_factor = -0.1
+		ai_will_do = { factor = 1 }
+	}
+	SGU_miwasaki_trait = {
+		random = no
+		consumer_goods_factor = -0.05
+		trade_opinion_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_timber_coop_trait = {
+		random = no
+		local_resources_factor = 0.05
+		trade_opinion_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_hamaguchi_trait = {
+		random = no
+		political_power_factor = 0.10
+		stability_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_shimokawa_trait = {
+		random = no
+		political_power_factor = 0.05
+		trade_opinion_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_sugawa_trait = {
+		random = no
+		production_speed_dockyard_factor = 0.10
+		trade_opinion_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_higashihara_trait = {
+		random = no
+		stability_factor = 0.05
+		political_advisor_cost_factor = -0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_enomoto_tetsuya_trait = {
+		random = no
+		consumer_goods_factor = -0.05
+		monthly_population = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_oishi_motonori_trait = {
+		random = no
+		stability_factor = 0.05
+		war_support_factor = 0.03
+		ai_will_do = { factor = 1 }
+	}
+	SGU_enomoto_tomoko_trait = {
+		random = no
+		monthly_population = 0.10
+		stability_factor = 0.03
+		ai_will_do = { factor = 1 }
+	}
+	SGU_higashi_kume_trait = {
+		random = no
+		stability_factor = 0.05
+		monthly_population = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_hatanaka_trait = {
+		random = no
+		research_speed_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_mouri_trait = {
+		random = no
+		communism_drift = 0.03
+		political_power_factor = 0.05
+		opinion_gain_monthly_factor = 0.10
+		ai_will_do = { factor = 1 }
+	}
+	SGU_natsuyama_trait = {
+		random = no
+		production_speed_naval_base_factor = 0.15
+		production_speed_coastal_bunker_factor = 0.10
+		ai_will_do = { factor = 1 }
+	}
+	SGU_kaiben_trait = {
+		random = no
+		production_speed_bunker_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	SGU_port_wharf_trait = {
+		random = no
+		production_speed_dockyard_factor = 0.10
+		trade_opinion_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_shingu_transport_trait = {
+		random = no
+		supply_consumption_factor = -0.05
+		reinforce_rate = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_shingu_gas_trait = {
+		random = no
+		fuel_consumption_factor = -0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_seki_sankichi_trait = {
+		random = no
+		production_speed_arms_factory_factor = 0.05
+		production_speed_industrial_complex_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_shingu_fishery_trait = {
+		random = no
+		experience_gain_navy_factor = 0.05
+		naval_speed_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	SGU_ozaki_sake_trait = {
+		random = no
+		war_support_factor = 0.05
+		stability_factor = 0.03
+		ai_will_do = { factor = 1 }
+	}
+}

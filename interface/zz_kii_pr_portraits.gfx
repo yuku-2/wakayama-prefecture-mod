@@ -179,6 +179,46 @@ spriteTypes = {
 		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
 	}
 	spriteType = {
+		name = "GFX_portrait_SGU_tankaku_hime"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tankaku_hime.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_tankaku_hime_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_tankaku_hime_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_shoppii_chan"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_shoppii_chan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_shoppii_chan_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_shoppii_chan_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_mamefuku"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_mamefuku_small"
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_yata_chan"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_yata_chan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_yata_chan_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_yata_chan_small.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_kiwan_kinako"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_kiwan_kinako.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGU_pr_kiwan_kinako_small"
+		texturefile = "gfx/leaders/SGU/Portrait_SGU_pr_kiwan_kinako_small.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_SRH_pr_shirapen"
 		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_3.dds"
 	}
