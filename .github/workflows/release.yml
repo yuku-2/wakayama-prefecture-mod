@@ -1,0 +1,53 @@
+name: Auto Release
+
+# mainへpushするたびに、配布用zipを作ってリリースを自動作成する。
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build zip and create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DATE=$(TZ=Asia/Tokyo date +%Y.%m.%d)
+          DATE_COMPACT=$(TZ=Asia/Tokyo date +%Y%m%d)
+          TAG="v${DATE}-${GITHUB_RUN_NUMBER}"
+          ZIP="kii_wakayama_${DATE_COMPACT}-${GITHUB_RUN_NUMBER}.zip"
+
+          mkdir -p staging/kii_wakayama
+          rsync -a --exclude='.git' --exclude='.github' --exclude='staging' ./ staging/kii_wakayama/
+          cp kii_wakayama.mod staging/kii_wakayama.mod
+          (cd staging && zip -qr "../${ZIP}" kii_wakayama kii_wakayama.mod)
+          ls -lh "${ZIP}"
+
+          NOTES=$(cat <<EOF
+          mainへのpushで自動作成されたリリースです。
+
+          zipをダウンロードして展開し、\`kii_wakayama\` フォルダと \`kii_wakayama.mod\` を \`ドキュメント\\Paradox Interactive\\Hearts of Iron IV\\mod\\\` に置いてください。詳しい導入方法はREADMEに書いてあります。
+
+          開発中のため、仕様は予告なく変わります。
+          EOF
+          )
+
+          gh release create "${TAG}" "${ZIP}" \
+            --title "${DATE} (${GITHUB_RUN_NUMBER})" \
+            --notes "${NOTES}" \
+            --target "${GITHUB_SHA}"
+          echo "Created release ${TAG}"
