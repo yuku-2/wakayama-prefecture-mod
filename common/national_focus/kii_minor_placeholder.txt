@@ -1,6 +1,6 @@
 # 国家選択画面の下段表示用プレースホルダー（2026-12-16実機で確定）
 # minor国は、自国のフォーカスツリーに属するfocusesをブックマークに持たないと下段リストに出ない。
-# NF設計が決まるまでの仮ツリーで、内容は汎用努力3件のみ。NF実装時に各市町村の固有ツリーへ置き換える。
+# NF設計が決まるまでの仮ツリーで、内容は仮の汎用NF27件（kii_generic_shared.txt）。固有NF実装時に各市町村の固有ツリーへ置き換える。
 
 focus_tree = {
 	id = kan_focus
@@ -37,33 +37,37 @@ focus_tree = {
 			tag = KAN
 		}
 	}
-	focus = {
-		id = kan_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kan_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kan_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -101,33 +105,37 @@ focus_tree = {
 			tag = IWD
 		}
 	}
-	focus = {
-		id = iwd_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = iwd_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = iwd_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -165,33 +173,37 @@ focus_tree = {
 			tag = KMN
 		}
 	}
-	focus = {
-		id = kmn_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kmn_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kmn_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -229,33 +241,37 @@ focus_tree = {
 			tag = KTG
 		}
 	}
-	focus = {
-		id = ktg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ktg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ktg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -293,33 +309,37 @@ focus_tree = {
 			tag = KDY
 		}
 	}
-	focus = {
-		id = kdy_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kdy_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kdy_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -357,33 +377,37 @@ focus_tree = {
 			tag = KOY
 		}
 	}
-	focus = {
-		id = koy_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = koy_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = koy_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -421,33 +445,37 @@ focus_tree = {
 			tag = ARD
 		}
 	}
-	focus = {
-		id = ard_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ard_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ard_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -485,33 +513,37 @@ focus_tree = {
 			tag = ARK
 		}
 	}
-	focus = {
-		id = ark_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ark_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ark_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -549,33 +581,37 @@ focus_tree = {
 			tag = YUA
 		}
 	}
-	focus = {
-		id = yua_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = yua_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = yua_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -613,33 +649,37 @@ focus_tree = {
 			tag = HRG
 		}
 	}
-	focus = {
-		id = hrg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = hrg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = hrg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -677,33 +717,37 @@ focus_tree = {
 			tag = MIH
 		}
 	}
-	focus = {
-		id = mih_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = mih_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = mih_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -741,33 +785,37 @@ focus_tree = {
 			tag = HDK
 		}
 	}
-	focus = {
-		id = hdk_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = hdk_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = hdk_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -805,33 +853,37 @@ focus_tree = {
 			tag = YUR
 		}
 	}
-	focus = {
-		id = yur_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = yur_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = yur_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -869,33 +921,37 @@ focus_tree = {
 			tag = INM
 		}
 	}
-	focus = {
-		id = inm_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = inm_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = inm_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -933,33 +989,37 @@ focus_tree = {
 			tag = HDG
 		}
 	}
-	focus = {
-		id = hdg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = hdg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = hdg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -997,33 +1057,37 @@ focus_tree = {
 			tag = MNB
 		}
 	}
-	focus = {
-		id = mnb_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = mnb_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = mnb_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1061,33 +1125,37 @@ focus_tree = {
 			tag = KMT
 		}
 	}
-	focus = {
-		id = kmt_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kmt_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kmt_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1125,33 +1193,37 @@ focus_tree = {
 			tag = SRH
 		}
 	}
-	focus = {
-		id = srh_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = srh_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = srh_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1189,33 +1261,37 @@ focus_tree = {
 			tag = SSM
 		}
 	}
-	focus = {
-		id = ssm_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ssm_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ssm_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1253,33 +1329,37 @@ focus_tree = {
 			tag = KSM
 		}
 	}
-	focus = {
-		id = ksm_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ksm_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ksm_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1317,33 +1397,37 @@ focus_tree = {
 			tag = KZG
 		}
 	}
-	focus = {
-		id = kzg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kzg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kzg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1381,33 +1465,37 @@ focus_tree = {
 			tag = NCK
 		}
 	}
-	focus = {
-		id = nck_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = nck_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = nck_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1445,33 +1533,37 @@ focus_tree = {
 			tag = TAI
 		}
 	}
-	focus = {
-		id = tai_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = tai_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = tai_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1509,33 +1601,37 @@ focus_tree = {
 			tag = KTY
 		}
 	}
-	focus = {
-		id = kty_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kty_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kty_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1573,33 +1669,37 @@ focus_tree = {
 			tag = KMA
 		}
 	}
-	focus = {
-		id = kma_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kma_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kma_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1637,33 +1737,37 @@ focus_tree = {
 			tag = MHM
 		}
 	}
-	focus = {
-		id = mhm_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = mhm_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = mhm_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1701,33 +1805,37 @@ focus_tree = {
 			tag = KIH
 		}
 	}
-	focus = {
-		id = kih_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kih_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kih_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1765,33 +1873,37 @@ focus_tree = {
 			tag = KHK
 		}
 	}
-	focus = {
-		id = khk_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = khk_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = khk_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1829,33 +1941,37 @@ focus_tree = {
 			tag = YSN
 		}
 	}
-	focus = {
-		id = ysn_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ysn_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ysn_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1893,33 +2009,37 @@ focus_tree = {
 			tag = OYD
 		}
 	}
-	focus = {
-		id = oyd_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = oyd_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = oyd_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -1957,33 +2077,37 @@ focus_tree = {
 			tag = SMC
 		}
 	}
-	focus = {
-		id = smc_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = smc_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = smc_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2021,33 +2145,37 @@ focus_tree = {
 			tag = HGY
 		}
 	}
-	focus = {
-		id = hgy_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = hgy_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = hgy_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2085,33 +2213,37 @@ focus_tree = {
 			tag = KWK
 		}
 	}
-	focus = {
-		id = kwk_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kwk_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kwk_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2149,33 +2281,37 @@ focus_tree = {
 			tag = KRT
 		}
 	}
-	focus = {
-		id = krt_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = krt_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = krt_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2213,33 +2349,37 @@ focus_tree = {
 			tag = TNK
 		}
 	}
-	focus = {
-		id = tnk_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = tnk_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = tnk_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2277,33 +2417,37 @@ focus_tree = {
 			tag = NSG
 		}
 	}
-	focus = {
-		id = nsg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = nsg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = nsg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2341,33 +2485,37 @@ focus_tree = {
 			tag = TTG
 		}
 	}
-	focus = {
-		id = ttg_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = ttg_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = ttg_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2405,33 +2553,37 @@ focus_tree = {
 			tag = KKM
 		}
 	}
-	focus = {
-		id = kkm_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = kkm_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = kkm_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
 
 focus_tree = {
@@ -2469,31 +2621,35 @@ focus_tree = {
 			tag = SKY
 		}
 	}
-	focus = {
-		id = sky_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 120 add_stability = 0.05 }
-	}
-	focus = {
-		id = sky_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { army_experience = 15 }
-	}
-	focus = {
-		id = sky_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = { add_political_power = 50 add_war_support = 0.05 }
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }

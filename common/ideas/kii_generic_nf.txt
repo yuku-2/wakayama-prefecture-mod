@@ -1,0 +1,31 @@
+# 仮の汎用NFのイデオロギー選択で付く国民精神（案・未決定、2026-12-23）
+# 生成元: files/generic-nf/build_generic.py
+
+ideas = {
+	country = {
+		kii_gen_ideo_liberal = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.05 trade_opinion_factor = 0.10 }
+		}
+		kii_gen_ideo_conservative = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { stability_factor = 0.05 political_power_factor = 0.10 }
+		}
+		kii_gen_ideo_communist = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { industrial_capacity_factory = 0.05 industrial_capacity_dockyard = 0.05 }
+		}
+		kii_gen_ideo_unification = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			available = { always = no }
+			modifier = { war_support_factor = 0.10 }
+		}
+	}
+}

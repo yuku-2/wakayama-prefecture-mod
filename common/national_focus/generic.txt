@@ -32,61 +32,35 @@ focus_tree = {
 	}
 
 
-	focus = {
-		id = kii_political_effort
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = {
-			add_political_power = 120
-			add_stability = 0.05
-		}
-	}
-	focus = {
-		id = kii_army_effort
-		icon = GFX_goal_generic_army_doctrines
-		x = 2
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = {
-			army_experience = 15
-		}
-	}
-	focus = {
-		id = kii_navy_effort
-		icon = GFX_goal_generic_air_naval_bomber
-		x = 4
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = {
-			navy_experience = 15
-		}
-	}
-	focus = {
-		id = kii_air_effort
-		icon = GFX_goal_generic_air_doctrine
-		x = 6
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = {
-			air_experience = 15
-		}
-	}
-	focus = {
-		id = kii_industrial_effort
-		icon = GFX_goal_generic_construction
-		x = 8
-		y = 0
-		cost = 10
-		ai_will_do = { factor = 1 }
-		completion_reward = {
-			add_political_power = 50
-			add_war_support = 0.05
-		}
-	}
+	shared_focus = KII_gen_ind_base
+	shared_focus = KII_gen_ind_civ
+	shared_focus = KII_gen_ind_road
+	shared_focus = KII_gen_ind_tech
+	shared_focus = KII_gen_ind_mil
+	shared_focus = KII_gen_ind_dock
+	shared_focus = KII_gen_ind_research
+	shared_focus = KII_gen_ind_expand
+	shared_focus = KII_gen_ind_mobilise
+	shared_focus = KII_gen_mil_reorg
+	shared_focus = KII_gen_mil_stock
+	shared_focus = KII_gen_mil_train
+	shared_focus = KII_gen_mil_conscript
+	shared_focus = KII_gen_mil_airdef
+	shared_focus = KII_gen_mil_coast
+	shared_focus = KII_gen_mil_mass
+	shared_focus = KII_gen_mil_production
+	shared_focus = KII_gen_mil_total
+	shared_focus = KII_gen_pol_admin
+	shared_focus = KII_gen_pol_order
+	shared_focus = KII_gen_pol_support
+	shared_focus = KII_gen_pol_diplomacy
+	shared_focus = KII_gen_pol_claims
+	shared_focus = KII_gen_pol_autonomy
+	shared_focus = KII_gen_pol_border
+	shared_focus = KII_gen_pol_intervene
+	shared_focus = KII_gen_pol_hegemony
+	shared_focus = KII_gen_pol_ideo_liberal
+	shared_focus = KII_gen_pol_ideo_conservative
+	shared_focus = KII_gen_pol_ideo_communist
+	shared_focus = KII_gen_pol_ideo_unification
 }
