@@ -1,5 +1,5 @@
 # 木材・食料の保有量に応じた国民精神の付与 (2026-12-23 ユーザー指示)
-# 段階判定は has_resources_amount (バニラ common/decisions/GER.txt の書式)。
+# 段階判定は has_resources_in_country (バニラ common/decisions/GER.txt の書式)。
 # on_weekly は国ごとに発火するため、その国の保有量で判定する。
 # 資源が減れば段階も下がる (毎回全段階を外して付け直す)。
 
@@ -12,19 +12,19 @@ on_actions = {
 				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
 				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
 				if = {
-					limit = { has_resources_amount = { resource = timber amount > 89 } }
+					limit = { has_resources_in_country = { resource = timber amount > 89 } }
 					add_ideas = kii_timber_stock_4
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = timber amount > 59 } }
+					limit = { has_resources_in_country = { resource = timber amount > 59 } }
 					add_ideas = kii_timber_stock_3
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = timber amount > 29 } }
+					limit = { has_resources_in_country = { resource = timber amount > 29 } }
 					add_ideas = kii_timber_stock_2
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = timber amount > 14 } }
+					limit = { has_resources_in_country = { resource = timber amount > 14 } }
 					add_ideas = kii_timber_stock_1
 				}
 				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
@@ -32,19 +32,19 @@ on_actions = {
 				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
 				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
 				if = {
-					limit = { has_resources_amount = { resource = food amount > 64 } }
+					limit = { has_resources_in_country = { resource = food amount > 64 } }
 					add_ideas = kii_food_stock_4
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = food amount > 49 } }
+					limit = { has_resources_in_country = { resource = food amount > 49 } }
 					add_ideas = kii_food_stock_3
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = food amount > 24 } }
+					limit = { has_resources_in_country = { resource = food amount > 24 } }
 					add_ideas = kii_food_stock_2
 				}
 				else_if = {
-					limit = { has_resources_amount = { resource = food amount > 9 } }
+					limit = { has_resources_in_country = { resource = food amount > 9 } }
 					add_ideas = kii_food_stock_1
 				}
 			}
@@ -53,45 +53,75 @@ on_actions = {
 
 	on_weekly = {
 		effect = {
-			if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
-			if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
-			if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
-			if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
 			if = {
-				limit = { has_resources_amount = { resource = timber amount > 89 } }
+				limit = { has_resources_in_country = { resource = timber amount > 89 } NOT = { has_idea = kii_timber_stock_4 } }
+				if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+				if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
 				add_ideas = kii_timber_stock_4
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = timber amount > 59 } }
+				limit = { has_resources_in_country = { resource = timber amount > 59 } NOT = { has_resources_in_country = { resource = timber amount > 89 } } NOT = { has_idea = kii_timber_stock_3 } }
+				if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+				if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
 				add_ideas = kii_timber_stock_3
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = timber amount > 29 } }
+				limit = { has_resources_in_country = { resource = timber amount > 29 } NOT = { has_resources_in_country = { resource = timber amount > 59 } } NOT = { has_idea = kii_timber_stock_2 } }
+				if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
+				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
 				add_ideas = kii_timber_stock_2
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = timber amount > 14 } }
+				limit = { has_resources_in_country = { resource = timber amount > 14 } NOT = { has_resources_in_country = { resource = timber amount > 29 } } NOT = { has_idea = kii_timber_stock_1 } }
+				if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
+				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
 				add_ideas = kii_timber_stock_1
 			}
-			if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
-			if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
-			if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
-			if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
+			else_if = {
+				limit = { NOT = { has_resources_in_country = { resource = timber amount > 14 } } }
+				if = { limit = { has_idea = kii_timber_stock_1 } remove_ideas = kii_timber_stock_1 }
+				if = { limit = { has_idea = kii_timber_stock_2 } remove_ideas = kii_timber_stock_2 }
+				if = { limit = { has_idea = kii_timber_stock_3 } remove_ideas = kii_timber_stock_3 }
+				if = { limit = { has_idea = kii_timber_stock_4 } remove_ideas = kii_timber_stock_4 }
+			}
 			if = {
-				limit = { has_resources_amount = { resource = food amount > 64 } }
+				limit = { has_resources_in_country = { resource = food amount > 64 } NOT = { has_idea = kii_food_stock_4 } }
+				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+				if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
 				add_ideas = kii_food_stock_4
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = food amount > 49 } }
+				limit = { has_resources_in_country = { resource = food amount > 49 } NOT = { has_resources_in_country = { resource = food amount > 64 } } NOT = { has_idea = kii_food_stock_3 } }
+				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+				if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
 				add_ideas = kii_food_stock_3
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = food amount > 24 } }
+				limit = { has_resources_in_country = { resource = food amount > 24 } NOT = { has_resources_in_country = { resource = food amount > 49 } } NOT = { has_idea = kii_food_stock_2 } }
+				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
+				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
 				add_ideas = kii_food_stock_2
 			}
 			else_if = {
-				limit = { has_resources_amount = { resource = food amount > 9 } }
+				limit = { has_resources_in_country = { resource = food amount > 9 } NOT = { has_resources_in_country = { resource = food amount > 24 } } NOT = { has_idea = kii_food_stock_1 } }
+				if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
+				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
 				add_ideas = kii_food_stock_1
+			}
+			else_if = {
+				limit = { NOT = { has_resources_in_country = { resource = food amount > 9 } } }
+				if = { limit = { has_idea = kii_food_stock_1 } remove_ideas = kii_food_stock_1 }
+				if = { limit = { has_idea = kii_food_stock_2 } remove_ideas = kii_food_stock_2 }
+				if = { limit = { has_idea = kii_food_stock_3 } remove_ideas = kii_food_stock_3 }
+				if = { limit = { has_idea = kii_food_stock_4 } remove_ideas = kii_food_stock_4 }
 			}
 		}
 	}

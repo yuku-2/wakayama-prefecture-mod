@@ -1,3 +1,0 @@
-# Intentionally empty: vanilla faction goals are all gated on vanilla
-# country tags / focuses and can never become visible in this total
-# conversion. faction_manifests.txt is kept from vanilla.

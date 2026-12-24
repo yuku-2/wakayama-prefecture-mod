@@ -1,0 +1,282 @@
+# 2026-12-24 クラッシュ修正: replace_path = "common/factions/goals" でバニラの
+# 短期・中期・長期目標が全て消えており、AIが add_faction_goal を無効コマンドとして
+# 繰り返し発行していた（陣営のあるセーブでアクセス違反クラッシュと相関）。
+# バニラの汎用目標を本MODの規模（47市町村）に合わせて置く。
+# ローカライズキーはバニラのものを再利用する。
+
+# 短期: 陣営の拡大（バニラ faction_goal_growing_the_faction の規模調整版）
+faction_goal_kii_growing_the_faction = {
+	name = growing_the_faction
+	description = growing_the_faction_desc
+	category = short_term
+	group = FOCUS_FILTER_POLITICAL_CHARACTER
+	visible = {
+		num_faction_members < 5
+	}
+	completed = {
+		num_faction_members > 4
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			num_faction_members < 5
+		}
+		modifier = {
+			add = 1
+			num_faction_members < 4
+		}
+		modifier = {
+			add = 3
+			num_faction_members < 3
+		}
+	}
+}
+
+# 短期: 生産目標（バニラ faction_goal_production_quotas の規模調整版。
+# 装備備蓄の閾値は1大隊10人・装備1丁の本MOD規模に合わせる）
+faction_goal_kii_production_quotas = {
+	name = production_quotas_goal_name
+	description = production_quotas_goal_desc
+	group = FOCUS_FILTER_INDUSTRY
+	category = short_term
+	available = {
+		has_war = no
+	}
+	completed = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			stockpile = infantry_equipment
+			size > 200
+		}
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			stockpile = artillery_equipment
+			size > 50
+		}
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			stockpile = support_equipment
+			size > 50
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+	}
+	ai_will_do = {
+		base = 1
+	}
+}
+
+# 中期: 大陣営（バニラ faction_goal_a_large_faction の規模調整版）
+faction_goal_kii_a_large_faction = {
+	name = a_large_faction_goal_name
+	description = a_large_faction_goal_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL_CHARACTER
+	visible = {
+		num_faction_members > 4
+	}
+	completed = {
+		num_faction_members > 9
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+	}
+	ai_will_do = {
+		base = 1
+	}
+}
+
+# 中期: 工業の拡大（バニラ faction_goal_industrial_expansion の規模調整版）
+faction_goal_kii_industrial_expansion = {
+	name = industrial_expansion_goal_name
+	description = industrial_expansion_goal_desc
+	category = medium_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			buildings = { industrial_complex }
+			size > 24
+		}
+	}
+	completed = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			buildings = { industrial_complex }
+			size > 99
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+	}
+	ai_will_do = {
+		base = 1
+	}
+}
+
+# 長期: 敵の打倒（バニラ faction_goal_defeating_our_enemies と同条件）
+faction_goal_kii_defeating_our_enemies = {
+	name = defeating_our_enemies_goal_name
+	description = defeating_our_enemies_goal_desc
+	group = FOCUS_FILTER_ANNEXATION
+	category = long_term
+	visible = {
+		NOT = { has_country_flag = peace_winner_flag }
+	}
+	completed = {
+		custom_trigger_tooltip = {
+			tooltip = is_victor_in_pc_tt
+			has_country_flag = peace_winner_flag
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = ALL_FACTION_MEMBERS
+		every_faction_member = {
+			IF = {
+				limit = { NOT = { has_completed_goal = faction_goal_kii_defeating_our_enemies } }
+				add_war_support = 0.1
+			}
+		}
+	}
+	ai_will_do = {
+		base = 1
+	}
+}
+
+# 長期: 工業の支配（バニラ faction_goal_industrial_domination の規模調整版）
+faction_goal_kii_industrial_domination = {
+	name = industrial_domination_goal_name
+	description = industrial_domination_goal_desc
+	category = long_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			buildings = { industrial_complex arms_factory dockyard }
+			size > 50
+		}
+	}
+	completed = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			buildings = { industrial_complex arms_factory dockyard }
+			size > 399
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+	}
+	ai_will_do = {
+		base = 1
+	}
+}
+
+# マニフェスト: 紀伊半島自治連合（加盟15市町村で達成、バニラ
+# faction_manifest_strength_in_unity の規模調整版）
+faction_manifest_kii_autonomy_union = {
+	name = kii_manifest_autonomy_union_name
+	description = kii_manifest_autonomy_union_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 15
+		completed_amount_collection = {
+			input = game:scope
+			operators = { faction_members }
+			name = COLLECTION_FACTION_MEMBERS
+		}
+
+		scale = {
+			trade_opinion_factor = 0.20
+		}
+
+		progress_sections = {
+			manifest_fulfilled = {
+				min = 0.75
+
+				modifier = {
+					political_power_factor = 0.1
+				}
+			}
+		}
+	}
+}
+
+# マニフェスト: 熊野連邦（加盟7市町村で達成。招待対象は近隣6市町村＋本宮町）
+faction_manifest_kii_kumano_federation = {
+	name = kii_manifest_kumano_federation_name
+	description = kii_manifest_kumano_federation_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 7
+		completed_amount_collection = {
+			input = game:scope
+			operators = { faction_members }
+			name = COLLECTION_FACTION_MEMBERS
+		}
+
+		scale = {
+			communism_drift = 0.05
+		}
+
+		progress_sections = {
+			manifest_fulfilled = {
+				min = 0.75
+
+				modifier = {
+					conscription_factor = 0.05
+					party_popularity_stability_factor = 0.1
+				}
+			}
+		}
+	}
+}

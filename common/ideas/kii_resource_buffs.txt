@@ -16,49 +16,41 @@ ideas = {
 		kii_timber_stock_1 = {
 			picture = GFX_modifiers_generic_construction
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { production_speed_buildings_factor = 0.05 }
 		}
 		kii_timber_stock_2 = {
 			picture = GFX_modifiers_generic_construction
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { production_speed_buildings_factor = 0.10 }
 		}
 		kii_timber_stock_3 = {
 			picture = GFX_modifiers_generic_construction
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { production_speed_buildings_factor = 0.15 }
 		}
 		kii_timber_stock_4 = {
 			picture = GFX_modifiers_generic_construction
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { production_speed_buildings_factor = 0.20 }
 		}
 		kii_food_stock_1 = {
 			picture = GFX_idea_generic_agrarian_society
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { stability_factor = 0.03 monthly_population = 0.05 }
 		}
 		kii_food_stock_2 = {
 			picture = GFX_idea_generic_agrarian_society
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { stability_factor = 0.06 monthly_population = 0.10 }
 		}
 		kii_food_stock_3 = {
 			picture = GFX_idea_generic_agrarian_society
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { stability_factor = 0.10 monthly_population = 0.15 }
 		}
 		kii_food_stock_4 = {
 			picture = GFX_idea_generic_agrarian_society
 			allowed = { always = no }
-			available = { always = no }
 			modifier = { stability_factor = 0.13 monthly_population = 0.20 }
 		}
 	}

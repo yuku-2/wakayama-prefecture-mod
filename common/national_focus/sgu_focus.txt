@@ -9,31 +9,655 @@ focus_tree = {
 		}
 	}
 
-	continuous_focus_position = { x = 7004 y = 2900 }
+	continuous_focus_position = { x = 0 y = 3810 }
 
-	# 鉄道建設（共有・案）: 連続方針パネルのすぐ上に枠で囲って置く
-	shared_focus = KII_rail_goshin_gojo_jodo
-	shared_focus = KII_rail_goshin_jodo_sakamoto
-	shared_focus = KII_rail_goshin_sakamoto_oritate
-	shared_focus = KII_rail_goshin_oritate_hongu
-	shared_focus = KII_rail_goshin_hongu_shingu
-	shared_focus = KII_rail_hashishin_hashimoto
-	shared_focus = KII_rail_hashishin_ano
-	shared_focus = KII_rail_hashishin_fuki
-	shared_focus = KII_rail_nakabeji_tanabe_kurisugawa
-	shared_focus = KII_rail_nakabeji_kurisugawa_hongu
-	shared_focus = KII_rail_kainan_wakayama
-	shared_focus = KII_rail_kainan_kainan
-	shared_focus = KII_rail_nogami_kainan
-	shared_focus = KII_rail_nogami_kimino
-	shared_focus = KII_rail_nogami_ext_kimino
-	shared_focus = KII_rail_nogami_ext_katsuragi
-	shared_focus = KII_rail_nogami_ext_koya
-	shared_focus = KII_rail_arida_yuasa
-	shared_focus = KII_rail_arida_aridagawa
+	# 鉄道建設（案）: 左端固定（2026-12-24ユーザー決定、工業ツリーの下から戻す）。区間自体が最小x=-74を固定し、枠・連続パネルと常に合う
+	focus = {
+		id = SGU_rail_goshin_gojo_jodo
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 22
+		cost = 5
+		available = {
+				owns_state = 247
+				owns_state = 248
+			NOT = { has_global_flag = KII_rail_goshin_gojo_jodo_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_goshin_gojo_jodo_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 1314
+				target_province = 1317
+				path = { 1314 4127 4123 1313 4141 1317 }
+			}
+			set_global_flag = KII_rail_goshin_gojo_jodo_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_goshin_jodo_sakamoto
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 22
+		cost = 10
+		available = {
+				owns_state = 248
+				owns_state = 245
+				owns_state = 244
+				owns_state = 372
+			NOT = { has_global_flag = KII_rail_goshin_jodo_sakamoto_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_goshin_jodo_sakamoto_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 1317
+				target_province = 4095
+				path = { 1317 1309 4106 1289 1294 4097 4095 }
+			}
+			set_global_flag = KII_rail_goshin_jodo_sakamoto_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_goshin_sakamoto_oritate
+		icon = GFX_focus_generic_railroad
+		x = -70
+		y = 22
+		cost = 15
+		available = {
+				owns_state = 302
+				owns_state = 304
+				owns_state = 306
+				owns_state = 307
+				owns_state = 303
+			NOT = { has_global_flag = KII_rail_goshin_sakamoto_oritate_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_goshin_sakamoto_oritate_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 4506
+				target_province = 1533
+				path = { 4506 4510 4509 4516 1478 4570 1504 4571 1501 1522 4640 4639 4633 4632 4529 4645 1533 }
+			}
+			set_global_flag = KII_rail_goshin_sakamoto_oritate_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_goshin_oritate_hongu
+		icon = GFX_focus_generic_railroad
+		x = -68
+		y = 22
+		cost = 12
+		available = {
+				owns_state = 75
+				owns_state = 81
+				owns_state = 72
+			NOT = { has_global_flag = KII_rail_goshin_oritate_hongu_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_goshin_oritate_hongu_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 2526
+				target_province = 2487
+				path = { 2526 323 2537 2536 375 2624 2627 2621 2471 2469 282 2474 2487 }
+			}
+			set_global_flag = KII_rail_goshin_oritate_hongu_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_goshin_hongu_shingu
+		icon = GFX_focus_generic_railroad
+		x = -66
+		y = 22
+		cost = 12
+		available = {
+				owns_state = 102
+				owns_state = 101
+				owns_state = 107
+			NOT = { has_global_flag = KII_rail_goshin_hongu_shingu_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_goshin_hongu_shingu_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 451
+				target_province = 2842
+				path = { 451 2803 2798 2796 455 436 2782 438 2780 2779 437 2786 435 2850 2844 2843 2842 }
+			}
+			set_global_flag = KII_rail_goshin_hongu_shingu_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_hashishin_hashimoto
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 23
+		cost = 5
+		available = {
+				owns_state = 50
+				owns_state = 47
+			NOT = { has_global_flag = KII_rail_hashishin_hashimoto_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_hashishin_hashimoto_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 2355
+				target_province = 167
+				path = { 2355 2350 2316 167 }
+			}
+			set_global_flag = KII_rail_hashishin_hashimoto_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_hashishin_ano
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 23
+		cost = 7
+		available = {
+				owns_state = 247
+			NOT = { has_global_flag = KII_rail_hashishin_ano_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_hashishin_ano_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 4132
+				target_province = 4134
+				path = { 4132 4126 4124 4133 4134 }
+			}
+			set_global_flag = KII_rail_hashishin_ano_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_hashishin_fuki
+		icon = GFX_focus_generic_railroad
+		x = -70
+		y = 23
+		cost = 7
+		available = {
+				owns_state = 152
+			NOT = { has_global_flag = KII_rail_hashishin_fuki_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_hashishin_fuki_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 3137
+				target_province = 3134
+				path = { 3137 3134 }
+			}
+			set_global_flag = KII_rail_hashishin_fuki_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nakabeji_tanabe_kurisugawa
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 24
+		cost = 10
+		available = {
+				owns_state = 89
+				owns_state = 90
+				owns_state = 84
+				owns_state = 77
+			NOT = { has_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 401
+				target_province = 345
+				path = { 401 2701 2712 2710 403 2709 2662 390 345 }
+			}
+			set_global_flag = KII_rail_nakabeji_tanabe_kurisugawa_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nakabeji_kurisugawa_hongu
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 24
+		cost = 12
+		available = {
+				owns_state = 77
+				owns_state = 73
+				owns_state = 76
+				owns_state = 81
+			NOT = { has_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 2570
+				target_province = 2627
+				path = { 2570 2572 2512 298 2500 2503 300 334 337 2547 2558 2630 330 373 2626 2627 }
+			}
+			set_global_flag = KII_rail_nakabeji_kurisugawa_hongu_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_kainan_wakayama
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 25
+		cost = 7
+		available = {
+				owns_state = 16
+				owns_state = 32
+				owns_state = 25
+				owns_state = 17
+				owns_state = 28
+				owns_state = 13
+			NOT = { has_global_flag = KII_rail_kainan_wakayama_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_kainan_wakayama_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 84
+				target_province = 75
+				path = { 84 2203 2207 120 2243 2244 88 114 74 72 75 }
+			}
+			set_global_flag = KII_rail_kainan_wakayama_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_kainan_kainan
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 25
+		cost = 5
+		available = {
+				owns_state = 43
+				owns_state = 45
+				owns_state = 41
+			NOT = { has_global_flag = KII_rail_kainan_kainan_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_kainan_kainan_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 160
+				target_province = 156
+				path = { 160 163 156 }
+			}
+			set_global_flag = KII_rail_kainan_kainan_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nogami_kainan
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 26
+		cost = 7
+		available = {
+				owns_state = 45
+				owns_state = 38
+				owns_state = 34
+				owns_state = 44
+			NOT = { has_global_flag = KII_rail_nogami_kainan_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nogami_kainan_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 163
+				target_province = 161
+				path = { 163 162 147 146 2292 128 2311 161 }
+			}
+			set_global_flag = KII_rail_nogami_kainan_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nogami_kimino
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 26
+		cost = 5
+		available = {
+				owns_state = 137
+			NOT = { has_global_flag = KII_rail_nogami_kimino_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nogami_kimino_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 3004
+				target_province = 3005
+				path = { 3004 3002 582 3005 }
+			}
+			set_global_flag = KII_rail_nogami_kimino_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nogami_ext_kimino
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 27
+		cost = 12
+		available = {
+				owns_state = 137
+				owns_state = 135
+				owns_state = 139
+				owns_state = 134
+				owns_state = 136
+				owns_state = 133
+			NOT = { has_global_flag = KII_rail_nogami_ext_kimino_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nogami_ext_kimino_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 3005
+				target_province = 2982
+				path = { 3005 577 589 3022 574 575 579 580 571 568 2982 }
+			}
+			set_global_flag = KII_rail_nogami_ext_kimino_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nogami_ext_katsuragi
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 27
+		cost = 8
+		available = {
+				owns_state = 142
+			NOT = { has_global_flag = KII_rail_nogami_ext_katsuragi_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nogami_ext_katsuragi_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 594
+				target_province = 599
+				path = { 594 601 599 }
+			}
+			set_global_flag = KII_rail_nogami_ext_katsuragi_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_nogami_ext_koya
+		icon = GFX_focus_generic_railroad
+		x = -70
+		y = 27
+		cost = 10
+		available = {
+				owns_state = 381
+				owns_state = 151
+			NOT = { has_global_flag = KII_rail_nogami_ext_koya_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_nogami_ext_koya_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 633
+				target_province = 641
+				path = { 633 640 3129 3108 3107 3106 641 }
+			}
+			set_global_flag = KII_rail_nogami_ext_koya_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_arida_yuasa
+		icon = GFX_focus_generic_railroad
+		x = -74
+		y = 28
+		cost = 5
+		available = {
+				owns_state = 153
+			NOT = { has_global_flag = KII_rail_arida_yuasa_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_arida_yuasa_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 3145
+				target_province = 3144
+				path = { 3145 646 647 649 3144 }
+			}
+			set_global_flag = KII_rail_arida_yuasa_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = SGU_rail_arida_aridagawa
+		icon = GFX_focus_generic_railroad
+		x = -72
+		y = 28
+		cost = 5
+		available = {
+				owns_state = 168
+			NOT = { has_global_flag = KII_rail_arida_aridagawa_built }
+		}
+		bypass = {
+			has_global_flag = KII_rail_arida_aridagawa_built
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			build_railway = {
+				level = 1
+				fallback = yes
+				start_province = 3295
+				target_province = 737
+				path = { 3295 737 }
+			}
+			set_global_flag = KII_rail_arida_aridagawa_built
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
 	inlay_window = {
 		id = kii_railway_frame
-		position = { x = 7004 y = 1840 }
+		position = { x = -100 y = 2750 }
 	}
 
 	focus = {
@@ -257,7 +881,6 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_advisor_council
-			add_popularity = { ideology = democratic popularity = 0.05 }
 		}
 
 		ai_will_do = {
@@ -302,8 +925,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = democratic popularity = 0.02 }
-			add_equipment_to_stockpile = { type = support_equipment amount = 10 producer = SGU }
+			add_manpower = 100
+			add_stability = 0.02
 		}
 
 		ai_will_do = {
@@ -374,7 +997,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_s_pr_machine
-			add_popularity = { ideology = neutrality popularity = 0.05 }
+			add_ideas = SGU_s_publicity_spirit
 		}
 
 		ai_will_do = {
@@ -445,6 +1068,9 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_s_political_work
 			NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+			add_to_variable = { SGU_inf_NCK = 20 }
+			if = { limit = { check_variable = { SGU_inf_NCK > 100 } } set_variable = { SGU_inf_NCK = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_diplomacy
 		}
 
 		ai_will_do = {
@@ -574,8 +1200,21 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_uni_arima_adoption
-			KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
 			set_country_flag = SGU_uni_land_base
+			add_state_claim = 322
+			add_state_claim = 323
+			add_state_claim = 324
+			add_state_claim = 325
+			add_state_claim = 326
+			add_state_claim = 327
+			add_state_claim = 328
+			add_state_claim = 329
+			add_state_claim = 330
+			add_state_claim = 331
+			add_state_claim = 332
+			add_state_claim = 333
+			add_manpower = 75
+			custom_effect_tooltip = SGU_tt_SGU_uni_mountain
 		}
 
 		ai_will_do = {
@@ -819,7 +1458,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_u_transparency_done
-			add_popularity = { ideology = democratic popularity = 0.05 }
+			add_ideas = SGU_u_transparency_spirit
 		}
 
 		ai_will_do = {
@@ -887,8 +1526,12 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
 			set_country_flag = SGU_u_medical_link_done
+			add_to_variable = { SGU_coop_TAI = 20 }
+			if = { limit = { check_variable = { SGU_coop_TAI > 100 } } set_variable = { SGU_coop_TAI = 100 } }
+			if = { limit = { check_variable = { SGU_coop_TAI > 39 } } TAI = { set_country_flag = SGU_u_life_cooperation } }
+			add_manpower = 100
+			custom_effect_tooltip = SGU_tt_SGU_u_medical_link
 		}
 
 		ai_will_do = {
@@ -910,8 +1553,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
-			KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_trade } }
+			add_ideas = SGU_u_tourism_spirit
+			custom_effect_tooltip = SGU_tt_SGU_u_tourism
 		}
 
 		ai_will_do = {
@@ -933,7 +1576,11 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			KZG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+			add_to_variable = { SGU_coop_KZG = 20 }
+			if = { limit = { check_variable = { SGU_coop_KZG > 100 } } set_variable = { SGU_coop_KZG = 100 } }
+			if = { limit = { check_variable = { SGU_coop_KZG > 39 } } KZG = { set_country_flag = SGU_u_life_cooperation } }
+			add_stability = 0.03
+			custom_effect_tooltip = SGU_tt_SGU_u_disaster_link
 		}
 
 		ai_will_do = {
@@ -1121,6 +1768,15 @@ focus_tree = {
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TAI = { exists = yes } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KSM = { exists = yes } } KSM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_inf_KIH = 20 }
+			if = { limit = { check_variable = { SGU_inf_KIH > 100 } } set_variable = { SGU_inf_KIH = 100 } }
+			add_to_variable = { SGU_inf_NCK = 20 }
+			if = { limit = { check_variable = { SGU_inf_NCK > 100 } } set_variable = { SGU_inf_NCK = 100 } }
+			add_to_variable = { SGU_inf_TAI = 20 }
+			if = { limit = { check_variable = { SGU_inf_TAI > 100 } } set_variable = { SGU_inf_TAI = 100 } }
+			add_to_variable = { SGU_inf_KSM = 20 }
+			if = { limit = { check_variable = { SGU_inf_KSM > 100 } } set_variable = { SGU_inf_KSM = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_claims
 		}
 
 		ai_will_do = {
@@ -1143,7 +1799,8 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_s_branch_done
-			add_popularity = { ideology = neutrality popularity = 0.05 }
+			set_country_flag = SGU_s_inf_bonus_branch
+			custom_effect_tooltip = SGU_tt_SGU_s_party_branch
 		}
 
 		ai_will_do = {
@@ -1258,7 +1915,8 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_uni_jippouin_alliance
-			NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
+			set_country_flag = SGU_uni_jippouin_demand
+			custom_effect_tooltip = SGU_tt_SGU_uni_shrine_council
 		}
 
 		ai_will_do = {
@@ -1859,8 +2517,9 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_u_referendum_ready
-			add_popularity = { ideology = democratic popularity = 0.05 }
+			set_country_flag = SGU_u_invite_bonus_referendum
 			add_stability = 0.03
+			custom_effect_tooltip = SGU_tt_SGU_u_referendum
 		}
 
 		ai_will_do = {
@@ -1935,12 +2594,8 @@ focus_tree = {
 			if = { limit = { KSM = { exists = yes is_subject = no } } give_guarantee = KSM }
 			if = { limit = { KTY = { exists = yes is_subject = no } } give_guarantee = KTY }
 			if = { limit = { KIH = { exists = yes is_subject = no } } give_guarantee = KIH }
-			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { TAI = { exists = yes } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { KZG = { exists = yes } } KZG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { KSM = { exists = yes } } KSM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { KTY = { exists = yes } } KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			set_country_flag = SGU_u_invite_bonus_guarantee
+			custom_effect_tooltip = SGU_tt_SGU_u_guarantee
 		}
 
 		ai_will_do = {
@@ -2104,7 +2759,8 @@ focus_tree = {
 			add_stability = -0.1
 			add_political_power = 150
 			set_country_flag = SGU_s_scandal_settled
-			add_popularity = { ideology = neutrality popularity = 0.05 }
+			set_country_flag = SGU_s_inf_bonus_scandal
+			custom_effect_tooltip = SGU_tt_SGU_s_fund_scandal
 		}
 
 		ai_will_do = {
@@ -2285,8 +2941,8 @@ focus_tree = {
 	focus = {
 		id = SGU_ind_focus_energy
 		icon = GFX_focus_generic_energy
-		x = 0
-		y = 2
+		x = -4
+		y = 4
 		relative_position_id = SGU_ind_maintenance
 		cost = 10
 		prerequisite = { focus = SGU_ind_maintenance }
@@ -2884,7 +3540,8 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_u_union_preparation
-			add_popularity = { ideology = democratic popularity = 0.05 }
+			set_country_flag = SGU_u_invite_bonus_preparation
+			custom_effect_tooltip = SGU_tt_SGU_u_integration_vote
 		}
 
 		ai_will_do = {
@@ -2907,7 +3564,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_u_castle_done
-			add_popularity = { ideology = democratic popularity = 0.03 }
+			add_political_power = 100
 		}
 
 		ai_will_do = {
@@ -2953,8 +3610,9 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
-			KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_trade } }
+			add_to_variable = { SGU_inf_KIH = 20 }
+			if = { limit = { check_variable = { SGU_inf_KIH > 100 } } set_variable = { SGU_inf_KIH = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_trade
 		}
 
 		ai_will_do = {
@@ -3110,7 +3768,8 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_uni_betto_lineage
-			add_popularity = { ideology = fascism popularity = 0.05 }
+			set_country_flag = SGU_uni_betto_demand
+			custom_effect_tooltip = SGU_tt_SGU_uni_betto
 		}
 
 		ai_will_do = {
@@ -3122,7 +3781,7 @@ focus_tree = {
 		id = SGU_ind_focus_timber
 		icon = GFX_goal_generic_production2
 		x = 2
-		y = 1
+		y = 3
 		relative_position_id = SGU_ind_coop
 		cost = 10
 		prerequisite = { focus = SGU_ind_coop }
@@ -3143,7 +3802,7 @@ focus_tree = {
 		id = SGU_ind_focus_port
 		icon = GFX_goal_generic_construct_naval_dockyard
 		x = 0
-		y = 1
+		y = 3
 		relative_position_id = SGU_ind2_road168
 		cost = 10
 		prerequisite = { focus = SGU_ind2_road168 }
@@ -3191,12 +3850,11 @@ focus_tree = {
 	focus = {
 		id = SGU_ind_base
 		icon = GFX_focus_generic_modernize_industry
-		x = 4
+		x = 0
 		y = 2
 		relative_position_id = SGU_ind2_ind_capstone
 		cost = 10
 		prerequisite = { focus = SGU_ind2_ind_capstone }
-		prerequisite = { focus = SGU_ind2_biomass }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
@@ -3393,7 +4051,7 @@ focus_tree = {
 	focus = {
 		id = SGU_ind2_apprentice
 		icon = GFX_focus_generic_workers
-		x = 0
+		x = 2
 		y = 1
 		relative_position_id = SGU_ind_coop
 		cost = 5
@@ -3720,8 +4378,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_trade } } }
+			set_country_flag = SGU_s_inf_bonus_diplomacy
+			custom_effect_tooltip = SGU_tt_SGU_s_trade_diplomacy
 		}
 
 		ai_will_do = {
@@ -3905,34 +4563,6 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SGU_uni_souchi
-		icon = GFX_goal_generic_national_unity
-		x = 1
-		y = 5
-		relative_position_id = SGU_uni_betto
-		cost = 5
-		prerequisite = { focus = SGU_uni_betto focus = SGU_uni_pilgrimage_economy }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_com_return } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } } }
-		}
-		available = {
-			custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_miz_regime } }
-		}
-
-		cancel_if_invalid = yes
-
-		completion_reward = {
-			set_country_flag = SGU_uni_souchi_appointed
-			add_popularity = { ideology = fascism popularity = 0.05 }
-		}
-
-		ai_will_do = {
-			factor = 21
-		}
-	}
-
-	focus = {
 		id = SGU_uni_ikki
 		icon = GFX_goal_generic_political_pressure
 		x = 0
@@ -4085,7 +4715,7 @@ focus_tree = {
 	focus = {
 		id = SGU_ind2_biomass
 		icon = GFX_focus_generic_energy
-		x = 0
+		x = 6
 		y = 1
 		relative_position_id = SGU_ind2_dam_safety
 		cost = 5
@@ -4131,7 +4761,7 @@ focus_tree = {
 	focus = {
 		id = SGU_ind2_food_reserve
 		icon = GFX_goal_generic_consumer_goods
-		x = 0
+		x = 2
 		y = 1
 		relative_position_id = SGU_ind2_seed_fertilizer
 		cost = 10
@@ -4363,7 +4993,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_u_union_unlocked
 			set_rule = { can_create_factions = yes }
-			create_faction = "紀伊半島自治連合"
+			create_faction_from_template = { template = faction_template_kii_autonomy_union name = kii_autonomy_union_faction }
 			swap_ideas = { remove_idea = SGU_con_u_fiscal_spirit_1 add_idea = SGU_con_u_fiscal_spirit_2 }
 			add_ideas = SGU_con_u_union_spirit_1
 			add_political_power = 100
@@ -4392,6 +5022,8 @@ focus_tree = {
 			swap_ideas = { remove_idea = SGU_con_s_external_spirit_1 add_idea = SGU_con_s_external_spirit_2 }
 			if = { limit = { MHM = { exists = yes } } MHM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			add_political_power = 50
+			add_to_variable = { SGU_inf_MHM = 20 }
+			if = { limit = { check_variable = { SGU_inf_MHM > 100 } } set_variable = { SGU_inf_MHM = 100 } }
 		}
 
 		ai_will_do = {
@@ -4416,6 +5048,7 @@ focus_tree = {
 			set_country_flag = SGU_u_hng_liberate_ready
 			if = { limit = { TNB = { exists = yes } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { HNG = { exists = yes } } HNG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_u_tanabe
 		}
 
 		ai_will_do = {
@@ -4439,6 +5072,10 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_u_tanabe_open
 			if = { limit = { TNB = { exists = yes } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_coop_TNB = 20 }
+			if = { limit = { check_variable = { SGU_coop_TNB > 100 } } set_variable = { SGU_coop_TNB = 100 } }
+			if = { limit = { check_variable = { SGU_coop_TNB > 39 } } TNB = { set_country_flag = SGU_u_life_cooperation } }
+			custom_effect_tooltip = SGU_tt_SGU_u_tanabe_link
 		}
 
 		ai_will_do = {
@@ -4484,6 +5121,9 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_s_tanabe_open
 			if = { limit = { TNB = { exists = yes } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_inf_TNB = 20 }
+			if = { limit = { check_variable = { SGU_inf_TNB > 100 } } set_variable = { SGU_inf_TNB = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_tanabe_link
 		}
 
 		ai_will_do = {
@@ -4852,7 +5492,7 @@ focus_tree = {
 		id = SGU_ind2_prefab
 		icon = GFX_goal_generic_construction
 		x = 0
-		y = 2
+		y = 1
 		relative_position_id = SGU_ind_timber_district
 		cost = 5
 		prerequisite = { focus = SGU_ind_timber_district }
@@ -5037,7 +5677,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_bud_manuscript_done
-			add_popularity = { ideology = communism popularity = 0.05 }
+			add_ideas = SGU_bud_manuscript_spirit
 		}
 
 		ai_will_do = {
@@ -5082,8 +5722,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = communism popularity = 0.05 }
-			add_equipment_to_stockpile = { type = support_equipment amount = 10 producer = SGU }
+			add_ideas = SGU_bud_abolition_spirit
 		}
 
 		ai_will_do = {
@@ -5177,6 +5816,7 @@ focus_tree = {
 			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { MHM = { exists = yes } } MHM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_u_union_south
 		}
 
 		ai_will_do = {
@@ -5206,6 +5846,7 @@ focus_tree = {
 			if = { limit = { KMT = { exists = yes } } KMT = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { OWS = { exists = yes } } OWS = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KHK = { exists = yes } } KHK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_u_union_west
 		}
 
 		ai_will_do = {
@@ -5229,6 +5870,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_u_union_yoshino
 			if = { limit = { TTG = { exists = yes } } TTG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_u_yoshino
 		}
 
 		ai_will_do = {
@@ -5659,7 +6301,6 @@ focus_tree = {
 		completion_reward = {
 			if = { limit = { has_idea = SGU_com_youth_spirit } swap_ideas = { remove_idea = SGU_com_youth_spirit add_idea = SGU_bud_education_spirit } }
 			if = { limit = { NOT = { has_idea = SGU_com_youth_spirit } NOT = { has_idea = SGU_com_soc_education_spirit } } add_ideas = SGU_bud_education_spirit }
-			add_popularity = { ideology = communism popularity = 0.03 }
 		}
 
 		ai_will_do = {
@@ -5728,7 +6369,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_miz_castle_done
-			add_popularity = { ideology = neutrality popularity = 0.05 }
+			107 = { add_extra_state_shared_building_slots = 1 }
 		}
 
 		ai_will_do = {
@@ -5845,6 +6486,9 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_s_kumano_open
 			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_inf_KMA = 20 }
+			if = { limit = { check_variable = { SGU_inf_KMA > 100 } } set_variable = { SGU_inf_KMA = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_kumano_puppet
 		}
 
 		ai_will_do = {
@@ -5874,6 +6518,7 @@ focus_tree = {
 			if = { limit = { KTY = { exists = yes } } KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TNB = { exists = yes } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { HNG = { exists = yes } } HNG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_u_yoshino_deep
 		}
 
 		ai_will_do = {
@@ -5985,7 +6630,6 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_uni_peninsula_ready
-			add_popularity = { ideology = fascism popularity = 0.15 }
 			if = { limit = { MNB = { exists = yes } } create_wargoal = { type = annex_everything target = MNB } }
 			if = { limit = { INM = { exists = yes } } create_wargoal = { type = annex_everything target = INM } }
 			if = { limit = { HDG = { exists = yes } } create_wargoal = { type = annex_everything target = HDG } }
@@ -6126,7 +6770,7 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_miz_cultural_done
-			add_popularity = { ideology = neutrality popularity = 0.03 }
+			add_political_power = 75
 		}
 
 		ai_will_do = {
@@ -6220,7 +6864,6 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_miz_ando_stage2
-			add_popularity = { ideology = neutrality popularity = 0.05 }
 		}
 
 		ai_will_do = {
@@ -6294,6 +6937,15 @@ focus_tree = {
 			if = { limit = { TTG = { exists = yes } } TTG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KZG = { exists = yes } } KZG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KTY = { exists = yes } } KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_inf_SKY = 20 }
+			if = { limit = { check_variable = { SGU_inf_SKY > 100 } } set_variable = { SGU_inf_SKY = 100 } }
+			add_to_variable = { SGU_inf_TTG = 20 }
+			if = { limit = { check_variable = { SGU_inf_TTG > 100 } } set_variable = { SGU_inf_TTG = 100 } }
+			add_to_variable = { SGU_inf_KZG = 20 }
+			if = { limit = { check_variable = { SGU_inf_KZG > 100 } } set_variable = { SGU_inf_KZG = 100 } }
+			add_to_variable = { SGU_inf_KTY = 20 }
+			if = { limit = { check_variable = { SGU_inf_KTY > 100 } } set_variable = { SGU_inf_KTY = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_yoshino
 		}
 
 		ai_will_do = {
@@ -6444,6 +7096,7 @@ focus_tree = {
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TAI = { exists = yes } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_miz_claims
 		}
 
 		ai_will_do = {
@@ -6465,8 +7118,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = neutrality popularity = 0.03 }
-			add_equipment_to_stockpile = { type = support_equipment amount = 10 producer = SGU }
+			add_ideas = SGU_miz_wide_medical_spirit
 		}
 
 		ai_will_do = {
@@ -6552,6 +7204,27 @@ focus_tree = {
 			if = { limit = { SMC = { exists = yes } } SMC = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KRT = { exists = yes } } KRT = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { HGY = { exists = yes } } HGY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			add_to_variable = { SGU_inf_KKM = 20 }
+			if = { limit = { check_variable = { SGU_inf_KKM > 100 } } set_variable = { SGU_inf_KKM = 100 } }
+			add_to_variable = { SGU_inf_KWK = 20 }
+			if = { limit = { check_variable = { SGU_inf_KWK > 100 } } set_variable = { SGU_inf_KWK = 100 } }
+			add_to_variable = { SGU_inf_TNK = 20 }
+			if = { limit = { check_variable = { SGU_inf_TNK > 100 } } set_variable = { SGU_inf_TNK = 100 } }
+			add_to_variable = { SGU_inf_NSG = 20 }
+			if = { limit = { check_variable = { SGU_inf_NSG > 100 } } set_variable = { SGU_inf_NSG = 100 } }
+			add_to_variable = { SGU_inf_GOJ = 20 }
+			if = { limit = { check_variable = { SGU_inf_GOJ > 100 } } set_variable = { SGU_inf_GOJ = 100 } }
+			add_to_variable = { SGU_inf_YSN = 20 }
+			if = { limit = { check_variable = { SGU_inf_YSN > 100 } } set_variable = { SGU_inf_YSN = 100 } }
+			add_to_variable = { SGU_inf_OYD = 20 }
+			if = { limit = { check_variable = { SGU_inf_OYD > 100 } } set_variable = { SGU_inf_OYD = 100 } }
+			add_to_variable = { SGU_inf_SMC = 20 }
+			if = { limit = { check_variable = { SGU_inf_SMC > 100 } } set_variable = { SGU_inf_SMC = 100 } }
+			add_to_variable = { SGU_inf_KRT = 20 }
+			if = { limit = { check_variable = { SGU_inf_KRT > 100 } } set_variable = { SGU_inf_KRT = 100 } }
+			add_to_variable = { SGU_inf_HGY = 20 }
+			if = { limit = { check_variable = { SGU_inf_HGY > 100 } } set_variable = { SGU_inf_HGY = 100 } }
+			custom_effect_tooltip = SGU_tt_SGU_s_yoshino_deep
 		}
 
 		ai_will_do = {
@@ -6744,8 +7417,9 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_bud_nonviolence_done
+			set_country_flag = SGU_bud_invite_bonus_nonviolence
 			add_war_support = -0.1
-			add_popularity = { ideology = communism popularity = 0.03 }
+			custom_effect_tooltip = SGU_tt_SGU_bud_nonviolence
 		}
 
 		ai_will_do = {
@@ -6767,8 +7441,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = communism popularity = 0.05 }
-			add_equipment_to_stockpile = { type = support_equipment amount = 5 producer = SGU }
+			add_ideas = SGU_bud_equality_spirit
 		}
 
 		ai_will_do = {
@@ -6835,7 +7508,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = neutrality popularity = 0.03 }
+			set_country_flag = SGU_miz_ando_bonus_patrol
+			custom_effect_tooltip = SGU_tt_SGU_miz_patrol
 		}
 
 		ai_will_do = {
@@ -7170,8 +7844,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_popularity = { ideology = communism popularity = 0.03 }
-			add_equipment_to_stockpile = { type = support_equipment amount = 15 producer = SGU }
+			add_manpower = 150
+			add_stability = 0.02
 		}
 
 		ai_will_do = {
@@ -7217,8 +7891,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_stability = 0.03
-			add_popularity = { ideology = communism popularity = 0.02 }
+			set_country_flag = SGU_bud_invite_bonus_charter
+			custom_effect_tooltip = SGU_tt_SGU_bud_charter
 		}
 
 		ai_will_do = {
@@ -7527,6 +8201,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_bud_invite_unlocked
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_bud_call
 		}
 
 		ai_will_do = {
@@ -7550,29 +8225,6 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.05
 			add_equipment_to_stockpile = { type = support_equipment amount = 15 producer = SGU }
-		}
-
-		ai_will_do = {
-			factor = 36
-		}
-	}
-
-	focus = {
-		id = SGU_bud_equality_thorough
-		icon = GFX_goal_support_democracy
-		x = -6
-		y = 3
-		relative_position_id = SGU_bud_charter
-		cost = 5
-		prerequisite = { focus = SGU_bud_charter }
-		prerequisite = { focus = SGU_bud_factory }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			has_country_flag = SGU_bud_revealed NOT = { has_completed_focus = SGU_com_anarchism }
-		}
-
-		completion_reward = {
-			add_popularity = { ideology = communism popularity = 0.02 }
 		}
 
 		ai_will_do = {
@@ -7622,9 +8274,8 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_stability = -0.10
-			add_popularity = { ideology = communism popularity = 0.05 }
 			set_country_flag = SGU_com_soc_rights_done
+			add_ideas = SGU_com_soc_rights_spirit
 		}
 
 		ai_will_do = {
@@ -7769,6 +8420,7 @@ focus_tree = {
 			set_country_flag = SGU_com_work_unlocked
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TAI = { exists = yes } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_outreach
 		}
 
 		ai_will_do = {
@@ -7893,6 +8545,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_miz_ando_stage_south
 			if = { limit = { MHM = { exists = yes } } MHM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_miz_south_ando
 		}
 
 		ai_will_do = {
@@ -7946,6 +8599,7 @@ focus_tree = {
 			set_country_flag = SGU_com_work_stage_tai_kih
 			if = { limit = { TAI = { exists = yes } } TAI = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_advance_kih
 		}
 
 		ai_will_do = {
@@ -7975,6 +8629,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_com_work_stage_nck
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_advance_nck
 		}
 
 		ai_will_do = {
@@ -8132,7 +8787,6 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_bud_invite_stage3
-			add_popularity = { ideology = communism popularity = 0.05 }
 		}
 
 		ai_will_do = {
@@ -8155,8 +8809,64 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_miz_ando_stage4
-			add_popularity = { ideology = neutrality popularity = 0.07 }
 			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+		}
+
+		ai_will_do = {
+			factor = 45
+		}
+	}
+
+	focus = {
+		id = SGU_com_soc_federation_invite
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 0
+		relative_position_id = SGU_com_outreach
+		cost = 7
+		prerequisite = { focus = SGU_com_outreach }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		allow_branch = {
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
+		}
+
+		completion_reward = {
+			set_country_flag = SGU_com_federation_invite_unlocked
+			set_country_flag = SGU_com_federation_formed
+			set_rule = { can_create_factions = yes }
+			create_faction_from_template = { template = faction_template_kii_kumano_federation name = kii_kumano_federation_faction }
+			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+		}
+
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = SGU_com_kumano_federation
+		icon = GFX_goal_generic_alliance
+		x = 0
+		y = 6
+		relative_position_id = SGU_com_soc_federation_invite
+		cost = 10
+		prerequisite = { focus = SGU_com_soc_federation_invite }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		allow_branch = {
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
+		}
+		available = {
+			has_completed_focus = SGU_com_soc_federation_invite
+			OR = { num_faction_members > 4 AND = { num_faction_members > 2 num_of_controlled_states > 55 } }
+		}
+
+		cancel_if_invalid = yes
+
+		completion_reward = {
+			add_ideas = SGU_com_federation_spirit
+			add_political_power = 150
+			add_stability = 0.02
+			every_faction_member = { limit = { NOT = { tag = SGU } } add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
 		}
 
 		ai_will_do = {
@@ -8385,32 +9095,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_com_work_stage_mhm
 			if = { limit = { MHM = { exists = yes } } MHM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-		}
-
-		ai_will_do = {
-			factor = 30
-		}
-	}
-
-	focus = {
-		id = SGU_com_soc_federation_invite
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 2
-		relative_position_id = SGU_com_soc_society
-		cost = 7
-		prerequisite = { focus = SGU_com_soc_society }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
-		}
-
-		completion_reward = {
-			set_country_flag = SGU_com_federation_invite_unlocked
-			set_country_flag = SGU_com_federation_formed
-			set_rule = { can_create_factions = yes }
-			create_faction = "熊野連邦"
-			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_soc_south
 		}
 
 		ai_will_do = {
@@ -8482,7 +9167,8 @@ focus_tree = {
 		relative_position_id = SGU_bud_higashimuro_union
 		cost = 5
 		prerequisite = { focus = SGU_bud_higashimuro_union }
-		prerequisite = { focus = SGU_bud_equality_thorough }
+		prerequisite = { focus = SGU_bud_charter }
+		prerequisite = { focus = SGU_bud_factory }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		allow_branch = {
 			has_country_flag = SGU_bud_revealed NOT = { has_completed_focus = SGU_com_anarchism }
@@ -8490,7 +9176,6 @@ focus_tree = {
 
 		completion_reward = {
 			set_country_flag = SGU_bud_invite_stage4
-			add_popularity = { ideology = communism popularity = 0.05 }
 		}
 
 		ai_will_do = {
@@ -8537,6 +9222,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_com_work_stage_kma
 			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_soc_kumano_hongu
 		}
 
 		ai_will_do = {
@@ -8591,6 +9277,34 @@ focus_tree = {
 	}
 
 	focus = {
+		id = SGU_com_soc_federation_integration
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		relative_position_id = SGU_com_kumano_federation
+		cost = 10
+		prerequisite = { focus = SGU_com_kumano_federation }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		allow_branch = {
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
+		}
+		available = {
+			any_allied_country = { NOT = { tag = SGU } has_government = communism communism > 0.5 is_ai = yes }
+		}
+
+		cancel_if_invalid = yes
+
+		completion_reward = {
+			every_country = { limit = { is_in_faction_with = ROOT NOT = { tag = SGU } has_government = communism communism > 0.5 is_ai = yes } every_state = { limit = { is_controlled_by = PREV } add_core_of = ROOT } ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
+			add_stability = -0.05
+		}
+
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
 		id = SGU_bud_conference
 		icon = GFX_goal_generic_alliance
 		x = 2
@@ -8606,7 +9320,6 @@ focus_tree = {
 
 		completion_reward = {
 			add_political_power = 50
-			add_popularity = { ideology = communism popularity = 0.05 }
 			if = { limit = { NCK = { exists = yes } } NCK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KMA = { exists = yes } } KMA = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
@@ -8663,6 +9376,7 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SGU_com_work_stage_kty
 			if = { limit = { KTY = { exists = yes } } KTY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_soc_yoshino
 		}
 
 		ai_will_do = {
@@ -8718,6 +9432,7 @@ focus_tree = {
 			set_country_flag = SGU_bud_invite_stage_yoshino
 			if = { limit = { SKY = { exists = yes } } SKY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TTG = { exists = yes } } TTG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_bud_yoshino_call
 		}
 
 		ai_will_do = {
@@ -8742,6 +9457,37 @@ focus_tree = {
 			set_country_flag = SGU_miz_ando_stage_yoshino
 			if = { limit = { SKY = { exists = yes } } SKY = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { TTG = { exists = yes } } TTG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_miz_yoshino_ando
+		}
+
+		ai_will_do = {
+			factor = 30
+		}
+	}
+
+	focus = {
+		id = SGU_com_soc_federation_integration2
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		relative_position_id = SGU_com_soc_federation_integration
+		cost = 10
+		prerequisite = { focus = SGU_com_soc_federation_integration }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		allow_branch = {
+			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
+		}
+		available = {
+			any_allied_country = { NOT = { tag = SGU } has_government = communism is_ai = yes }
+		}
+
+		cancel_if_invalid = yes
+
+		completion_reward = {
+			every_country = { limit = { is_in_faction_with = ROOT NOT = { tag = SGU } has_government = communism is_ai = yes } every_state = { limit = { is_controlled_by = PREV } add_core_of = ROOT } ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
+			set_cosmetic_tag = KUMANO_FEDERATION_UNIFIED
+			add_stability = -0.05
+			add_political_power = 100
 		}
 
 		ai_will_do = {
@@ -8838,6 +9584,7 @@ focus_tree = {
 			set_country_flag = SGU_com_hongu_open
 			if = { limit = { TNB = { exists = yes } } TNB = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { HNG = { exists = yes } } HNG = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_com_soc_yoshino_deep
 		}
 
 		ai_will_do = {
@@ -8865,6 +9612,7 @@ focus_tree = {
 			if = { limit = { TNK = { exists = yes } } TNK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { GOJ = { exists = yes } } GOJ = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { YSN = { exists = yes } } YSN = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_bud_yoshino_deep_call
 		}
 
 		ai_will_do = {
@@ -8902,41 +9650,11 @@ focus_tree = {
 			if = { limit = { SSM = { exists = yes } } SSM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { OWS = { exists = yes } } OWS = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KHK = { exists = yes } } KHK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_miz_yoshino_deep_ando
 		}
 
 		ai_will_do = {
 			factor = 30
-		}
-	}
-
-	focus = {
-		id = SGU_com_kumano_federation
-		icon = GFX_goal_generic_alliance
-		x = -8
-		y = 1
-		relative_position_id = SGU_com_soc_yoshino_deep
-		cost = 10
-		prerequisite = { focus = SGU_com_soc_yoshino_deep }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
-		}
-		available = {
-			has_completed_focus = SGU_com_soc_federation_invite
-			OR = { num_faction_members > 4 AND = { num_faction_members > 2 num_of_controlled_states > 55 } }
-		}
-
-		cancel_if_invalid = yes
-
-		completion_reward = {
-			add_ideas = SGU_com_federation_spirit
-			add_political_power = 150
-			add_stability = 0.02
-			every_faction_member = { limit = { NOT = { tag = SGU } } add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } }
-		}
-
-		ai_will_do = {
-			factor = 45
 		}
 	}
 
@@ -9003,7 +9721,7 @@ focus_tree = {
 			has_country_flag = SGU_bud_revealed NOT = { has_completed_focus = SGU_com_anarchism }
 		}
 		available = {
-			has_completed_focus = SGU_bud_equality_thorough
+			has_completed_focus = SGU_bud_charter has_completed_focus = SGU_bud_factory
 		}
 
 		cancel_if_invalid = yes
@@ -9012,6 +9730,7 @@ focus_tree = {
 			set_country_flag = SGU_bud_invite_stage_south
 			if = { limit = { KIH = { exists = yes } } KIH = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { MHM = { exists = yes } } MHM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
+			custom_effect_tooltip = SGU_tt_SGU_bud_south_call
 		}
 
 		ai_will_do = {
@@ -9068,64 +9787,7 @@ focus_tree = {
 			if = { limit = { SSM = { exists = yes } } SSM = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { OWS = { exists = yes } } OWS = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
 			if = { limit = { KHK = { exists = yes } } KHK = { add_opinion_modifier = { target = ROOT modifier = SGU_diplo_neighbor_cooperation } } }
-		}
-
-		ai_will_do = {
-			factor = 30
-		}
-	}
-
-	focus = {
-		id = SGU_com_soc_federation_integration
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 1
-		relative_position_id = SGU_com_kumano_federation
-		cost = 10
-		prerequisite = { focus = SGU_com_kumano_federation }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
-		}
-		available = {
-			any_allied_country = { NOT = { tag = SGU } has_government = communism communism > 0.5 is_ai = yes }
-		}
-
-		cancel_if_invalid = yes
-
-		completion_reward = {
-			every_country = { limit = { is_in_faction_with = ROOT NOT = { tag = SGU } has_government = communism communism > 0.5 is_ai = yes } every_state = { limit = { is_controlled_by = PREV } add_core_of = ROOT } ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
-			add_stability = -0.05
-		}
-
-		ai_will_do = {
-			factor = 30
-		}
-	}
-
-	focus = {
-		id = SGU_com_soc_federation_integration2
-		icon = GFX_goal_generic_political_pressure
-		x = 0
-		y = 1
-		relative_position_id = SGU_com_soc_federation_integration
-		cost = 10
-		prerequisite = { focus = SGU_com_soc_federation_integration }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		allow_branch = {
-			IF = { limit = { has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE } } NOT = { has_completed_focus = SGU_ueda_entrance has_completed_focus = SGU_seko_entrance has_completed_focus = SGU_uni_report has_completed_focus = SGU_com_anarchism } custom_trigger_tooltip = { tooltip = SGU_hidden_other_path_tt NOT = { has_completed_focus = SGU_bud_declaration } } }
-		}
-		available = {
-			any_allied_country = { NOT = { tag = SGU } has_government = communism is_ai = yes }
-		}
-
-		cancel_if_invalid = yes
-
-		completion_reward = {
-			every_country = { limit = { is_in_faction_with = ROOT NOT = { tag = SGU } has_government = communism is_ai = yes } every_state = { limit = { is_controlled_by = PREV } add_core_of = ROOT } ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
-			set_cosmetic_tag = KUMANO_FEDERATION_UNIFIED
-			add_stability = -0.05
-			add_political_power = 100
+			custom_effect_tooltip = SGU_tt_SGU_bud_kumano_hongu_call
 		}
 
 		ai_will_do = {

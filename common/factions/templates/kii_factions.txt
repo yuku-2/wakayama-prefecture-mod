@@ -1,0 +1,63 @@
+# 2026-12-24 陣営画面クラッシュ修正:
+# 素の create_faction（バニラ _documentation.md で OBSOLETE、テンプレートなし）で
+# 作った陣営にはマニフェスト・ルール・初期目標が付かず、陣営画面を開くと
+# アクセス違反で落ちる形だった（原因は未確認、実機確認待ち）。
+# バニラの形（create_faction_from_template）で作るため、2陣営の
+# テンプレートを用意する。visible = always = no で、通常の陣営作成画面には
+# 出さず、方針からの結成専用にする。
+# ルール定義は common/factions/rules（バニラのまま、replace_path なし）を参照する。
+
+# 紀伊半島自治連合（上田ルート）: 自治体の共同防衛・加盟拡大が主役
+faction_template_kii_autonomy_union = {
+	name = kii_autonomy_union_faction
+	# 切り分け中(2026-12-24): 自作マニフェスト faction_manifest_kii_autonomy_union からバニラへ差し替え
+	manifest = faction_manifest_strength_in_unity
+	icon = GFX_faction_logo_generic_democratic
+	can_leader_join_other_factions = yes
+	visible = {
+		always = no
+	}
+
+	goals = {
+		# 短期
+		faction_goal_kii_growing_the_faction
+		# 中期
+		faction_goal_kii_a_large_faction
+		# 長期
+		faction_goal_kii_defeating_our_enemies
+	}
+
+	default_rules = {
+		joining_rule_neighbors_only
+		joining_rule_has_no_offensive_war
+		dismissal_rule_offensive_war
+		change_leader_rule_manpower
+	}
+}
+
+# 熊野連邦（社会主義ルート）: 工作・転覆・招待で加盟を広げる
+faction_template_kii_kumano_federation = {
+	name = kii_kumano_federation_faction
+	# 切り分け中(2026-12-24): 自作マニフェスト faction_manifest_kii_kumano_federation からバニラへ差し替え
+	manifest = faction_manifest_strength_in_unity
+	icon = GFX_faction_logo_generic
+	can_leader_join_other_factions = yes
+	visible = {
+		always = no
+	}
+
+	goals = {
+		# 短期
+		faction_goal_kii_growing_the_faction
+		# 中期
+		faction_goal_kii_a_large_faction
+		# 長期
+		faction_goal_kii_defeating_our_enemies
+	}
+
+	default_rules = {
+		joining_rule_neighbors_only
+		dismissal_rule_offensive_war
+		change_leader_rule_manpower
+	}
+}

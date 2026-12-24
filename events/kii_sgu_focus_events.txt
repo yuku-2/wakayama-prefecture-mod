@@ -190,9 +190,11 @@ country_event = { # 併合要求（堀内統一ルート。那智勝浦町へ送
 			factor = 20
 			modifier = { add = 20 fascism > 0.2 }
 			modifier = { add = 20 FROM = { fascism > 0.5 } }
-			modifier = { add = 20 stability < 0.5 }
+			modifier = { add = 20 has_stability < 0.5 }
 			modifier = { add = 20 FROM = { has_army_manpower = { size > 999 } } }
 			modifier = { add = 20 FROM = { has_army_manpower = { size > 1999 } } }
+			modifier = { add = 15 FROM = { has_country_flag = SGU_uni_betto_demand } }
+			modifier = { add = 15 FROM = { has_country_flag = SGU_uni_jippouin_demand } }
 		}
 		every_state = { limit = { is_controlled_by = ROOT } add_core_of = FROM }
 		FROM = {
@@ -222,9 +224,10 @@ country_event = { # 併合要求（堀内統一ルート。紀宝町へ送る。
 			factor = 20
 			modifier = { add = 20 fascism > 0.2 }
 			modifier = { add = 20 FROM = { fascism > 0.5 } }
-			modifier = { add = 20 stability < 0.5 }
+			modifier = { add = 20 has_stability < 0.5 }
 			modifier = { add = 20 FROM = { has_army_manpower = { size > 999 } } }
 			modifier = { add = 20 FROM = { has_army_manpower = { size > 1999 } } }
+			modifier = { add = 15 FROM = { has_country_flag = SGU_uni_betto_demand } }
 		}
 		every_state = { limit = { is_controlled_by = ROOT } add_core_of = FROM }
 		FROM = {

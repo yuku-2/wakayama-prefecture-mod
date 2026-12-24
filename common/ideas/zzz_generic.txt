@@ -4,7 +4,8 @@ ideas = {
 
 	hidden_ideas = {
 		
-		league_of_nations_member_idea = { 
+		league_of_nations_member_idea = {
+			picture = generic_pp_unity_bonus
 			allowed = {
 				always = no
 			}
@@ -22,6 +23,7 @@ ideas = {
 		
 
 		continuous_naval_production = {
+			picture = generic_sea_focused_navy
 			allowed = {
 				always = no
 			}
@@ -39,6 +41,7 @@ ideas = {
 
 
 		continuous_air_production = {
+			picture = generic_pp_unity_bonus
 			allowed = {
 				always = no
 			}

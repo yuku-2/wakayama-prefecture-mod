@@ -1,56 +1,67 @@
 ideas = {
 	country = {
 		BUL_army_restrictions = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		BUL_army_restrictions_aat = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		SOV_purged_junior_army_officers_3 = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		SOV_purged_junior_navy_officers_3 = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		ROM_treaty_of_moscow = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		SIK_battle_for_sinkiang = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		IRQ_anglo_iraqi_treaty = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		idea_INS_netherlands_most_precious_jewel = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		FIN_the_lone_wolf = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		BRA_commonwealth_idea = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		idea_CHI_central_government_integration_pressure = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
@@ -63,6 +74,7 @@ ideas = {
 			modifier = { }
 		}
 		CHI_nine_power_treaty = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
@@ -73,11 +85,13 @@ ideas = {
 			modifier = { }
 		}
 		CZE_industrialists_veto_2 = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		FIN_militarized_society = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
@@ -88,66 +102,79 @@ ideas = {
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_aat = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_aat_wuw = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_aat_wuw_no_air_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_wuw = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_wuw_no_air_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_wuw_no_air_or_army_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		HUN_treaty_of_triannon_wuw_no_army_exp_debuff = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		PHI_ties_with_nationalist_spain = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		PHI_ties_with_nationalist_spain_2 = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		PHI_ties_with_republican_spain = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
 		}
 		PHI_ties_with_republican_spain_2 = {
+			picture = generic_pp_unity_bonus
 			allowed = { always = no }
 			available = { always = no }
 			modifier = { }
